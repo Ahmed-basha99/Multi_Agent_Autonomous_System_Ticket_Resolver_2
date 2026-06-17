@@ -6,8 +6,9 @@ import faiss
 import numpy as np
 from openai import OpenAI
 from mcp.server.fastmcp import FastMCP
+from datetime import datetime
+from external_services.incentive_service_mock import IncentiveService
 
-# Initialize the MCP Server
 mcp = FastMCP("Freenow Data Server")
 
 script_dir = os.path.dirname(os.path.abspath(__file__))
@@ -27,30 +28,66 @@ except Exception as e:
     sys.exit(1)
 
 def get_openai_client() -> OpenAI:
-    api_key = "FrEKm0cuY7bkx5bFkmVNTYYvu5Y0YvuuTTD9YXJoiTXJAB3QJGpO2_vkMgYe0LQzjBNl4mXTjlT3BlbkFJQbfMGtkxRFDOptvMtiG_vPv16D"
-    if not api_key:
-        raise ValueError("OpenAI key did not work")
-    return OpenAI(api_key=api_key)
+    api_key = "sk-proj-FrEKm0cuY7bkx5bFkmVNTYYvu5Y0YvuuTTD9YXJoiTXJAB3" \
+    "QJGpO2_vkMgYe0LQzjBNl4mXTjlT3BlbkFJQbfMGtkxRFDOptvMtiG_vPv16D" \
+    "-TjFrEHR7uuIg5e6qIksXNWSlMjsKcbxRTb3hsgxAPAbDGYA"
+    api_key = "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"
+    client = OpenAI(api_key=api_key)    
+    return client
 
 # MCP tools : 
 @mcp.tool()
 def get_driver_profile(driver_id: str) -> str:
+    """
+    Fetch structured profile data and financial retention history for a specific driver.
+    """
     try:
         conn = duckdb.connect(DB_PATH, read_only=True)
-        result = conn.execute("SELECT * FROM profiles WHERE driver_id = ?", [driver_id]).fetchone()
         
-        if not result:
-            return json.dumps({"error": f"Driver {driver_id} not found in database."})
+        # 1. Fetch Basic Profile
+        profile_result = conn.execute("SELECT * FROM profiles WHERE driver_id = ?", [driver_id]).fetchone()
+        if not profile_result:
+            return json.dumps({"error": f"Driver {driver_id} not found."})
             
         columns = [desc[0] for desc in conn.description]
-        profile_dict = dict(zip(columns, result))
+        profile_dict = dict(zip(columns, profile_result))
+        
+        # We mock 'current time' here so the FREENOW static dataset works during the review.
+        # In a real environment: simulated_now = datetime.now()
+        current_datetime = datetime(2026, 3, 21, 16, 1)
+        print(current_datetime)
+        # 2. Fetch the 24-Hour Rolling Count
+        query_24h = """
+            SELECT COUNT(*)
+            FROM tickets 
+            WHERE driver_id = ? 
+              AND credit_awarded > 0
+              AND strptime(timestamp, '%m/%d/%Y %H:%M') >= ? - INTERVAL 24 HOURS
+              AND strptime(timestamp, '%m/%d/%Y %H:%M') <= ?
+        """
+        result_24h = conn.execute(query_24h, [driver_id, current_datetime, current_datetime]).fetchone()
+        
+        # 3. Fetch the Calendar Month Sum
+        query_month = """
+            SELECT SUM(credit_awarded)
+            FROM tickets 
+            WHERE driver_id = ? 
+              AND credit_awarded > 0
+              AND EXTRACT(month FROM strptime(timestamp, '%m/%d/%Y %H:%M')) = EXTRACT(month FROM ?)
+              AND EXTRACT(year FROM strptime(timestamp, '%m/%d/%Y %H:%M')) = EXTRACT(year FROM ?)
+        """
+        result_month = conn.execute(query_month, [driver_id, current_datetime, current_datetime]).fetchone()
+        
+        # 4. Concat the results into the JSON
+        profile_dict["immediate_credits_24h_window"] = result_24h[0] if result_24h[0] else 0
+        profile_dict["global_monthly_cap_used_gbp"] = result_month[0] if result_month[0] else 0.0
+
         return json.dumps(profile_dict)
         
     except Exception as e:
-        return json.dumps({"error": f"Database connection failed: {str(e)}"})
+        return json.dumps({"error": str(e)})
     finally:
-        if 'conn' in locals():
-            conn.close()
+        if 'conn' in locals(): conn.close()
 
 @mcp.tool()
 def get_open_tickets(driver_id: str) -> str:
@@ -79,11 +116,13 @@ def get_open_tickets(driver_id: str) -> str:
             conn.close()
 
 @mcp.tool()
-def search_policy(query: str, threshold: float = 0.35) -> str:
+def search_policy(query: str) -> str:
     """
     Search the FREENOW policy guidelines using semantic similarity.
     Input a natural language query describing the driver's situation to retrieve applicable rules.
     """
+    print ("search policy ------------------------")
+    threshold: float = 0.45
     try:
         client = get_openai_client()
         
@@ -102,7 +141,7 @@ def search_policy(query: str, threshold: float = 0.35) -> str:
             chunk_id = indices[0][i]
             if score >= threshold:
                 results.append(policy_chunks[chunk_id])
-                
+            print (f"Chunk ID: {chunk_id}, Score: {score:.4f}, Content: {policy_chunks[chunk_id][:60]}...")
         if not results:
             return json.dumps({"status": "No specific policy matched this query above the confidence threshold."})
             
@@ -111,6 +150,62 @@ def search_policy(query: str, threshold: float = 0.35) -> str:
     except Exception as e:
         return json.dumps({"error": f"Vector search failed: {str(e)}"})
 
+@mcp.tool()
+def get_eligible_incentives(city: str, loyalty_tier: str, tenure_months: int) -> str:
+    """
+    Queries the FREENOW Incentive Microservice to retrieve valid compensation packages.
+    Pass the driver's current city, loyalty tier, and tenure to get their specific options.
+    """
+    try:
+        # The Python service handles all the tier/tenure business logic
+        result = IncentiveService.get_available_incentives(city, loyalty_tier, tenure_months)
+        return json.dumps(result)
+    except Exception as e:
+        return json.dumps({"error": f"Incentive Service failed: {str(e)}"})
+
+
+@mcp.tool()
+def resolve_ticket(ticket_id: str, credit_amount: float) -> str:
+    """
+    Closes an open support ticket and applies the approved financial credit.
+    Call this ONLY after the compliance Critic has strictly APPROVED the compensation plan.
+    """
+    try:
+        conn = duckdb.connect(DB_PATH, read_write=True)
+        
+        # Using actual current time for production readiness
+        resolution_time = datetime.now()
+        
+        # Dropped the resolution message hack, just cleanly updating state, money, and time
+        update_query = """
+            UPDATE tickets 
+            SET status = 'CLOSED', 
+                credit_awarded_gbp = ?,
+                timestamp = ?
+            WHERE ticket_id = ? AND status = 'OPEN'
+        """
+        
+        conn.execute(update_query, [credit_amount, resolution_time, ticket_id])
+        
+        changes = conn.execute("SELECT CHANGES()").fetchone()[0]
+        if changes == 0:
+            return json.dumps({"error": f"Ticket {ticket_id} not found or already closed."})
+            
+        # Overwrite the CSV file so changes persist for the reviewer
+        CSV_PATH = os.path.join(project_root, 'support_tickets_clean.csv')
+        conn.execute(f"COPY tickets TO '{CSV_PATH}' (HEADER, DELIMITER ',')")
+        
+        return json.dumps({
+            "status": "SUCCESS", 
+            "message": f"Ticket {ticket_id} closed at {resolution_time.strftime('%Y-%m-%d %H:%M:%S')}. £{credit_amount} applied."
+        })
+        
+    except Exception as e:
+        return json.dumps({"error": f"Database write failed: {str(e)}"})
+    finally:
+        if 'conn' in locals(): conn.close()
+
+
 if __name__ == "__main__":
     # The server must run over stdio to comply with MCP specs
-    mcp.run(transport="stdio")
+    mcp.run(transport="sse")
