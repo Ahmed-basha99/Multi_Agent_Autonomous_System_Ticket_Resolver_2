@@ -53,7 +53,9 @@ def init_duckdb():
 
     #  STAGE 2: UNSTRUCTURED DATA (FAISS RAG) : internal policies
     print("\n--- building vector DB ---")
-    api_key = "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"
+    api_key = "sk-proj-FrEKm0cuY7bkx5bFkmVNTYYvu5Y0YvuuTTD9YXJoiTXJAB3" \
+    "QJGpO2_vkMgYe0LQzjBNl4mXTjlT3BlbkFJQbfMGtkxRFDOptvMtiG_vPv16D" \
+    "-TjFrEHR7uuIg5e6qIksXNWSlMjsKcbxRTb3hsgxAPAbDGYA"
     client = OpenAI(api_key=api_key)
 
     POLICY_CHUNKS = [
@@ -73,7 +75,7 @@ def init_duckdb():
     ]
 
     print("Generating OpenAI Embeddings...")
-    response = client.embeddings.create(input=POLICY_CHUNKS, model="text-embedding-3-large")
+    response = client.embeddings.create(input=POLICY_CHUNKS, model="text-embedding-3-small")
     embeddings = [data.embedding for data in response.data]
     vector_dimension = len(embeddings[0])
     index = faiss.IndexFlatIP(vector_dimension)

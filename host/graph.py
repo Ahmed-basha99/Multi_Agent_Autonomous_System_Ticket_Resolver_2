@@ -1,0 +1,347 @@
+from typing import TypedDict, Annotated, Sequence, Literal
+from pydantic import BaseModel, Field
+
+from langchain_openai import ChatOpenAI
+from langchain_core.messages import BaseMessage, SystemMessage, HumanMessage, AIMessage, ToolMessage
+from langgraph.graph import StateGraph, START, END
+from langgraph.graph.message import add_messages
+from langgraph.prebuilt import ToolNode
+
+from client.mcp_client import FreenowMCPClient
+
+# ==========================================
+# 1. STATE & SCHEMA DEFINITIONS
+# ==========================================
+
+class AgentState(TypedDict):
+    """The Blackboard Memory featuring Dual-Memory Streams"""
+    # Dual Memory to prevent RAG contamination
+    messages: Annotated[list[BaseMessage], add_messages]        # Strategist's Memory
+    critic_messages: Annotated[list[BaseMessage], add_messages] # Critic's Memory
+    
+    # Input variables
+    driver_id: str
+    user_query: str
+    ticket_id: str
+    # Tracked State variables
+    loop_count: int
+    proposed_plan: str | None
+    approval_status: Literal["APPROVED", "REJECTED", "PENDING"]
+    final_resolution: str | None
+
+class CriticDecision(BaseModel):
+    status: Literal["APPROVED", "REJECTED"] = Field(
+        description="Whether the plan strictly adheres to the retrieved maximum caps/limits."
+    )
+    feedback: str = Field(
+        description="Detailed explanation of the rule violated, or confirmation of approval."
+    )
+
+# ==========================================
+# 2. SYSTEM PROMPTS (Perspective Shift)
+# ==========================================
+
+# 1. THE INITIAL DISCOVERY PROMPT
+STRATEGIST_PROMPT = """You are the FREENOW Retention Strategist.
+Your task is to resolve the user query: "{user_query}" for driver {driver_id}.
+
+You MUST follow this exact two-phase workflow. Do not skip steps.
+
+PHASE 1 (Data Gathering):
+- Call `get_open_tickets` to review their history.
+- Call `get_driver_profile` to retrieve their city, loyalty tier, and tenure.
+Wait for the results of these tools before proceeding to Phase 2.
+
+PHASE 2 (Strategy Gathering):
+- Call `get_eligible_incentives` using the exact city, tier, and tenure retrieved in Phase 1.
+- Call `search_policy`. Your search query MUST combine the core issue from the user query WITH the driver's tier/caps retrieved in Phase 1 (e.g., "maximum compensation for app glitch for Gold tier").
+
+PHASE 3 (Selection):
+Do NOT invent a compensation amount. Select ONE specific package from the eligible list. State the Package ID, its value, and your reasoning."""
+
+# 2. THE REVISION PROMPT (For the Loop)
+STRATEGIST_REVISION_PROMPT = """You are the FREENOW Retention Strategist.
+The Compliance Auditor REJECTED your previous package selection. 
+Read their feedback below. 
+You do not need to call tools again. Look at the eligible incentives you already fetched, and select a DIFFERENT, strictly compliant package. Justify your new choice."""
+
+CRITIC_PROMPT = """You are the FREENOW Compliance Auditor.
+Your ONLY job is to find reasons to reject the proposed plan.
+1. Look at the specific user complaint and the proposed financial amount.
+2. Use the 'query_policies' tool to search specifically for "Maximum Caps", "Limits", or "Restrictions" related to that specific issue and driver tier.
+3. If the proposed plan exceeds the limits you find, REJECT IT."""
+
+# ==========================================
+# 3. NODE DEFINITIONS (THE DOERS)
+# ==========================================
+
+def strategist_node(state: AgentState, tools_dict: dict):
+    api_key = "sk-proj-FrEKm0cuY7bkx5bFkmVNTYYvu5Y0YvuuTTD9YXJoiTXJAB3" \
+              "QJGpO2_vkMgYe0LQzjBNl4mXTjlT3BlbkFJQbfMGtkxRFDOptvMtiG_vPv16D" \
+              "-TjFrEHR7uuIg5e6qIksXNWSlMjsKcbxRTb3hsgxAPAbDGYA"
+
+    llm = ChatOpenAI(model="gpt-4o", temperature=0, api_key=api_key)
+    
+    if state.get("loop_count", 0) == 0:
+        # First pass: Full tools, full Phase 1/Phase 2 instructions
+        tools = [
+            tools_dict["get_open_tickets"],  
+            tools_dict["get_driver_profile"], 
+            tools_dict["get_eligible_incentives"], 
+            tools_dict["search_policy"]
+        ]
+        llm_with_tools = llm.bind_tools(tools)
+        sys_msg = SystemMessage(content=STRATEGIST_PROMPT.format(
+            driver_id=state["driver_id"], user_query=state["user_query"]
+        ))
+    else:
+        # Rejection Loop: Strip tools, swap to the Revision prompt so it doesn't break
+        llm_with_tools = llm 
+        sys_msg = SystemMessage(content=STRATEGIST_REVISION_PROMPT)
+
+    # Invoke the LLM
+    response = llm_with_tools.invoke([sys_msg] + state["messages"])
+    
+    # If no tools called, the LLM has made its final text selection
+    if not response.tool_calls:
+        return {"messages": [response], "proposed_plan": response.content}
+    else:
+        return {"messages": [response]}
+
+def critic_node(state: AgentState, tools_dict: dict):
+    api_key = "sk-proj-FrEKm0cuY7bkx5bFkmVNTYYvu5Y0YvuuTTD9YXJoiTXJAB3" \
+              "QJGpO2_vkMgYe0LQzjBNl4mXTjlT3BlbkFJQbfMGtkxRFDOptvMtiG_vPv16D" \
+              "-TjFrEHR7uuIg5e6qIksXNWSlMjsKcbxRTb3hsgxAPAbDGYA"
+
+    llm = ChatOpenAI(model="gpt-4o", temperature=0, api_key=api_key)
+    llm_with_tools = llm.bind_tools([tools_dict["search_policy"]])
+    
+    # 1. Dynamically extract "Hard Data" from the Strategist's past tool calls
+    ticket_data = "Missing"
+    profile_data = "Missing"
+    user_query = state.get("user_query", "Missing")
+    for msg in state["messages"]:
+        if isinstance(msg, ToolMessage):
+            if msg.name == "get_open_tickets": ticket_data = msg.content
+            if msg.name == "get_driver_profile": profile_data = msg.content
+            
+    # 2. Construct the Zero-Trust Payload
+    audit_payload = f"""
+    ORIGINAL DRIVER COMPLAINT:
+    {user_query}
+    
+    RELEVANT TICKET DETAILS:
+    {ticket_data}
+    
+    DRIVER FINANCIAL CAPS & TIER:
+    {profile_data}
+    
+    STRATEGIST'S PROPOSED PLAN:
+    {state['proposed_plan']}
+    
+    Audit this plan. Query the rules specifically focusing on caps and limits for this scenario.
+    """
+    
+    # 3. Build the clean memory stack for the Critic
+    messages_to_pass = [SystemMessage(content=CRITIC_PROMPT)]
+    if not state.get("critic_messages"):
+        # First time the critic runs in this loop
+        # fix later
+        messages_to_pass.append(HumanMessage(content=audit_payload))
+    else:
+        # Critic is currently in its own tool-calling loop (RAG)
+        messages_to_pass.extend(state["critic_messages"])
+        
+    response = llm_with_tools.invoke(messages_to_pass)
+    
+    # 4. If Critic needs RAG, save to its own memory stream
+    # not sure about this shit
+    if response.tool_calls:
+        # On the first tool call of an audit, we save the Human context (payload) 
+        # and the AIMessage so the history is preserved for subsequent RAG turns.
+        if not state.get("critic_messages"):
+            return {"critic_messages": [HumanMessage(content=audit_payload), response]}
+        return {"critic_messages": [response]}
+        
+    # 5. If RAG is done, force structured decision
+    structured_llm = llm.with_structured_output(CriticDecision)
+    decision = structured_llm.invoke(messages_to_pass + [response])
+    print ("decision:", decision)
+    print ("type---------------")
+    print ("critic decision :", CriticDecision)
+    print ("type-------------------------------------------------",type(decision))
+    new_loop_count = state["loop_count"] + 1 if decision['status'] == "REJECTED" else state["loop_count"]
+    
+    # 6. State Update: Pass feedback back to Strategist's memory, clear Critic's memory for next pass
+    return {
+        "messages": [HumanMessage(content=f"CRITIC REJECTED YOUR PLAN. REASON: {decision['feedback']}\nRewrite the plan.")],
+        "critic_messages": [], # Reset for the next potential loop
+        "approval_status": decision['status'],
+        "loop_count": new_loop_count
+    }
+
+
+def execute_node(state: AgentState, tools_dict: dict):
+    # Extracts the dummy amount (In production, parse this from the structured plan)
+    result = tools_dict["resolve_ticket"].invoke({"ticket_id": state["ticket_id"], "credit_amount": 25.0})
+    return {"final_resolution": f"SUCCESS: {result}"}
+
+
+def escalate_node(state: AgentState):
+    return {"final_resolution": f"ESCALATED to Human. Ticket {state['ticket_id']} violated policies 3 times."}
+
+# ==========================================
+# 4. ROUTERS
+# ==========================================
+
+def strategist_router(state: AgentState) -> Literal["strategist_tools", "critic"]:
+    last_msg = state["messages"][-1]
+    if hasattr(last_msg, "tool_calls") and last_msg.tool_calls:
+        return "strategist_tools"
+    return "critic"
+
+def critic_router(state: AgentState) -> Literal["critic_tools", "execute", "escalate", "strategist"]:
+    # 1. Is the Critic calling RAG?
+    if state.get("critic_messages") and hasattr(state["critic_messages"][-1], "tool_calls") and state["critic_messages"][-1].tool_calls:
+        return "critic_tools"
+        
+    # 2. Process Final Decision
+    if state["approval_status"] == "APPROVED":
+        return "execute"
+    elif state["loop_count"] >= 3:
+        return "escalate"
+    else:
+        return "strategist"
+
+# ==========================================
+# 5. GRAPH COMPILATION
+# ==========================================
+
+async def build_and_run_graph(user_query: str, ticket_id: str, driver_id: str):
+# Connect to the running SSE server instead of spawning a subprocess
+    client = FreenowMCPClient()
+    await client.connect()
+    
+    raw_tools = await client.get_langgraph_tools()
+    tools_dict = {t.name: t for t in raw_tools}
+    print ("Tools Retrieved from MCP Server:", tools_dict.keys())
+    workflow = StateGraph(AgentState)
+    
+    # Add Nodes
+    workflow.add_node("strategist", lambda s: strategist_node(s, tools_dict))
+    workflow.add_node("strategist_tools", ToolNode(list(tools_dict.values())))
+    
+    workflow.add_node("critic", lambda s: critic_node(s, tools_dict))
+    workflow.add_node("critic_tools", ToolNode([tools_dict["search_policy"]],messages_key="critic_messages"))
+    
+    workflow.add_node("execute", lambda s: execute_node(s, tools_dict))
+    workflow.add_node("escalate", escalate_node)
+    
+    # Edges
+    workflow.add_edge(START, "strategist")
+    
+    workflow.add_conditional_edges("strategist", strategist_router)
+    workflow.add_edge("strategist_tools", "strategist")
+    
+    workflow.add_conditional_edges("critic", critic_router)
+    workflow.add_edge("critic_tools", "critic")
+    
+    workflow.add_edge("execute", END)
+    workflow.add_edge("escalate", END)
+    
+    app = workflow.compile()
+    
+    initial_state = {
+        "user_query": user_query,
+        "messages": [HumanMessage(content=user_query)],
+        "critic_messages": [],
+        "driver_id": driver_id,
+        "ticket_id": ticket_id,
+        "loop_count": 0,
+        "approval_status": "PENDING"
+    }
+    print("\n🚀 STARTING LANGGRAPH EXECUTION TRACE...")
+    
+    print("="*100)
+    
+    # 1. Initialize the snapshot with our starting arrays
+    state_snapshot = {
+        "messages": list(initial_state["messages"]),
+        "critic_messages": list(initial_state["critic_messages"]),
+        "loop_count": initial_state["loop_count"],
+        "selected_package": None,
+        "approval_status": initial_state["approval_status"],
+        "final_resolution": None
+    }
+    
+    async for event in app.astream(initial_state):
+        for node_name, node_state in event.items():
+            print(f"\n🟢 [NODE COMPLETED]: {node_name.upper()}")
+            
+            # 2. Update our local snapshot tracker
+            for key, val in node_state.items():
+                if key in ["messages", "critic_messages"]:
+                    # Because LangGraph uses Annotated[add_messages], 'val' is the new messages
+                    # We extend our snapshot list so we maintain the full history
+                    state_snapshot[key].extend(val)
+                else:
+                    # For normal variables, just overwrite
+                    state_snapshot[key] = val
+            
+            # 3. Print the FULL State Snapshot
+            print("-" * 100)
+            print("📊 [FULL STATE SNAPSHOT]")
+            print(f"   - Loop Count:       {state_snapshot['loop_count']}")
+            print(f"   - Selected Package: {state_snapshot['selected_package']}")
+            print(f"   - Approval Status:  {state_snapshot['approval_status']}")
+            if state_snapshot['final_resolution']:
+                print(f"   - Final Resolution: {state_snapshot['final_resolution']}")
+            
+            # 4. Print the complete Strategist message history
+            print("\n   [STRATEGIST MESSAGES HISTORY]:")
+            for i, msg in enumerate(state_snapshot["messages"]):
+                msg_type = type(msg).__name__
+                print(f"      {i+1}. {msg_type}")
+                if msg.content:
+                    for line in str(msg.content).split('\n'):
+                        print(f"         {line}")
+                if hasattr(msg, "tool_calls") and msg.tool_calls:
+                    for tc in msg.tool_calls:
+                        print(f"         🔧 Tool Call: {tc['name']}")
+                        print(f"            Args: {tc['args']}")
+                        
+            # 5. Print the complete Critic message history
+            print("\n   [CRITIC MESSAGES HISTORY]:")
+            if not state_snapshot["critic_messages"]:
+                print("      (Empty)")
+            else:
+                for i, msg in enumerate(state_snapshot["critic_messages"]):
+                    msg_type = type(msg).__name__
+                    print(f"      {i+1}. {msg_type}")
+                    if msg.content:
+                        for line in str(msg.content).split('\n'):
+                            print(f"         {line}")
+                    if hasattr(msg, "tool_calls") and msg.tool_calls:
+                        for tc in msg.tool_calls:
+                            print(f"         🔧 Tool Call: {tc['name']}")
+                            print(f"            Args: {tc['args']}")
+                            
+            print("=" * 100)
+            
+    print("\n🏁 EXECUTION COMPLETE.")
+    final_state = await app.ainvoke(initial_state)
+    
+    print("\n✅ FINAL RESOLUTION:\n", final_state["final_resolution"])
+    
+    await client.disconnect()
+
+if __name__ == "__main__":
+    import asyncio
+    
+    # Example usage parameters
+
+    query = "Driver Maria  just called. She waited in the airport queue for two hours only to be given a 1.5km trip. She’s furious as this has happened multiple times. How do we handle this?"
+    tkt_id = "T-1001"
+    drv_id = "D-LON-001"
+    
+    asyncio.run(build_and_run_graph(query, tkt_id, drv_id))

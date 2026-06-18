@@ -1,0 +1,22 @@
+{"timestamp": "2026-06-17T23:12:46.615453", 
+"city": "London", "driver_tier": "Gold"
+, "tenure_months": 3,
+ "incentives": [{"id": "INC-001", "type": "CREDIT", "category": 
+ "Airport", "name": "Standard Airport Short Fare Recovery", "value": 25.0, 
+ "currency": "GBP", "min_tier": "Bronze"}, 
+ {"id": "INC-002", "type": "CREDIT", "category": "Airport", "name": "Premium Airport Short Fare Recovery", 
+ "value": 50.0, "currency": "GBP", "min_tier": "Gold"},
+
+{"id": "INC-003", "type": "CREDIT", "category": "Technical", "name": "Geofence/GPS Glitch Credit", 
+"value": 10.0, "currency": "GBP", "min_tier": "Bronze"}, 
+
+{"id": "INC-004", "type": "CREDIT", "category": "Technical", "name": "Priority Technical Support Access", 
+"value": 0.0, "currency": "GBP", "min_tier": "Silver", "description": "Moves driver to the front of the dev-ops fix queue."}, 
+
+{"id": "INC-005", "type": "CREDIT", "category": "Tenure", "name": "New Starter Retention Bonus", "value": 30.0, "currency": "GBP", "min_tier": "Bronze", "max_tenure_months": 3}, 
+{"id": "INC-007", "type": "CREDIT", "category": "Churn", "name": "High-Value Partner Goodwill", "value": 75.0, "currency": "GBP", "min_tier": "Gold"}, 
+
+{"id": "D-001", "type": "DISCOUNT", "category": "Commission", "name": "Commission-Free Afternoon", "value": 100.0,
+ "currency": "PERCENT", "min_tier": "Silver", "description": "0% commission for the next 4 hours"}, 
+ 
+ {"id": "Q-101", "type": "QUEST", "category": "Growth", "name": "London Morning Rush Hero", "value": 30.0, "currency": "GBP", "min_tier": "Bronze", "requirement": "Complete 5 trips tomorrow 07:00-10:00"}, {"id": "Q-102", "type": "QUEST", "category": "Growth", "name": "London Mid-Week Sustainability Quest", "value": 45.0, "currency": "GBP", "min_tier": "Silver", "requirement": "Complete 10 trips on Wednesday/Thursday"}, {"id": "Q-103", "type": "QUEST", "category": "Engagement", "name": "Airport Fast-Track Voucher", "value": 0.0, "currency": "GBP", "min_tier": "Gold", "description": "One-time skip to the front of the airport queue tomorrow."}]}

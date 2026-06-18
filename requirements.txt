@@ -5,12 +5,12 @@ faiss-cpu==1.8.0
 
 # --- API & Networking (Pinned for stability) ---
 openai==1.35.13
-httpx==0.27.0
+httpx==0.27.1
 
 # --- Server Layer (MCP) ---
-mcp==1.0.0
+mcp==1.28.0
 
 # --- Host/Logic Layer (Agents) ---
-langchain-core==0.2.17
-langchain-openai==0.1.16
-langgraph==0.1.8
+langchain-core
+langchain-openai
+langgraph

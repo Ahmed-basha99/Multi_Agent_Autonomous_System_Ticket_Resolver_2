@@ -19,6 +19,8 @@ DB_PATH = os.path.join(db_dir, 'freenow.db')
 FAISS_PATH = os.path.join(db_dir, 'policies.faiss')
 CHUNKS_PATH = os.path.join(db_dir, 'policy_chunks.json')
 
+incentive_service = IncentiveService()
+
 try:
     vector_index = faiss.read_index(FAISS_PATH)
     with open(CHUNKS_PATH, 'r') as f:
@@ -28,9 +30,6 @@ except Exception as e:
     sys.exit(1)
 
 def get_openai_client() -> OpenAI:
-    api_key = "sk-proj-FrEKm0cuY7bkx5bFkmVNTYYvu5Y0YvuuTTD9YXJoiTXJAB3" \
-    "QJGpO2_vkMgYe0LQzjBNl4mXTjlT3BlbkFJQbfMGtkxRFDOptvMtiG_vPv16D" \
-    "-TjFrEHR7uuIg5e6qIksXNWSlMjsKcbxRTb3hsgxAPAbDGYA"
     api_key = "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"
     client = OpenAI(api_key=api_key)    
     return client
@@ -43,7 +42,7 @@ def get_driver_profile(driver_id: str) -> str:
     """
     try:
         conn = duckdb.connect(DB_PATH, read_only=True)
-        
+        # print ("received driver id driver profile: mcp server-------------------------- ", driver_id)
         # 1. Fetch Basic Profile
         profile_result = conn.execute("SELECT * FROM profiles WHERE driver_id = ?", [driver_id]).fetchone()
         if not profile_result:
@@ -97,11 +96,12 @@ def get_open_tickets(driver_id: str) -> str:
     """
     try:
         conn = duckdb.connect(DB_PATH, read_only=True)
+        # print ("received driver id: tickets mcp server-------------------------- ", driver_id)
         result = conn.execute(
             "SELECT ticket_id, timestamp, category, message FROM tickets WHERE driver_id = ? AND status = 'OPEN'", 
             [driver_id]
         ).fetchall()
-        
+
         if not result:
             return json.dumps({"status": "No open tickets found for this driver."})
             
@@ -122,11 +122,11 @@ def search_policy(query: str) -> str:
     Input a natural language query describing the driver's situation to retrieve applicable rules.
     """
     print ("search policy ------------------------")
-    threshold: float = 0.45
+    threshold: float = 0.3
     try:
         client = get_openai_client()
         
-        # 1. Embed the search query
+        # 1. Embed the search query 
         query_response = client.embeddings.create(input=[query], model="text-embedding-3-small")
         query_vector = np.array([query_response.data[0].embedding], dtype=np.float32)
         
@@ -156,9 +156,10 @@ def get_eligible_incentives(city: str, loyalty_tier: str, tenure_months: int) ->
     Queries the FREENOW Incentive Microservice to retrieve valid compensation packages.
     Pass the driver's current city, loyalty tier, and tenure to get their specific options.
     """
+    print (tenure_months, loyalty_tier,city )
     try:
         # The Python service handles all the tier/tenure business logic
-        result = IncentiveService.get_available_incentives(city, loyalty_tier, tenure_months)
+        result = incentive_service.get_available_incentives(city, loyalty_tier, tenure_months)
         return json.dumps(result)
     except Exception as e:
         return json.dumps({"error": f"Incentive Service failed: {str(e)}"})
