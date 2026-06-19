@@ -81,7 +81,7 @@ def get_driver_profile(driver_id: str) -> str:
         # 4. Concat the results into the JSON
         profile_dict["immediate_credits_24h_window"] = result_24h[0] if result_24h[0] else 0
         profile_dict["global_monthly_cap_used_gbp"] = result_month[0] if result_month[0] else 0.0
-
+        
         return json.dumps(profile_dict)
         
     except Exception as e:

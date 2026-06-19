@@ -129,6 +129,12 @@ def strategist_node(state: AgentState, tools_dict: dict):
                 current_errors = 0 
     # -----------------------------------------------
 
+    for msg in reversed(state["messages"]):
+        if isinstance(msg, ToolMessage) and msg.name == "get_driver_profile":
+            profile = json.loads(msg.content)
+            if profile.get("immediate_credits_24h_window", 0) >= 2:
+                return { "escalation_reason": f"Policy Violation: Driver has already received {profile.get('immediate_credits_24h_window')} credits in 24 hours. Escalate per Section A, Rule 2."}        
+
     # --- 2. RESILIENT LLM INITIALIZATION ---
     primary_llm = ChatOpenAI(model="gpt-4o-mini", temperature=0.7, api_key=api_key)
     backup_llm = ChatOpenAI(model="gpt-3.5-turbo", temperature=0.7, api_key=api_key)
@@ -153,13 +159,13 @@ def strategist_node(state: AgentState, tools_dict: dict):
         response = llm_with_tools.invoke([sys_msg] + state["messages"])
         
         if hasattr(response, "tool_calls") and response.tool_calls:
+            # case : when section a rule 2 is violated, escalate immediately
             return {"messages": [response], "error_count": current_errors}
         else:
-            try: 
+            try:
                 clean_json_string = response.content.strip().strip("```json").strip("```")
                 decision = json.loads(clean_json_string)
                 logger.info(f"Strategist drafted initial plan: {decision.get('proposed_plan')} for £{decision.get('proposed_bonus')}")
-                
                 return {
                     "messages": [response], 
                     "proposed_plan": decision.get("proposed_plan"), 
