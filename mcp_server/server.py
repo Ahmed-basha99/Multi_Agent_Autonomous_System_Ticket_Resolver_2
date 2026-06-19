@@ -186,14 +186,15 @@ def resolve_ticket(ticket_id: str, credit_amount: float) -> str:
                 credit_awarded = ?,
                 timestamp = ?
             WHERE ticket_id = ? AND status = 'OPEN'
+            RETURNING ticket_id
         """
         
         # BUG 1 FIXED: We actually assign the execution to 'result'
         result = conn.execute(update_query, [credit_amount, resolution_time_str, ticket_id]).fetchone()
         conn.commit() 
         
-        changes = result[0] if result else 0      
-        
+        changes = len(result)     
+
         if changes == 0:
             return json.dumps({"error": f"Ticket {ticket_id} not found or already closed."})
              
