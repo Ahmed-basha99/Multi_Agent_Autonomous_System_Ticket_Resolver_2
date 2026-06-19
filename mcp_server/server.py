@@ -1,6 +1,7 @@
 import os
 import sys
 import json
+from unittest import result
 import duckdb
 import faiss
 import numpy as np
@@ -171,34 +172,35 @@ def resolve_ticket(ticket_id: str, credit_amount: float) -> str:
     Closes an open support ticket and applies the approved financial credit.
     Call this ONLY after the compliance Critic has strictly APPROVED the compensation plan.
     """
+    print(f"ticket idxxx: {ticket_id}, amount: {credit_amount}")
     try:
-        conn = duckdb.connect(DB_PATH, read_write=True)
+        # Note: standard duckdb syntax uses read_only=False
+        conn = duckdb.connect(DB_PATH, read_only=False) 
         
-        # Using actual current time for production readiness
-        resolution_time = datetime.now()
+        # This is a STRING now
+        resolution_time_str = datetime.now().strftime('%m/%d/%Y %H:%M')
         
-        # Dropped the resolution message hack, just cleanly updating state, money, and time
         update_query = """
             UPDATE tickets 
             SET status = 'CLOSED', 
-                credit_awarded_gbp = ?,
+                credit_awarded = ?,
                 timestamp = ?
             WHERE ticket_id = ? AND status = 'OPEN'
         """
         
-        conn.execute(update_query, [credit_amount, resolution_time, ticket_id])
+        # BUG 1 FIXED: We actually assign the execution to 'result'
+        result = conn.execute(update_query, [credit_amount, resolution_time_str, ticket_id]).fetchone()
+        conn.commit() 
         
-        changes = conn.execute("SELECT CHANGES()").fetchone()[0]
+        changes = result[0] if result else 0      
+        
         if changes == 0:
             return json.dumps({"error": f"Ticket {ticket_id} not found or already closed."})
-            
-        # Overwrite the CSV file so changes persist for the reviewer
-        CSV_PATH = os.path.join(project_root, 'support_tickets_clean.csv')
-        conn.execute(f"COPY tickets TO '{CSV_PATH}' (HEADER, DELIMITER ',')")
-        
+             
+        # BUG 2 FIXED: We just use the string directly!
         return json.dumps({
             "status": "SUCCESS", 
-            "message": f"Ticket {ticket_id} closed at {resolution_time.strftime('%Y-%m-%d %H:%M:%S')}. £{credit_amount} applied."
+            "message": f"Ticket {ticket_id} closed at {resolution_time_str}. £{credit_amount} applied."
         })
         
     except Exception as e:
