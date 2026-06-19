@@ -17,7 +17,12 @@ from client.mcp_client import FreenowMCPClient
 # ==========================================
 
 # Set up basic structured logging
-logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(name)s - %(levelname)s - %(message)s')
+logging.basicConfig(
+    level=logging.INFO, 
+    format='%(asctime)s - %(name)s - %(levelname)s - %(message)s',
+    filename='agent_trace.log',  
+    filemode='a'                 
+)
 logger = logging.getLogger("FreenowAgent")
 
 api_key = "sk-proj-FrEKm0cuY7bkx5bFkmVNTYYvu5Y0YvuuTTD9YXJoiTXJAB3" \
@@ -128,13 +133,12 @@ def strategist_node(state: AgentState, tools_dict: dict):
             else:
                 current_errors = 0 
     # -----------------------------------------------
-
     for msg in reversed(state["messages"]):
         if isinstance(msg, ToolMessage) and msg.name == "get_driver_profile":
             profile = json.loads(msg.content)
             if profile.get("immediate_credits_24h_window", 0) >= 2:
                 return { "escalation_reason": f"Policy Violation: Driver has already received {profile.get('immediate_credits_24h_window')} credits in 24 hours. Escalate per Section A, Rule 2."}        
-
+            
     # --- 2. RESILIENT LLM INITIALIZATION ---
     primary_llm = ChatOpenAI(model="gpt-4o-mini", temperature=0.7, api_key=api_key)
     backup_llm = ChatOpenAI(model="gpt-3.5-turbo", temperature=0.7, api_key=api_key)
