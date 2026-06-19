@@ -67,8 +67,6 @@ Wait for the results of these tools before proceeding to Phase 2.
 
 PHASE 2 (Strategy Gathering):
 - Call `get_eligible_incentives` using the exact city, tier, and tenure retrieved in Phase 1.
-- Call `search_policy`. Your search query MUST combine the core issue from the user query WITH the driver's tier/caps retrieved in Phase 1 (e.g., "maximum compensation for app glitch for Gold tier").
-Wait for the results of these tools before proceeding to Phase 3
 
 PHASE 3 (Selection):
 Do NOT invent a compensation amount or a plan. Select ONE specific package from the eligible list. Your selection should be based on the analysis of the driver's state, evaluate the churn risk of the respective driver, and choose an incentive package accordingly.
@@ -105,15 +103,15 @@ Your ONLY job is to find reasons to reject the selected incentive plan that is s
 # ==========================================
 
 def strategist_node(state: AgentState, tools_dict: dict):
-    llm = ChatOpenAI(model="gpt-3.5-turbo", temperature=0.7, api_key=api_key)
+    llm = ChatOpenAI(model="gpt-4o-mini", temperature=0.7, api_key=api_key)
     
     if state.get("loop_count", 0) == 0:
         # First pass: Full tools, full Phase 1/Phase 2 instructions
         tools = [
             tools_dict["get_open_tickets"],  
             tools_dict["get_driver_profile"], 
-            tools_dict["get_eligible_incentives"], 
-            tools_dict["search_policy"]
+            tools_dict["get_eligible_incentives"] 
+            #tools_dict["search_policy"]
         ]
         llm_with_tools = llm.bind_tools(tools)
         sys_msg = SystemMessage(content=STRATEGIST_PROMPT.format(
@@ -127,7 +125,6 @@ def strategist_node(state: AgentState, tools_dict: dict):
             return {"messages": [response]}
         # 
         else :
-            print ("elseessssss")
             try : 
                 clean_json_string = response.content.strip().strip("```json").strip("```")
                 print ("Raw LLM Response:", response.content)
@@ -135,7 +132,6 @@ def strategist_node(state: AgentState, tools_dict: dict):
                 decision = json.loads(clean_json_string)
                 plan = decision.get("proposed_plan")
                 bonus = decision.get("proposed_bonus")
-                print ("ticketbbbbbbbb:", decision.get("ticket_id"))
                 return {
                 "messages": [response],     
                 "proposed_plan": plan, 
@@ -190,7 +186,7 @@ def critic_node(state: AgentState, tools_dict: dict):
     Proposed Bonus Value: £{state.get('proposed_bonus')}
     Plan Reasoning: {state.get('plan_reasoning')}
     
-    Audit this plan. Query the rules specifically focusing on caps and limits for this scenario.
+    Audit this plan. 
     """
     
     # 3. Build the clean memory stack for the Critic
