@@ -217,3 +217,98 @@ name
  Please fix your mistakes.
 2026-06-20 18:36:37,989 - FreenowAgent - WARNING - Routing to Escalate Node: API Failure in Strategist: Error: ClosedResourceError()
  Please fix your mistakes.
+2026-06-20 20:10:58,135 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-20 20:10:58,218 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-20 20:10:58,231 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=2dd30a058b8247c2ba585ada14da2cd4 "HTTP/1.1 202 Accepted"
+2026-06-20 20:10:58,243 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=2dd30a058b8247c2ba585ada14da2cd4 "HTTP/1.1 202 Accepted"
+2026-06-20 20:10:58,245 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=2dd30a058b8247c2ba585ada14da2cd4 "HTTP/1.1 202 Accepted"
+2026-06-20 20:10:58,272 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-20 20:12:15,184 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 20:12:17,568 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 20:12:17,575 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID e3e84285-30f1-4b86-9131-70487be85a55.')
+2026-06-20 20:12:17,585 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 20:12:17,585 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 20:12:17,594 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=2dd30a058b8247c2ba585ada14da2cd4 "HTTP/1.1 202 Accepted"
+2026-06-20 20:12:17,686 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=2dd30a058b8247c2ba585ada14da2cd4 "HTTP/1.1 202 Accepted"
+2026-06-20 20:12:17,694 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 1e5898fc-56d5-4c4b-9540-a2f8b6c06ef2.')
+2026-06-20 20:12:17,715 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 01ab5212-0357-407a-bca3-425d2e790ce8.')
+2026-06-20 20:12:17,747 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 20:12:18,945 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 20:12:18,953 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 00822a36-9e70-414e-9371-c02b5866ed0a.')
+2026-06-20 20:12:18,967 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 20:12:18,972 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=2dd30a058b8247c2ba585ada14da2cd4 "HTTP/1.1 202 Accepted"
+2026-06-20 20:12:18,979 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 7bdac1f5-a5ff-41cf-8617-1a80d59bc865.')
+2026-06-20 20:12:19,011 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 20:12:21,378 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 20:12:21,379 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID e7d2b38e-f54e-4e40-a0aa-e57b53e304d6.')
+2026-06-20 20:12:21,382 - FreenowAgent - INFO - Strategist drafted initial plan: INC-002 for £50.0
+2026-06-20 20:12:21,418 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 20:12:22,175 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 20:12:22,178 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID c4b9de26-938e-4cbd-adf4-0dcb89e8310a.')
+2026-06-20 20:12:22,189 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 20:12:22,192 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=2dd30a058b8247c2ba585ada14da2cd4 "HTTP/1.1 202 Accepted"
+2026-06-20 20:12:24,194 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 8e360298-9c9a-4a76-936b-f743beb8b9be.')
+2026-06-20 20:12:24,236 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 20:12:25,849 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 20:12:25,877 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 416ffbf2-1bd3-4d1c-9f26-600eaaedd4c6.')
+2026-06-20 20:12:25,882 - FreenowAgent - INFO - Critic Decision: REJECTED
+2026-06-20 20:12:25,918 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 20:12:27,687 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 20:12:27,689 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 83b691ae-4e0b-424e-981e-dbd4ecc1ab01.')
+2026-06-20 20:12:27,694 - FreenowAgent - INFO - Strategist revised plan to: INC-001 for £25.0
+2026-06-20 20:12:27,725 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 20:12:28,681 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 20:12:28,683 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 58a9ff22-240f-4df1-b876-3728203b5823.')
+2026-06-20 20:12:28,693 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 20:12:28,698 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=2dd30a058b8247c2ba585ada14da2cd4 "HTTP/1.1 202 Accepted"
+2026-06-20 20:12:28,915 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 18b21674-2e15-4953-a992-f5edbad8730c.')
+2026-06-20 20:12:28,952 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 20:12:30,025 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 20:12:30,026 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 50f1bd7d-2b59-4093-b232-cc0e3d51bc3d.')
+2026-06-20 20:12:30,031 - FreenowAgent - INFO - Critic Decision: APPROVED
+2026-06-20 20:12:30,041 - FreenowAgent - INFO - Executing ticket resolution for: T-1001
+2026-06-20 20:12:30,042 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 20:12:30,045 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=2dd30a058b8247c2ba585ada14da2cd4 "HTTP/1.1 202 Accepted"
+2026-06-20 20:12:30,115 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID b137fd2f-d962-4fd3-afdd-75e7332e0254.')
