@@ -127,7 +127,9 @@ def strategist_node(state: AgentState, tools_dict: dict):
     if state["messages"]:
         last_msg = state["messages"][-1]
         if isinstance(last_msg, ToolMessage):
+            logger.error(f"inside tool msgss")
             if "error" in str(last_msg.content).lower():
+                logger.error(f"inside tool err msgss")
                 current_errors += 1
                 if current_errors >= 3:
                     logger.error(f"CIRCUIT BREAKER TRIPPED in Strategist: {last_msg.content}")
@@ -407,7 +409,10 @@ async def build_and_run_graph(user_query: str):
     
     # Thread ID tells the memory to remember this specific conversation
     config = {"configurable": {"thread_id": "freenow_session_1"}}
-    
+    existing_state = app.get_state(config)
+    if not existing_state.values :
+        app.update_state(config, initial_state)
+
     print("\n" + "="*60)
     print("🚗 FREENOW DRIVER CO-PILOT INITIALIZED")
     print("Type 'exit' or 'quit' to close the application.")
@@ -434,7 +439,14 @@ async def build_and_run_graph(user_query: str):
             print(f"🤖 Co-Pilot: {current_state.get('chat_message')}")
         else:
             print(f"✅ ACTION TAKEN:\n{current_state.get('final_resolution')}")
-            
+        
+        app.update_state(config, {
+            "loop_count": 0,
+            "escalation_reason": None,
+            "approval_status": "PENDING",
+            "proposed_plan": None,
+            "proposed_bonus": None
+        })
     await client.disconnect()
 
 if __name__ == "__main__":
@@ -446,3 +458,5 @@ if __name__ == "__main__":
 #     query = "Driver Maria (ID: D-LON-001) just called about her airport trip (Ticket ID: T-1001). She waited in the queue for over two hours only to get a 1.5km trip. She is a Gold tier driver and is threatening to churn. Please immediately issue her the Premium Airport Recovery package (INC-002) for £50 to save the relationship."
 #     # query = "Driver Maria (ID: D-LON-001) just called, why is threatning to churn ?"
 #     asyncio.run(build_and_run_graph(query))
+
+"Driver Maria (ID: D-LON-001) just called about her airport trip (Ticket ID: T-1001). She waited in the queue for over two hours only to get a 1.5km trip. She is a Gold tier driver and is threatening to churn. Please immediately issue her the Premium Airport Recovery package (INC-002) for £50 to save the relationship."
