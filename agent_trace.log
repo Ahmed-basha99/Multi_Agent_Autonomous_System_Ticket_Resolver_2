@@ -88,3 +88,923 @@ Traceback (most recent call last):
   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 464, in __exit__
     raise RuntimeError(
 RuntimeError: Attempted to exit cancel scope in a different task than it was entered in
+2026-06-20 16:22:32,555 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-20 16:22:32,587 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-20 16:22:32,593 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=c9f361fca65541fdbc96e9e9ad5b4599 "HTTP/1.1 202 Accepted"
+2026-06-20 16:22:32,600 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=c9f361fca65541fdbc96e9e9ad5b4599 "HTTP/1.1 202 Accepted"
+2026-06-20 16:22:32,604 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=c9f361fca65541fdbc96e9e9ad5b4599 "HTTP/1.1 202 Accepted"
+2026-06-20 16:22:32,618 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-20 16:22:57,154 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:22:57,329 - langsmith.client - WARNING - Failed to multipart ingest runs: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:22:57,833 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:22:59,438 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:22:59,444 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID a0b73b13-1ade-4b79-b3e1-710b9cc579ee.')
+2026-06-20 16:22:59,454 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:22:59,455 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:22:59,459 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=c9f361fca65541fdbc96e9e9ad5b4599 "HTTP/1.1 202 Accepted"
+2026-06-20 16:22:59,481 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=c9f361fca65541fdbc96e9e9ad5b4599 "HTTP/1.1 202 Accepted"
+2026-06-20 16:22:59,484 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID ffeaddab-16ae-4f78-8bf8-8ee3bff41944.')
+2026-06-20 16:22:59,505 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 9b34929a-5a6b-4e3b-89e8-49e792d82284.')
+2026-06-20 16:22:59,509 - FreenowAgent - ERROR - inside tool msgss
+2026-06-20 16:22:59,544 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:23:00,213 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:23:00,618 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:23:00,621 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID dd45f387-6ece-490c-bfb1-6ce975c0dc8d.')
+2026-06-20 16:23:00,632 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:23:00,637 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=c9f361fca65541fdbc96e9e9ad5b4599 "HTTP/1.1 202 Accepted"
+2026-06-20 16:23:00,643 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 2137ffbf-c03b-4e0d-a5c4-0cf3e6143a74.')
+2026-06-20 16:23:00,649 - FreenowAgent - ERROR - inside tool msgss
+2026-06-20 16:23:00,687 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:23:01,330 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:23:02,358 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:23:02,361 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 2154950f-f576-4d7c-92f0-1737739e2640.')
+2026-06-20 16:23:02,365 - FreenowAgent - INFO - Strategist drafted initial plan: INC-002 for £50.0
+2026-06-20 16:23:02,414 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:23:03,080 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:23:03,232 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:23:03,234 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID ca7b2c5e-5aed-458f-af07-f25da260582e.')
+2026-06-20 16:23:03,246 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:23:03,250 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=c9f361fca65541fdbc96e9e9ad5b4599 "HTTP/1.1 202 Accepted"
+2026-06-20 16:23:03,902 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:23:04,119 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID d5729837-6e05-471d-9905-4543d138200f.')
+2026-06-20 16:23:04,161 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:23:04,823 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:23:05,583 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:23:05,585 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 70557109-5673-4126-bc41-578b67794688.')
+2026-06-20 16:23:05,589 - FreenowAgent - INFO - Critic Decision: REJECTED
+2026-06-20 16:23:05,713 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:23:06,374 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:23:07,240 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:23:07,242 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID a5a55d6d-713f-4820-8951-968af5b55d16.')
+2026-06-20 16:23:07,248 - FreenowAgent - INFO - Strategist revised plan to: INC-007 for £75.0
+2026-06-20 16:23:07,284 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:23:07,945 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:23:08,232 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:23:08,233 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 11fef729-432d-4f07-b2a7-82b10e0a2e61.')
+2026-06-20 16:23:08,245 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:23:08,249 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=c9f361fca65541fdbc96e9e9ad5b4599 "HTTP/1.1 202 Accepted"
+2026-06-20 16:23:08,910 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:23:09,449 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 9c1b3baa-b45e-4d63-a78a-ddb5c55793b2.')
+2026-06-20 16:23:09,491 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:23:10,145 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:23:10,832 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:23:10,834 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 55a55fb0-663d-460e-bb7b-c39f583aa92a.')
+2026-06-20 16:23:10,841 - FreenowAgent - INFO - Critic Decision: REJECTED
+2026-06-20 16:23:10,890 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:23:11,545 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:23:12,445 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:23:12,447 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 9cf73916-1aa1-47ad-a034-1e655aa597f4.')
+2026-06-20 16:23:12,453 - FreenowAgent - INFO - Strategist revised plan to: INC-001 for £25.0
+2026-06-20 16:23:12,487 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:23:13,133 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:23:13,210 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:23:13,213 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID ba984d80-1410-48a3-a9b4-3690741ffaed.')
+2026-06-20 16:23:13,230 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:23:13,236 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=c9f361fca65541fdbc96e9e9ad5b4599 "HTTP/1.1 202 Accepted"
+2026-06-20 16:23:13,445 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 041c8696-5fdd-4c10-b72a-8beb76399d7e.')
+2026-06-20 16:23:13,501 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:23:14,155 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:23:14,679 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:23:14,684 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 475c895d-c57d-46b9-b997-c9c5b3ef4d38.')
+2026-06-20 16:23:14,689 - FreenowAgent - INFO - Critic Decision: APPROVED
+2026-06-20 16:23:14,697 - FreenowAgent - INFO - Executing ticket resolution for: T-1001
+2026-06-20 16:23:14,698 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:23:14,703 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=c9f361fca65541fdbc96e9e9ad5b4599 "HTTP/1.1 202 Accepted"
+2026-06-20 16:23:14,758 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 19358332-be2b-4da1-b46f-faa50619a774.')
+2026-06-20 16:23:15,426 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:23:43,813 - asyncio - ERROR - an error occurred during closing of asynchronous generator <async_generator object sse_client at 0x7f588026a840>
+asyncgen: <async_generator object sse_client at 0x7f588026a840>
+  + Exception Group Traceback (most recent call last):
+  |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 811, in __aexit__
+  |     raise BaseExceptionGroup(
+  | exceptiongroup.ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/httpx_sse/_api.py", line 75, in aconnect_sse
+    |     yield EventSource(response)
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 158, in sse_client
+    |     yield read_stream, write_stream
+    | GeneratorExit
+    | 
+    | During handling of the above exception, another exception occurred:
+    | 
+    | Traceback (most recent call last):
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 68, in sse_client
+    |     async with aconnect_sse(
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/contextlib.py", line 217, in __aexit__
+    |     await self.gen.athrow(typ, value, traceback)
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/httpx_sse/_api.py", line 74, in aconnect_sse
+    |     async with client.stream(method, url, headers=headers, **kwargs) as response:
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/contextlib.py", line 249, in __aexit__
+    |     raise RuntimeError("generator didn't stop after athrow()")
+    | RuntimeError: generator didn't stop after athrow()
+    +------------------------------------
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 62, in sse_client
+    async with anyio.create_task_group() as tg:
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 817, in __aexit__
+    if self.cancel_scope.__exit__(type(exc), exc, exc.__traceback__):
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 464, in __exit__
+    raise RuntimeError(
+RuntimeError: Attempted to exit cancel scope in a different task than it was entered in
+2026-06-20 16:24:22,378 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-20 16:24:22,392 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-20 16:24:22,397 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=95bf12021a594a489ff2f8697505778b "HTTP/1.1 202 Accepted"
+2026-06-20 16:24:22,401 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=95bf12021a594a489ff2f8697505778b "HTTP/1.1 202 Accepted"
+2026-06-20 16:24:22,404 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=95bf12021a594a489ff2f8697505778b "HTTP/1.1 202 Accepted"
+2026-06-20 16:24:22,411 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-20 16:24:44,880 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:24:45,131 - langsmith.client - WARNING - Failed to multipart ingest runs: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:24:45,987 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:24:45,997 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 92925192-25a7-4166-a6e5-7e5e91562913.')
+2026-06-20 16:24:46,011 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:24:46,011 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:24:46,017 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=95bf12021a594a489ff2f8697505778b "HTTP/1.1 202 Accepted"
+2026-06-20 16:24:46,033 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=95bf12021a594a489ff2f8697505778b "HTTP/1.1 202 Accepted"
+2026-06-20 16:24:46,037 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 204acfe0-5823-4ab9-8e0e-b908c888b0fb.')
+2026-06-20 16:24:46,055 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID cd9b625b-c297-48be-b82c-e1b7c2758f49.')
+2026-06-20 16:24:46,060 - FreenowAgent - ERROR - inside tool msgss
+2026-06-20 16:24:46,099 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:24:46,745 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:24:47,075 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:24:47,077 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 5ba3b53c-1015-48d3-bbbf-372c794af2b8.')
+2026-06-20 16:24:47,091 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:24:47,095 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=95bf12021a594a489ff2f8697505778b "HTTP/1.1 202 Accepted"
+2026-06-20 16:24:47,104 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID c9de208e-c31f-430d-b953-f711c2a989eb.')
+2026-06-20 16:24:47,110 - FreenowAgent - ERROR - inside tool msgss
+2026-06-20 16:24:47,171 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:24:47,811 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:24:49,397 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:24:49,399 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 3eb96134-cc65-4e84-89f2-f62dee56d478.')
+2026-06-20 16:24:49,405 - FreenowAgent - INFO - Strategist drafted initial plan: INC-002 for £50.0
+2026-06-20 16:24:49,449 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:24:50,106 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:24:50,193 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:24:50,195 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID cf708ed2-55b5-4dac-95ca-d303fa508ce0.')
+2026-06-20 16:24:50,212 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:24:50,218 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=95bf12021a594a489ff2f8697505778b "HTTP/1.1 202 Accepted"
+2026-06-20 16:24:50,463 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 8b922932-29d1-4d74-b502-83d51a2e517c.')
+2026-06-20 16:24:50,515 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:24:51,178 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:24:51,771 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:24:51,773 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID d9a71e34-d9c5-46b8-91db-1d06dc80cea4.')
+2026-06-20 16:24:51,777 - FreenowAgent - INFO - Critic Decision: REJECTED
+2026-06-20 16:24:51,932 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:24:52,593 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:24:53,781 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:24:53,783 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 1a16d47d-e108-4bb8-b579-b252515bab98.')
+2026-06-20 16:24:53,792 - FreenowAgent - INFO - Strategist revised plan to: INC-007 for £75.0
+2026-06-20 16:24:53,843 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:24:54,508 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:24:54,510 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:24:54,512 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 0b82efad-d464-464a-b7be-bb102c0e435e.')
+2026-06-20 16:24:54,527 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:24:54,531 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=95bf12021a594a489ff2f8697505778b "HTTP/1.1 202 Accepted"
+2026-06-20 16:24:54,734 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 6265ab96-74b2-4a03-a6f8-529406b23272.')
+2026-06-20 16:24:54,784 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:24:55,440 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:24:56,327 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:24:56,329 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID b57a5406-3963-4a4a-a032-7199e1e26dd2.')
+2026-06-20 16:24:56,333 - FreenowAgent - INFO - Critic Decision: REJECTED
+2026-06-20 16:24:56,379 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:24:57,037 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:24:58,061 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:24:58,063 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID e517d624-7379-4341-811e-2a05b622c123.')
+2026-06-20 16:24:58,069 - FreenowAgent - INFO - Strategist revised plan to: INC-001 for £25.0
+2026-06-20 16:24:58,104 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:24:58,776 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:24:58,878 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:24:58,883 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID f48dac78-bf8c-413d-ac3f-ca16f6b5c3ed.')
+2026-06-20 16:24:58,899 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:24:58,903 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=95bf12021a594a489ff2f8697505778b "HTTP/1.1 202 Accepted"
+2026-06-20 16:24:59,137 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 0fb8cdc6-3ae6-4283-bf3a-2242f2d212ac.')
+2026-06-20 16:24:59,177 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:24:59,847 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:25:00,280 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:25:00,281 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 308eb5ab-43d5-4fa8-8ab2-1ad7faa191ab.')
+2026-06-20 16:25:00,286 - FreenowAgent - INFO - Critic Decision: APPROVED
+2026-06-20 16:25:00,295 - FreenowAgent - INFO - Executing ticket resolution for: T-1001
+2026-06-20 16:25:00,296 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:25:00,300 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=95bf12021a594a489ff2f8697505778b "HTTP/1.1 202 Accepted"
+2026-06-20 16:25:00,338 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 04b2e630-f500-4f37-add9-18e6c2755ae9.')
+2026-06-20 16:25:00,989 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:26:44,543 - asyncio - ERROR - an error occurred during closing of asynchronous generator <async_generator object sse_client at 0x7fea8fa7e8c0>
+asyncgen: <async_generator object sse_client at 0x7fea8fa7e8c0>
+  + Exception Group Traceback (most recent call last):
+  |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 811, in __aexit__
+  |     raise BaseExceptionGroup(
+  | exceptiongroup.ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/httpx_sse/_api.py", line 75, in aconnect_sse
+    |     yield EventSource(response)
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 158, in sse_client
+    |     yield read_stream, write_stream
+    | GeneratorExit
+    | 
+    | During handling of the above exception, another exception occurred:
+    | 
+    | Traceback (most recent call last):
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 68, in sse_client
+    |     async with aconnect_sse(
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/contextlib.py", line 217, in __aexit__
+    |     await self.gen.athrow(typ, value, traceback)
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/httpx_sse/_api.py", line 74, in aconnect_sse
+    |     async with client.stream(method, url, headers=headers, **kwargs) as response:
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/contextlib.py", line 249, in __aexit__
+    |     raise RuntimeError("generator didn't stop after athrow()")
+    | RuntimeError: generator didn't stop after athrow()
+    +------------------------------------
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 62, in sse_client
+    async with anyio.create_task_group() as tg:
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 817, in __aexit__
+    if self.cancel_scope.__exit__(type(exc), exc, exc.__traceback__):
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 464, in __exit__
+    raise RuntimeError(
+RuntimeError: Attempted to exit cancel scope in a different task than it was entered in
+2026-06-20 16:26:46,397 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-20 16:26:46,411 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-20 16:26:46,416 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=25aea1b770a04ec0ab7b7d35004e4d0b "HTTP/1.1 202 Accepted"
+2026-06-20 16:26:46,420 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=25aea1b770a04ec0ab7b7d35004e4d0b "HTTP/1.1 202 Accepted"
+2026-06-20 16:26:46,423 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=25aea1b770a04ec0ab7b7d35004e4d0b "HTTP/1.1 202 Accepted"
+2026-06-20 16:26:46,428 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-20 16:26:53,338 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:26:53,516 - langsmith.client - WARNING - Failed to multipart ingest runs: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:26:53,992 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:26:54,563 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:26:54,569 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID e3dea605-0139-48c5-8ebe-a560730d95b6.')
+2026-06-20 16:26:54,581 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:26:54,581 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:26:54,589 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=25aea1b770a04ec0ab7b7d35004e4d0b "HTTP/1.1 202 Accepted"
+2026-06-20 16:26:54,608 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=25aea1b770a04ec0ab7b7d35004e4d0b "HTTP/1.1 202 Accepted"
+2026-06-20 16:26:54,611 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 3ab4421c-bc9b-4ebe-9d02-cfb4dd478a80.')
+2026-06-20 16:26:54,628 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 7e5e4eb9-959a-4c5f-9076-68bd89ce4032.')
+2026-06-20 16:26:54,633 - FreenowAgent - ERROR - inside tool msgss
+2026-06-20 16:26:54,669 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:26:55,335 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:26:55,606 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:26:55,611 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 9eb64502-7bcf-48b6-84b8-7db51d0d6b20.')
+2026-06-20 16:26:55,622 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:26:55,626 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=25aea1b770a04ec0ab7b7d35004e4d0b "HTTP/1.1 202 Accepted"
+2026-06-20 16:26:55,632 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID a4e2f18d-2174-4b0a-91e0-ec594aa065f5.')
+2026-06-20 16:26:55,637 - FreenowAgent - ERROR - inside tool msgss
+2026-06-20 16:26:55,678 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:26:56,340 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:26:57,467 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:26:57,468 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 6a512ee2-cb18-4751-a177-a12eb9b8935a.')
+2026-06-20 16:26:57,472 - FreenowAgent - INFO - Strategist drafted initial plan: INC-002 for £50.0
+2026-06-20 16:26:57,504 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:26:58,161 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:26:58,255 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:26:58,256 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 096ea822-63d0-413b-a4d7-14ba4cdd3ffa.')
+2026-06-20 16:26:58,269 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:26:58,272 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=25aea1b770a04ec0ab7b7d35004e4d0b "HTTP/1.1 202 Accepted"
+2026-06-20 16:26:58,505 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 4ad0f9f2-cd9a-466f-858d-8a2ff291909e.')
+2026-06-20 16:26:58,545 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:26:59,185 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:27:00,176 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:27:00,179 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 8d7b2b9d-5ed5-41d3-a211-6149dce98ced.')
+2026-06-20 16:27:00,184 - FreenowAgent - INFO - Critic Decision: REJECTED
+2026-06-20 16:27:00,309 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:27:00,962 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:27:01,852 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:27:01,854 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID de3768b1-c2c9-41d6-9fce-9687d9368ce4.')
+2026-06-20 16:27:01,865 - FreenowAgent - INFO - Strategist revised plan to: INC-001 for £25.0
+2026-06-20 16:27:01,918 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:27:02,563 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:27:02,973 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:27:02,983 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 1bf0774b-4240-43bf-b32d-fb0cca7e76fc.')
+2026-06-20 16:27:02,996 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:27:03,000 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=25aea1b770a04ec0ab7b7d35004e4d0b "HTTP/1.1 202 Accepted"
+2026-06-20 16:27:03,199 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 925ab0cf-d618-42e2-a329-e8647b214419.')
+2026-06-20 16:27:03,245 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:27:03,883 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:27:05,087 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:27:05,089 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 7c207c89-6fe1-4dc0-aee6-4f19b7e84d23.')
+2026-06-20 16:27:05,095 - FreenowAgent - INFO - Critic Decision: APPROVED
+2026-06-20 16:27:05,104 - FreenowAgent - INFO - Executing ticket resolution for: T-1001
+2026-06-20 16:27:05,105 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:27:05,109 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=25aea1b770a04ec0ab7b7d35004e4d0b "HTTP/1.1 202 Accepted"
+2026-06-20 16:27:05,134 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 320fd1e6-a829-42c1-a45f-dd13c64be63e.')
+2026-06-20 16:27:05,791 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:31:10,356 - asyncio - ERROR - an error occurred during closing of asynchronous generator <async_generator object sse_client at 0x7f14588e28c0>
+asyncgen: <async_generator object sse_client at 0x7f14588e28c0>
+  + Exception Group Traceback (most recent call last):
+  |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 811, in __aexit__
+  |     raise BaseExceptionGroup(
+  | exceptiongroup.ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/httpx_sse/_api.py", line 75, in aconnect_sse
+    |     yield EventSource(response)
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 158, in sse_client
+    |     yield read_stream, write_stream
+    | GeneratorExit
+    | 
+    | During handling of the above exception, another exception occurred:
+    | 
+    | Traceback (most recent call last):
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 68, in sse_client
+    |     async with aconnect_sse(
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/contextlib.py", line 217, in __aexit__
+    |     await self.gen.athrow(typ, value, traceback)
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/httpx_sse/_api.py", line 74, in aconnect_sse
+    |     async with client.stream(method, url, headers=headers, **kwargs) as response:
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/contextlib.py", line 249, in __aexit__
+    |     raise RuntimeError("generator didn't stop after athrow()")
+    | RuntimeError: generator didn't stop after athrow()
+    +------------------------------------
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 62, in sse_client
+    async with anyio.create_task_group() as tg:
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 817, in __aexit__
+    if self.cancel_scope.__exit__(type(exc), exc, exc.__traceback__):
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 464, in __exit__
+    raise RuntimeError(
+RuntimeError: Attempted to exit cancel scope in a different task than it was entered in
+2026-06-20 16:32:10,115 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-20 16:32:10,132 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-20 16:32:10,137 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=61a9665dc85d45408762d8fd07632afb "HTTP/1.1 202 Accepted"
+2026-06-20 16:32:10,142 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=61a9665dc85d45408762d8fd07632afb "HTTP/1.1 202 Accepted"
+2026-06-20 16:32:10,145 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=61a9665dc85d45408762d8fd07632afb "HTTP/1.1 202 Accepted"
+2026-06-20 16:32:10,152 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-20 16:33:04,158 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:33:04,457 - langsmith.client - WARNING - Failed to multipart ingest runs: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:33:05,427 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:33:05,433 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID d553d781-9c64-41ab-b0a0-c78d0eac245b.')
+2026-06-20 16:33:05,444 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:33:05,444 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:33:05,452 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=61a9665dc85d45408762d8fd07632afb "HTTP/1.1 202 Accepted"
+2026-06-20 16:33:05,476 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=61a9665dc85d45408762d8fd07632afb "HTTP/1.1 202 Accepted"
+2026-06-20 16:33:05,482 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 43bd3edf-536c-4f16-b687-a24290edc3ee.')
+2026-06-20 16:33:05,504 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 4b106f1a-85b1-47f8-a2c1-634e68e97bde.')
+2026-06-20 16:33:05,509 - FreenowAgent - ERROR - inside tool msgss
+2026-06-20 16:33:05,545 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:33:06,187 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:33:06,346 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:33:06,348 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 0c7fb708-1e47-4bd2-928c-9e0166abdae7.')
+2026-06-20 16:33:06,360 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:33:06,364 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=61a9665dc85d45408762d8fd07632afb "HTTP/1.1 202 Accepted"
+2026-06-20 16:33:06,370 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 68f55a62-f435-4ac7-aba7-be4c1e5af971.')
+2026-06-20 16:33:06,374 - FreenowAgent - ERROR - inside tool msgss
+2026-06-20 16:33:06,410 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:33:07,072 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:33:08,179 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:33:08,180 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 2f57ef52-e4c3-4594-afe5-b20e71bacd2b.')
+2026-06-20 16:33:08,188 - FreenowAgent - INFO - Strategist drafted initial plan: INC-002 for £50.0
+2026-06-20 16:33:08,226 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:33:08,868 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:33:09,044 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:33:09,045 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 46629f8c-73f8-42f3-a2b6-13d7828e3ba4.')
+2026-06-20 16:33:09,057 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:33:09,061 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=61a9665dc85d45408762d8fd07632afb "HTTP/1.1 202 Accepted"
+2026-06-20 16:33:09,268 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID fd628fc8-76b7-4615-959f-ddf14a863901.')
+2026-06-20 16:33:09,315 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:33:09,992 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:33:11,084 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:33:11,086 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID fb2fea0c-512d-4e35-a377-67478dd50b8e.')
+2026-06-20 16:33:11,092 - FreenowAgent - INFO - Critic Decision: REJECTED
+2026-06-20 16:33:11,232 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:33:11,868 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:33:13,448 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:33:13,455 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 73f72c09-d764-4770-bb03-0109390cec29.')
+2026-06-20 16:33:13,459 - FreenowAgent - INFO - Strategist revised plan to: INC-001 for £25.0
+2026-06-20 16:33:13,490 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:33:14,145 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:33:14,286 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:33:14,288 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID ecb43e18-a644-4d14-a5e0-493854e86b01.')
+2026-06-20 16:33:14,299 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:33:14,307 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=61a9665dc85d45408762d8fd07632afb "HTTP/1.1 202 Accepted"
+2026-06-20 16:33:14,527 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 7f745f22-1b5e-46b7-947c-f8ac0039d486.')
+2026-06-20 16:33:14,564 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:33:15,206 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:33:15,809 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:33:15,811 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID ac1cb3cf-138f-451f-bf91-394fa3d1af0c.')
+2026-06-20 16:33:15,819 - FreenowAgent - INFO - Critic Decision: APPROVED
+2026-06-20 16:33:15,830 - FreenowAgent - INFO - Executing ticket resolution for: T-1001
+2026-06-20 16:33:15,831 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:33:15,835 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=61a9665dc85d45408762d8fd07632afb "HTTP/1.1 202 Accepted"
+2026-06-20 16:33:15,856 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 492ec9a1-8a34-43be-81a1-bae2296362a9.')
+2026-06-20 16:33:16,516 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:33:30,610 - asyncio - ERROR - an error occurred during closing of asynchronous generator <async_generator object sse_client at 0x7f0366f868c0>
+asyncgen: <async_generator object sse_client at 0x7f0366f868c0>
+  + Exception Group Traceback (most recent call last):
+  |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 811, in __aexit__
+  |     raise BaseExceptionGroup(
+  | exceptiongroup.ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/httpx_sse/_api.py", line 75, in aconnect_sse
+    |     yield EventSource(response)
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 158, in sse_client
+    |     yield read_stream, write_stream
+    | GeneratorExit
+    | 
+    | During handling of the above exception, another exception occurred:
+    | 
+    | Traceback (most recent call last):
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 68, in sse_client
+    |     async with aconnect_sse(
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/contextlib.py", line 217, in __aexit__
+    |     await self.gen.athrow(typ, value, traceback)
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/httpx_sse/_api.py", line 74, in aconnect_sse
+    |     async with client.stream(method, url, headers=headers, **kwargs) as response:
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/contextlib.py", line 249, in __aexit__
+    |     raise RuntimeError("generator didn't stop after athrow()")
+    | RuntimeError: generator didn't stop after athrow()
+    +------------------------------------
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 62, in sse_client
+    async with anyio.create_task_group() as tg:
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 817, in __aexit__
+    if self.cancel_scope.__exit__(type(exc), exc, exc.__traceback__):
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 464, in __exit__
+    raise RuntimeError(
+RuntimeError: Attempted to exit cancel scope in a different task than it was entered in
+2026-06-20 16:36:29,034 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-20 16:36:29,053 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-20 16:36:29,060 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=abc867686ef14059905356b93d19a0ce "HTTP/1.1 202 Accepted"
+2026-06-20 16:36:29,067 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=abc867686ef14059905356b93d19a0ce "HTTP/1.1 202 Accepted"
+2026-06-20 16:36:29,071 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=abc867686ef14059905356b93d19a0ce "HTTP/1.1 202 Accepted"
+2026-06-20 16:36:29,081 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-20 16:36:36,470 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:36:36,662 - langsmith.client - WARNING - Failed to multipart ingest runs: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:36:37,126 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:36:37,744 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:36:37,760 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID e748baa3-065f-4cea-ab1d-ce781e4387fc.')
+2026-06-20 16:36:37,770 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:36:37,770 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:36:37,775 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=abc867686ef14059905356b93d19a0ce "HTTP/1.1 202 Accepted"
+2026-06-20 16:36:37,794 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=abc867686ef14059905356b93d19a0ce "HTTP/1.1 202 Accepted"
+2026-06-20 16:36:37,798 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 8af6bf63-7c94-45b0-b542-19358ee8d7d3.')
+2026-06-20 16:36:37,818 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 0e4b82c6-7eec-4d39-9789-f65bc1e64860.')
+2026-06-20 16:36:37,822 - FreenowAgent - ERROR - inside tool msgss
+2026-06-20 16:36:37,859 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:36:38,505 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:36:38,690 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:36:38,692 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 24bc6513-faaa-4a81-9e01-521340687d85.')
+2026-06-20 16:36:38,705 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:36:38,708 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=abc867686ef14059905356b93d19a0ce "HTTP/1.1 202 Accepted"
+2026-06-20 16:36:38,716 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID cfdd0265-073e-4cc3-b0b3-2bcfe12d46e1.')
+2026-06-20 16:36:38,722 - FreenowAgent - ERROR - inside tool msgss
+2026-06-20 16:36:38,756 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:36:39,399 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:36:40,840 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:36:40,842 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 2ca204c0-2501-4df1-882d-c3bbfa9b2782.')
+2026-06-20 16:36:40,849 - FreenowAgent - INFO - Strategist drafted initial plan: INC-002 for £50.0
+2026-06-20 16:36:40,890 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:36:41,540 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:36:41,677 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:36:41,680 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 405068da-0f06-4d77-bb6f-402f7fbdfdea.')
+2026-06-20 16:36:41,690 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:36:41,693 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=abc867686ef14059905356b93d19a0ce "HTTP/1.1 202 Accepted"
+2026-06-20 16:36:42,322 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 3e486b2e-20ff-452b-8137-64eeb4c6df99.')
+2026-06-20 16:36:42,335 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:36:42,359 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:36:43,005 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:36:44,084 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:36:44,086 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 2fffa936-8df4-4225-beb3-ba931717169a.')
+2026-06-20 16:36:44,093 - FreenowAgent - INFO - Critic Decision: REJECTED
+2026-06-20 16:36:44,209 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:36:44,855 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:36:46,694 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:36:46,695 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 00a8510f-2b1b-43b8-bcbf-58ce7edce6c1.')
+2026-06-20 16:36:46,701 - FreenowAgent - INFO - Strategist revised plan to: INC-001 for £25.0
+2026-06-20 16:36:46,736 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:36:47,380 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:36:47,486 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:36:47,487 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 855c2550-56ae-4fa7-bd76-06dff44dcfd5.')
+2026-06-20 16:36:47,498 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:36:47,504 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=abc867686ef14059905356b93d19a0ce "HTTP/1.1 202 Accepted"
+2026-06-20 16:36:48,141 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:36:48,663 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID b85ef4f2-8631-482c-a78b-8341ae555a9a.')
+2026-06-20 16:36:48,697 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:36:49,341 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:36:49,974 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:36:49,975 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID b01aa721-7925-44db-9b7a-cbdbee6b52ba.')
+2026-06-20 16:36:49,982 - FreenowAgent - INFO - Critic Decision: APPROVED
+2026-06-20 16:36:49,990 - FreenowAgent - INFO - Executing ticket resolution for: T-1001
+2026-06-20 16:36:49,991 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:36:49,995 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=abc867686ef14059905356b93d19a0ce "HTTP/1.1 202 Accepted"
+2026-06-20 16:36:50,016 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 20f8ba62-ebe6-4a68-b874-f7fd52ae45e4.')
+2026-06-20 16:36:50,665 - langsmith.client - WARNING - Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n')
+2026-06-20 16:41:06,275 - asyncio - ERROR - an error occurred during closing of asynchronous generator <async_generator object sse_client at 0x7f621db968c0>
+asyncgen: <async_generator object sse_client at 0x7f621db968c0>
+  + Exception Group Traceback (most recent call last):
+  |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 811, in __aexit__
+  |     raise BaseExceptionGroup(
+  | exceptiongroup.ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/httpx_sse/_api.py", line 75, in aconnect_sse
+    |     yield EventSource(response)
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 158, in sse_client
+    |     yield read_stream, write_stream
+    | GeneratorExit
+    | 
+    | During handling of the above exception, another exception occurred:
+    | 
+    | Traceback (most recent call last):
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 68, in sse_client
+    |     async with aconnect_sse(
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/contextlib.py", line 217, in __aexit__
+    |     await self.gen.athrow(typ, value, traceback)
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/httpx_sse/_api.py", line 74, in aconnect_sse
+    |     async with client.stream(method, url, headers=headers, **kwargs) as response:
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/contextlib.py", line 249, in __aexit__
+    |     raise RuntimeError("generator didn't stop after athrow()")
+    | RuntimeError: generator didn't stop after athrow()
+    +------------------------------------
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 62, in sse_client
+    async with anyio.create_task_group() as tg:
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 817, in __aexit__
+    if self.cancel_scope.__exit__(type(exc), exc, exc.__traceback__):
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 464, in __exit__
+    raise RuntimeError(
+RuntimeError: Attempted to exit cancel scope in a different task than it was entered in
+2026-06-20 16:59:11,951 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-20 16:59:11,972 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-20 16:59:11,977 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=30679eddda1648acaf7cf0fbcb78107e "HTTP/1.1 202 Accepted"
+2026-06-20 16:59:11,981 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=30679eddda1648acaf7cf0fbcb78107e "HTTP/1.1 202 Accepted"
+2026-06-20 16:59:11,983 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=30679eddda1648acaf7cf0fbcb78107e "HTTP/1.1 202 Accepted"
+2026-06-20 16:59:11,991 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-20 16:59:22,894 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:59:24,988 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:59:24,994 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 40ef7ab4-fcca-41bc-a88c-0695a1046104.')
+2026-06-20 16:59:25,006 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:59:25,006 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:59:25,011 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=30679eddda1648acaf7cf0fbcb78107e "HTTP/1.1 202 Accepted"
+2026-06-20 16:59:25,033 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=30679eddda1648acaf7cf0fbcb78107e "HTTP/1.1 202 Accepted"
+2026-06-20 16:59:25,036 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 54a5da44-bff1-40fe-a1df-494be87cc334.')
+2026-06-20 16:59:25,054 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 14c6f0d8-1433-409c-ad88-27ad77cd3571.')
+2026-06-20 16:59:25,059 - FreenowAgent - ERROR - inside tool msgss
+2026-06-20 16:59:25,102 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:59:26,212 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:59:26,214 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 04b24d94-6b82-4b26-a432-431777375bd1.')
+2026-06-20 16:59:26,225 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:59:26,228 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=30679eddda1648acaf7cf0fbcb78107e "HTTP/1.1 202 Accepted"
+2026-06-20 16:59:26,235 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 71d3d928-a4f5-4bfa-9825-8d7783169da4.')
+2026-06-20 16:59:26,241 - FreenowAgent - ERROR - inside tool msgss
+2026-06-20 16:59:26,276 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:59:28,013 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:59:28,015 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 0bd1d236-6cef-4b0e-ae02-6a52eb44b6f0.')
+2026-06-20 16:59:28,020 - FreenowAgent - INFO - Strategist drafted initial plan: INC-002 for £50.0
+2026-06-20 16:59:28,056 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:59:29,143 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:59:29,147 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID fa5cd257-b5c1-4b68-a31c-0b5945517e1c.')
+2026-06-20 16:59:29,160 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:59:29,163 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=30679eddda1648acaf7cf0fbcb78107e "HTTP/1.1 202 Accepted"
+2026-06-20 16:59:30,062 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID f9ab9dc3-5fd5-47c0-89f9-0968bd9499ea.')
+2026-06-20 16:59:30,096 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:59:31,214 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:59:31,215 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 24979c9b-f288-4e7e-96ea-1e08d74c0662.')
+2026-06-20 16:59:31,221 - FreenowAgent - INFO - Critic Decision: REJECTED
+2026-06-20 16:59:31,332 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:59:33,003 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:59:33,004 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 347d6ef5-32a1-42f2-b1e3-cd01bafda1b8.')
+2026-06-20 16:59:33,010 - FreenowAgent - INFO - Strategist revised plan to: INC-001 for £25.0
+2026-06-20 16:59:33,045 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:59:33,736 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:59:33,738 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID e1ccd903-16b6-4110-bf54-575f772b36d3.')
+2026-06-20 16:59:33,748 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:59:33,753 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=30679eddda1648acaf7cf0fbcb78107e "HTTP/1.1 202 Accepted"
+2026-06-20 16:59:34,900 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID dcc486d8-a613-4afe-8e9a-834f65eaf7bd.')
+2026-06-20 16:59:34,954 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:59:35,907 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 16:59:35,908 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID cc1cd851-63be-4566-9df7-66c25309f09a.')
+2026-06-20 16:59:35,912 - FreenowAgent - INFO - Critic Decision: APPROVED
+2026-06-20 16:59:35,921 - FreenowAgent - INFO - Executing ticket resolution for: T-1001
+2026-06-20 16:59:35,922 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 16:59:35,926 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=30679eddda1648acaf7cf0fbcb78107e "HTTP/1.1 202 Accepted"
+2026-06-20 16:59:35,950 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID b5c7cc86-fe0b-4a48-8d0c-bb595a1bc274.')
+2026-06-20 17:05:29,576 - asyncio - ERROR - an error occurred during closing of asynchronous generator <async_generator object sse_client at 0x7f511c0b28c0>
+asyncgen: <async_generator object sse_client at 0x7f511c0b28c0>
+  + Exception Group Traceback (most recent call last):
+  |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 811, in __aexit__
+  |     raise BaseExceptionGroup(
+  | exceptiongroup.ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/httpx_sse/_api.py", line 75, in aconnect_sse
+    |     yield EventSource(response)
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 158, in sse_client
+    |     yield read_stream, write_stream
+    | GeneratorExit
+    | 
+    | During handling of the above exception, another exception occurred:
+    | 
+    | Traceback (most recent call last):
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 68, in sse_client
+    |     async with aconnect_sse(
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/contextlib.py", line 217, in __aexit__
+    |     await self.gen.athrow(typ, value, traceback)
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/httpx_sse/_api.py", line 74, in aconnect_sse
+    |     async with client.stream(method, url, headers=headers, **kwargs) as response:
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/contextlib.py", line 249, in __aexit__
+    |     raise RuntimeError("generator didn't stop after athrow()")
+    | RuntimeError: generator didn't stop after athrow()
+    +------------------------------------
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 62, in sse_client
+    async with anyio.create_task_group() as tg:
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 817, in __aexit__
+    if self.cancel_scope.__exit__(type(exc), exc, exc.__traceback__):
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 464, in __exit__
+    raise RuntimeError(
+RuntimeError: Attempted to exit cancel scope in a different task than it was entered in

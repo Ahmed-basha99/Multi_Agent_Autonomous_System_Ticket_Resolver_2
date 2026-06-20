@@ -1,4 +1,3 @@
-import re
 import json
 import logging
 from typing import TypedDict, Annotated, Sequence, Literal
@@ -12,10 +11,15 @@ from langgraph.prebuilt import ToolNode
 from langchain_core.messages import RemoveMessage
 from client.mcp_client import FreenowMCPClient
 from langgraph.checkpoint.memory import MemorySaver
+from dotenv import load_dotenv
+from langchain_core.tracers.context import tracing_v2_enabled
+
+
+
 # ==========================================
 # 0. LOGGING & CONFIGURATION
 # ==========================================
-
+load_dotenv()
 # Set up basic structured logging
 logging.basicConfig(
     level=logging.INFO, 
@@ -426,10 +430,11 @@ async def build_and_run_graph(user_query: str):
         print("-" * 60)
         
         # Only pass the NEW message to the graph. MemorySaver handles the history.
-        async for event in app.astream({"messages": [HumanMessage(content=user_input)], "user_query": user_input}, config):
-            for node_name in event.keys():
-                if node_name != "__end__":
-                    print(f" ⚙️  [System] Processing via {node_name.upper()}...")
+        with tracing_v2_enabled(project_name="freenow_assessment"):
+            async for event in app.astream({"messages": [HumanMessage(content=user_input)], "user_query": user_input}, config):
+                for node_name in event.keys():
+                    if node_name != "__end__":
+                        print(f" ⚙️  [System] Processing via {node_name.upper()}...")
                     
         # Grab the state of the thread to print the final answer
         current_state = app.get_state(config).values

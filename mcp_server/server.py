@@ -9,7 +9,8 @@ from openai import OpenAI
 from mcp.server.fastmcp import FastMCP
 from datetime import datetime
 from external_services.incentive_service_mock import IncentiveService
-
+from dotenv import load_dotenv
+    
 mcp = FastMCP("Freenow Data Server")
 
 script_dir = os.path.dirname(os.path.abspath(__file__))
