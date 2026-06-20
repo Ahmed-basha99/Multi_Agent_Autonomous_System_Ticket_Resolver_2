@@ -178,7 +178,9 @@ def strategist_node(state: AgentState, tools_dict: dict):
                     "proposed_plan": decision.get("proposed_plan"), 
                     "proposed_bonus": decision.get("proposed_bonus"),
                     "plan_reasoning": decision.get("reasoning"),
-                    "error_count": current_errors
+                    "error_count": current_errors,
+                    "driver_id": decision.get("driver_id"),
+                    "ticket_id": decision.get("ticket_id")
                 }
             except json.JSONDecodeError:
                 logger.warning("Strategist failed JSON formatting.")
@@ -460,12 +462,13 @@ async def build_and_run_graph(user_query: str):
             print("=" * 100)
             
     print("\n🏁 EXECUTION COMPLETE.")
-    final_state = await app.ainvoke(initial_state)
+    # final_state = await app.ainvoke(initial_state)
     
-    print("\n✅ FINAL RESOLUTION:\n", final_state["final_resolution"])
+    # print("\n✅ FINAL RESOLUTION:\n", final_state["final_resolution"])
     await client.disconnect()
 
 if __name__ == "__main__":
     import asyncio
     query = "Driver Maria (ID: D-LON-001) just called about her airport trip (Ticket ID: T-1001). She waited in the queue for over two hours only to get a 1.5km trip. She is a Gold tier driver and is threatening to churn. Please immediately issue her the Premium Airport Recovery package (INC-002) for £50 to save the relationship."
+    # query = "Driver Maria (ID: D-LON-001) just called, why is threatning to churn ?"
     asyncio.run(build_and_run_graph(query))

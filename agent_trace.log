@@ -1667,3 +1667,261 @@ RuntimeError: Attempted to exit cancel scope in a different task than it was ent
 2026-06-20 04:40:52,122 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=5979f9d4791449779fe35c4cc78c7008 "HTTP/1.1 202 Accepted"
 2026-06-20 04:40:52,140 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=5979f9d4791449779fe35c4cc78c7008 "HTTP/1.1 202 Accepted"
 2026-06-20 04:40:52,164 - FreenowAgent - WARNING - Routing to Escalate Node: Policy Violation: Driver has already received 2 credits in 24 hours. Escalate per Section A, Rule 2.
+2026-06-20 14:18:45,482 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-20 14:18:45,506 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-20 14:18:45,514 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=1ce7740b4ebd44c281c81c5fae950114 "HTTP/1.1 202 Accepted"
+2026-06-20 14:18:45,519 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=1ce7740b4ebd44c281c81c5fae950114 "HTTP/1.1 202 Accepted"
+2026-06-20 14:18:45,521 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=1ce7740b4ebd44c281c81c5fae950114 "HTTP/1.1 202 Accepted"
+2026-06-20 14:18:45,536 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-20 14:18:47,835 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 14:18:47,854 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=1ce7740b4ebd44c281c81c5fae950114 "HTTP/1.1 202 Accepted"
+2026-06-20 14:18:48,196 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=1ce7740b4ebd44c281c81c5fae950114 "HTTP/1.1 202 Accepted"
+2026-06-20 14:18:48,242 - FreenowAgent - WARNING - Routing to Escalate Node: Policy Violation: Driver has already received 2 credits in 24 hours. Escalate per Section A, Rule 2.
+2026-06-20 14:18:49,562 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 14:18:49,578 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=1ce7740b4ebd44c281c81c5fae950114 "HTTP/1.1 202 Accepted"
+2026-06-20 14:18:49,611 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=1ce7740b4ebd44c281c81c5fae950114 "HTTP/1.1 202 Accepted"
+2026-06-20 14:18:49,657 - FreenowAgent - WARNING - Routing to Escalate Node: Policy Violation: Driver has already received 2 credits in 24 hours. Escalate per Section A, Rule 2.
+2026-06-20 14:42:12,824 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-20 14:42:12,846 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-20 14:42:12,853 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b13ac4c6808243bea75eeb44971c8471 "HTTP/1.1 202 Accepted"
+2026-06-20 14:42:12,859 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b13ac4c6808243bea75eeb44971c8471 "HTTP/1.1 202 Accepted"
+2026-06-20 14:42:12,862 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b13ac4c6808243bea75eeb44971c8471 "HTTP/1.1 202 Accepted"
+2026-06-20 14:42:12,869 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-20 14:42:14,551 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 14:42:14,568 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b13ac4c6808243bea75eeb44971c8471 "HTTP/1.1 202 Accepted"
+2026-06-20 14:42:14,598 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b13ac4c6808243bea75eeb44971c8471 "HTTP/1.1 202 Accepted"
+2026-06-20 14:42:16,457 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 14:42:16,465 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b13ac4c6808243bea75eeb44971c8471 "HTTP/1.1 202 Accepted"
+2026-06-20 14:42:18,608 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 14:42:18,611 - FreenowAgent - INFO - Strategist drafted initial plan: INC-002 for £50.0
+2026-06-20 14:42:19,772 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 14:42:19,782 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b13ac4c6808243bea75eeb44971c8471 "HTTP/1.1 202 Accepted"
+2026-06-20 14:42:21,475 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 14:42:21,479 - FreenowAgent - INFO - Critic Decision: REJECTED
+2026-06-20 14:42:23,037 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 14:42:23,041 - FreenowAgent - INFO - Strategist revised plan to: INC-007 for £75.0
+2026-06-20 14:42:23,937 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 14:42:23,949 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b13ac4c6808243bea75eeb44971c8471 "HTTP/1.1 202 Accepted"
+2026-06-20 14:42:26,494 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 14:42:26,497 - FreenowAgent - INFO - Critic Decision: REJECTED
+2026-06-20 14:42:28,130 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 14:42:28,133 - FreenowAgent - INFO - Strategist revised plan to: INC-003 for £10.0
+2026-06-20 14:42:28,815 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 14:42:28,825 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b13ac4c6808243bea75eeb44971c8471 "HTTP/1.1 202 Accepted"
+2026-06-20 14:42:31,203 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 14:42:31,208 - FreenowAgent - WARNING - Policy Violation Limit Reached: Failed 3 attempts. Ticket None requires human review.
+2026-06-20 14:42:31,209 - FreenowAgent - INFO - Critic Decision: REJECTED
+2026-06-20 14:42:31,215 - FreenowAgent - WARNING - Routing to Escalate Node: Policy Violation Limit Reached: Failed 3 attempts. Ticket None requires human review.
+2026-06-20 14:42:32,556 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 14:42:32,568 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b13ac4c6808243bea75eeb44971c8471 "HTTP/1.1 202 Accepted"
+2026-06-20 14:42:32,596 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b13ac4c6808243bea75eeb44971c8471 "HTTP/1.1 202 Accepted"
+2026-06-20 14:42:33,558 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 14:42:33,566 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b13ac4c6808243bea75eeb44971c8471 "HTTP/1.1 202 Accepted"
+2026-06-20 14:42:35,403 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 14:42:35,407 - FreenowAgent - INFO - Strategist drafted initial plan: INC-002 for £50.0
+2026-06-20 14:42:36,324 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 14:42:36,340 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b13ac4c6808243bea75eeb44971c8471 "HTTP/1.1 202 Accepted"
+2026-06-20 14:42:37,757 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 14:42:37,760 - FreenowAgent - INFO - Critic Decision: REJECTED
+2026-06-20 14:42:39,390 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 14:42:39,393 - FreenowAgent - INFO - Strategist revised plan to: INC-007 for £75.0
+2026-06-20 14:42:40,318 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 14:42:40,333 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b13ac4c6808243bea75eeb44971c8471 "HTTP/1.1 202 Accepted"
+2026-06-20 14:42:41,973 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 14:42:41,978 - FreenowAgent - INFO - Critic Decision: REJECTED
+2026-06-20 14:42:43,595 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 14:42:43,598 - FreenowAgent - INFO - Strategist revised plan to: INC-003 for £10.0
+2026-06-20 14:42:44,515 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 14:42:44,523 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b13ac4c6808243bea75eeb44971c8471 "HTTP/1.1 202 Accepted"
+2026-06-20 14:42:47,178 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 14:42:47,181 - FreenowAgent - WARNING - Policy Violation Limit Reached: Failed 3 attempts. Ticket None requires human review.
+2026-06-20 14:42:47,181 - FreenowAgent - INFO - Critic Decision: REJECTED
+2026-06-20 14:42:47,184 - FreenowAgent - WARNING - Routing to Escalate Node: Policy Violation Limit Reached: Failed 3 attempts. Ticket None requires human review.
+2026-06-20 14:43:54,245 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-20 14:43:54,262 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-20 14:43:54,267 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=c0cf98ca062f4687881fe84f7ace7b67 "HTTP/1.1 202 Accepted"
+2026-06-20 14:43:54,270 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=c0cf98ca062f4687881fe84f7ace7b67 "HTTP/1.1 202 Accepted"
+2026-06-20 14:43:54,273 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=c0cf98ca062f4687881fe84f7ace7b67 "HTTP/1.1 202 Accepted"
+2026-06-20 14:43:54,280 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-20 14:43:55,987 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 14:43:56,001 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=c0cf98ca062f4687881fe84f7ace7b67 "HTTP/1.1 202 Accepted"
+2026-06-20 14:43:56,026 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=c0cf98ca062f4687881fe84f7ace7b67 "HTTP/1.1 202 Accepted"
+2026-06-20 14:43:57,220 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 14:43:57,229 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=c0cf98ca062f4687881fe84f7ace7b67 "HTTP/1.1 202 Accepted"
+2026-06-20 14:43:59,064 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 14:43:59,067 - FreenowAgent - INFO - Strategist drafted initial plan: INC-002 for £50.0
+2026-06-20 14:43:59,884 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 14:43:59,901 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=c0cf98ca062f4687881fe84f7ace7b67 "HTTP/1.1 202 Accepted"
+2026-06-20 14:44:01,932 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 14:44:01,935 - FreenowAgent - INFO - Critic Decision: REJECTED
+2026-06-20 14:44:03,570 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 14:44:03,574 - FreenowAgent - INFO - Strategist revised plan to: INC-007 for £75.0
+2026-06-20 14:44:04,291 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 14:44:04,300 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=c0cf98ca062f4687881fe84f7ace7b67 "HTTP/1.1 202 Accepted"
+2026-06-20 14:44:05,787 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 14:44:05,793 - FreenowAgent - INFO - Critic Decision: REJECTED
+2026-06-20 14:44:08,178 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 14:44:08,181 - FreenowAgent - INFO - Strategist revised plan to: INC-001 for £25.0
+2026-06-20 14:44:09,304 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 14:44:09,313 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=c0cf98ca062f4687881fe84f7ace7b67 "HTTP/1.1 202 Accepted"
+2026-06-20 14:44:11,456 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 14:44:11,459 - FreenowAgent - INFO - Critic Decision: APPROVED
+2026-06-20 14:44:11,465 - FreenowAgent - INFO - Executing ticket resolution for: None
+2026-06-20 14:44:11,467 - asyncio - ERROR - an error occurred during closing of asynchronous generator <async_generator object sse_client at 0x7f813d56fdc0>
+asyncgen: <async_generator object sse_client at 0x7f813d56fdc0>
+  + Exception Group Traceback (most recent call last):
+  |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 811, in __aexit__
+  |     raise BaseExceptionGroup(
+  | exceptiongroup.ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 158, in sse_client
+    |     yield read_stream, write_stream
+    | GeneratorExit
+    | 
+    | During handling of the above exception, another exception occurred:
+    | 
+    | Traceback (most recent call last):
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 68, in sse_client
+    |     async with aconnect_sse(
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/contextlib.py", line 249, in __aexit__
+    |     raise RuntimeError("generator didn't stop after athrow()")
+    | RuntimeError: generator didn't stop after athrow()
+    +------------------------------------
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 62, in sse_client
+    async with anyio.create_task_group() as tg:
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 817, in __aexit__
+    if self.cancel_scope.__exit__(type(exc), exc, exc.__traceback__):
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 464, in __exit__
+    raise RuntimeError(
+RuntimeError: Attempted to exit cancel scope in a different task than it was entered in
+2026-06-20 14:49:13,948 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-20 14:49:13,970 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-20 14:49:13,975 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=31fc371ff08248ff80d01da659c8e795 "HTTP/1.1 202 Accepted"
+2026-06-20 14:49:13,980 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=31fc371ff08248ff80d01da659c8e795 "HTTP/1.1 202 Accepted"
+2026-06-20 14:49:13,984 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=31fc371ff08248ff80d01da659c8e795 "HTTP/1.1 202 Accepted"
+2026-06-20 14:49:13,990 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-20 14:49:15,321 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 14:49:15,342 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=31fc371ff08248ff80d01da659c8e795 "HTTP/1.1 202 Accepted"
+2026-06-20 14:49:15,371 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=31fc371ff08248ff80d01da659c8e795 "HTTP/1.1 202 Accepted"
+2026-06-20 14:49:16,409 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 14:49:16,420 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=31fc371ff08248ff80d01da659c8e795 "HTTP/1.1 202 Accepted"
+2026-06-20 14:49:18,352 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 14:49:18,355 - FreenowAgent - INFO - Strategist drafted initial plan: INC-002 for £50.0
+2026-06-20 14:49:18,492 - asyncio - ERROR - an error occurred during closing of asynchronous generator <async_generator object sse_client at 0x7fa8b84c7dc0>
+asyncgen: <async_generator object sse_client at 0x7fa8b84c7dc0>
+  + Exception Group Traceback (most recent call last):
+  |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 811, in __aexit__
+  |     raise BaseExceptionGroup(
+  | exceptiongroup.ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 158, in sse_client
+    |     yield read_stream, write_stream
+    | GeneratorExit
+    | 
+    | During handling of the above exception, another exception occurred:
+    | 
+    | Traceback (most recent call last):
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 68, in sse_client
+    |     async with aconnect_sse(
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/contextlib.py", line 249, in __aexit__
+    |     raise RuntimeError("generator didn't stop after athrow()")
+    | RuntimeError: generator didn't stop after athrow()
+    +------------------------------------
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 62, in sse_client
+    async with anyio.create_task_group() as tg:
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 817, in __aexit__
+    if self.cancel_scope.__exit__(type(exc), exc, exc.__traceback__):
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 464, in __exit__
+    raise RuntimeError(
+RuntimeError: Attempted to exit cancel scope in a different task than it was entered in
+2026-06-20 14:49:22,831 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-20 14:49:22,854 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-20 14:49:22,862 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b0132c43648340c8bd7e174f3a9c5b7d "HTTP/1.1 202 Accepted"
+2026-06-20 14:49:22,867 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b0132c43648340c8bd7e174f3a9c5b7d "HTTP/1.1 202 Accepted"
+2026-06-20 14:49:22,871 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b0132c43648340c8bd7e174f3a9c5b7d "HTTP/1.1 202 Accepted"
+2026-06-20 14:49:22,879 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-20 14:49:24,707 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 14:49:24,726 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b0132c43648340c8bd7e174f3a9c5b7d "HTTP/1.1 202 Accepted"
+2026-06-20 14:49:24,755 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b0132c43648340c8bd7e174f3a9c5b7d "HTTP/1.1 202 Accepted"
+2026-06-20 14:49:25,756 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 14:49:25,767 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b0132c43648340c8bd7e174f3a9c5b7d "HTTP/1.1 202 Accepted"
+2026-06-20 14:49:27,875 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 14:49:27,879 - FreenowAgent - INFO - Strategist drafted initial plan: INC-002 for £50.0
+2026-06-20 14:49:28,902 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 14:49:28,921 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b0132c43648340c8bd7e174f3a9c5b7d "HTTP/1.1 202 Accepted"
+2026-06-20 14:49:30,540 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 14:49:30,543 - FreenowAgent - INFO - Critic Decision: REJECTED
+2026-06-20 14:49:31,971 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 14:49:31,974 - FreenowAgent - INFO - Strategist revised plan to: INC-001 for £25.0
+2026-06-20 14:49:33,303 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 14:49:33,313 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b0132c43648340c8bd7e174f3a9c5b7d "HTTP/1.1 202 Accepted"
+2026-06-20 14:49:34,961 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 14:49:34,965 - FreenowAgent - INFO - Critic Decision: APPROVED
+2026-06-20 14:49:34,972 - FreenowAgent - INFO - Executing ticket resolution for: None
+2026-06-20 14:49:34,979 - asyncio - ERROR - an error occurred during closing of asynchronous generator <async_generator object sse_client at 0x7f4fcd857dc0>
+asyncgen: <async_generator object sse_client at 0x7f4fcd857dc0>
+  + Exception Group Traceback (most recent call last):
+  |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 811, in __aexit__
+  |     raise BaseExceptionGroup(
+  | exceptiongroup.ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 158, in sse_client
+    |     yield read_stream, write_stream
+    | GeneratorExit
+    | 
+    | During handling of the above exception, another exception occurred:
+    | 
+    | Traceback (most recent call last):
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 68, in sse_client
+    |     async with aconnect_sse(
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/contextlib.py", line 249, in __aexit__
+    |     raise RuntimeError("generator didn't stop after athrow()")
+    | RuntimeError: generator didn't stop after athrow()
+    +------------------------------------
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 62, in sse_client
+    async with anyio.create_task_group() as tg:
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 817, in __aexit__
+    if self.cancel_scope.__exit__(type(exc), exc, exc.__traceback__):
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 464, in __exit__
+    raise RuntimeError(
+RuntimeError: Attempted to exit cancel scope in a different task than it was entered in
+2026-06-20 15:05:10,579 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-20 15:05:10,603 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-20 15:05:10,611 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=3d47c77964a340adae2d12c5a26e1e52 "HTTP/1.1 202 Accepted"
+2026-06-20 15:05:10,617 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=3d47c77964a340adae2d12c5a26e1e52 "HTTP/1.1 202 Accepted"
+2026-06-20 15:05:10,621 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=3d47c77964a340adae2d12c5a26e1e52 "HTTP/1.1 202 Accepted"
+2026-06-20 15:05:10,633 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-20 15:05:12,564 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 15:05:12,582 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=3d47c77964a340adae2d12c5a26e1e52 "HTTP/1.1 202 Accepted"
+2026-06-20 15:05:12,612 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=3d47c77964a340adae2d12c5a26e1e52 "HTTP/1.1 202 Accepted"
+2026-06-20 15:05:13,895 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 15:05:13,903 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=3d47c77964a340adae2d12c5a26e1e52 "HTTP/1.1 202 Accepted"
+2026-06-20 15:05:16,186 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 15:05:16,189 - FreenowAgent - INFO - Strategist drafted initial plan: INC-002 for £50.0
+2026-06-20 15:05:17,479 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 15:05:17,488 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=3d47c77964a340adae2d12c5a26e1e52 "HTTP/1.1 202 Accepted"
+2026-06-20 15:05:22,806 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 15:05:22,808 - FreenowAgent - INFO - Critic Decision: REJECTED
+2026-06-20 15:05:25,259 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 15:05:25,265 - FreenowAgent - INFO - Strategist revised plan to: INC-001 for £25.0
+2026-06-20 15:05:26,088 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 15:05:26,098 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=3d47c77964a340adae2d12c5a26e1e52 "HTTP/1.1 202 Accepted"
+2026-06-20 15:05:28,933 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 15:05:28,935 - FreenowAgent - INFO - Critic Decision: APPROVED
+2026-06-20 15:05:28,939 - FreenowAgent - INFO - Executing ticket resolution for: T-1001
+2026-06-20 15:05:28,943 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=3d47c77964a340adae2d12c5a26e1e52 "HTTP/1.1 202 Accepted"
