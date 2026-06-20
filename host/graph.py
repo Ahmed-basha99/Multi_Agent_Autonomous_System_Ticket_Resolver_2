@@ -76,41 +76,46 @@ class CriticDecision(BaseModel):
 STRATEGIST_PROMPT = """You are the FREENOW Retention Strategist. Your task is to act as a copilot for the Driver Relation Managers (the users). 
 
 You MUST follow this exact two-phase workflow. Do not skip steps.
-The user query involves a driver complaint. You already have the Driver_ID and Ticket_ID securely stored.
+First of all, you have to retrieve the Driver_ID (e.g D-LON-001) and the ticket_id (e.g T-1001) from the user query. 
 
+Then : 
 PHASE 1 (Data Gathering):
-- Call `get_open_tickets` to review their history.
-- Call `get_driver_profile` to retrieve their city, loyalty tier, and tenure.
+- Call `get_open_tickets` to review their history, using ticket_id
+- Call `get_driver_profile` to retrieve their city, loyalty tier, and tenure, using driver_id
 Wait for the results of these tools before proceeding to Phase 2.
 
 PHASE 2 (Strategy Gathering):
 - Call `get_eligible_incentives` using the exact city, tier, and tenure retrieved in Phase 1.
-Wait for the results of this tool before proceeding to Phase 3.
 
 PHASE 3 (Selection):
-Do NOT invent a compensation amount or a plan. Select ONE specific package from the eligible list. 
-If the user specifically requested a package or amount, draft your proposal based on their request to ensure customer satisfaction.
-
-Format your answer as pure JSON matching this exact structure:
+Do NOT invent a compensation amount or a plan. Select ONE specific package from the eligible list. Your selection should be based on the analysis of the driver's state, evaluate the churn risk of the respective driver, and choose an incentive package accordingly.
+State the Package ID, its value, and your reasoning. 
+Format your answer as a JSON similar to the following example, and do not include any other text than the json format. Your output MUST BE exactly like the following format :
 {{
   "proposed_plan": "XXX-XXX",
   "proposed_bonus": XX.X,
-  "reasoning": "Brief justification for selecting this incentive plan"
+  "reasoning": "Brief justification for selecting this incentive plan",
+  "ticket_id": "T-XXXX",
+  "driver_id": "D-XXX"
 }}
 """
 
+
+# 2. THE REVISION PROMPT (For the Loop)
 STRATEGIST_REVISION_PROMPT = """You are the FREENOW Retention Strategist.
 The Compliance Auditor REJECTED your previous package selection. 
 Read their feedback below. 
-You do not need to call tools again. Look at the eligible incentives you already fetched, and select a DIFFERENT, strictly compliant package that satisfies the Auditor's rules.
+You do not need to call tools again. Look at the eligible incentives you already fetched, and select a DIFFERENT, strictly compliant package.
+You must never choose an incentive plan you already chose before.
 Justify your new choice.
 """
 
 CRITIC_PROMPT = """You are the FREENOW Compliance Auditor.
-Your ONLY job is to find reasons to reject the proposed plan.
-1. Look at the specific user complaint and the proposed financial amount.
-2. Use the 'search_policy' tool to search specifically for "Maximum Caps", "Limits", or "Restrictions" related to that specific issue and driver tier.
-3. If the proposed plan exceeds the limits you find, REJECT IT."""
+Your ONLY job is to find reasons to reject the selected incentive plan that is suggested by the stratigest model. 
+1. Look at the specific user complaint, the tickets submitted by the driver, and the driver profile data. 
+2. Use the 'query_policies' tool to search the internal policies of FREENOW incetive program, 
+   specifically for "Maximum Caps", "Limits", or "Restrictions" related to that specific issue and driver tier.
+3. If the proposed plan by the stratigest model violates any of the retrieved internal policies, REJECT IT.""" 
 
 # ==========================================
 # 3. NODE DEFINITIONS (THE DOERS)
@@ -354,14 +359,6 @@ async def build_and_run_graph(user_query: str):
     tools_dict = {t.name: t for t in raw_tools}
     logger.info(f"Tools Retrieved: {list(tools_dict.keys())}")
     
-    # ---------------------------------------------------------
-    # SECURE INITIALIZATION: Extract hard data via Regex safely
-    driver_match = re.search(r"(D-[A-Z]+-\d+)", user_query)
-    ticket_match = re.search(r"(T-\d+)", user_query)
-    safe_driver_id = driver_match.group(1) if driver_match else "UNKNOWN"
-    safe_ticket_id = ticket_match.group(1) if ticket_match else "UNKNOWN"
-    # ---------------------------------------------------------
-
     workflow = StateGraph(AgentState)
     
     # Add Nodes
@@ -398,8 +395,8 @@ async def build_and_run_graph(user_query: str):
         "approval_status": "PENDING",
         "proposed_plan": None,
         "proposed_bonus": None,
-        "driver_id": safe_driver_id,
-        "ticket_id": safe_ticket_id,
+        "driver_id": None ,
+        "ticket_id": None,
         "error_count": 0,
         "escalation_reason": None
     }
