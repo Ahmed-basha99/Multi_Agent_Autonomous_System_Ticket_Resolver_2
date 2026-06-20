@@ -1,0 +1,219 @@
+2026-06-20 18:14:09,115 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-20 18:14:09,228 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-20 18:14:09,247 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=60d8b7709e0f45dfab1703cc83af9429 "HTTP/1.1 202 Accepted"
+2026-06-20 18:14:09,261 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=60d8b7709e0f45dfab1703cc83af9429 "HTTP/1.1 202 Accepted"
+2026-06-20 18:14:09,267 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=60d8b7709e0f45dfab1703cc83af9429 "HTTP/1.1 202 Accepted"
+2026-06-20 18:14:09,294 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-20 18:14:09,305 - asyncio - ERROR - an error occurred during closing of asynchronous generator <async_generator object sse_client at 0x7f5ea131e140>
+asyncgen: <async_generator object sse_client at 0x7f5ea131e140>
+  + Exception Group Traceback (most recent call last):
+  |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 811, in __aexit__
+  |     raise BaseExceptionGroup(
+  | exceptiongroup.BaseExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 158, in sse_client
+    |     yield read_stream, write_stream
+    | GeneratorExit
+    +------------------------------------
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 62, in sse_client
+    async with anyio.create_task_group() as tg:
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 817, in __aexit__
+    if self.cancel_scope.__exit__(type(exc), exc, exc.__traceback__):
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 464, in __exit__
+    raise RuntimeError(
+RuntimeError: Attempted to exit cancel scope in a different task than it was entered in
+2026-06-20 18:16:11,546 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-20 18:16:11,561 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-20 18:16:11,569 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=c09f67d17cce41d0b159d92845d3102c "HTTP/1.1 202 Accepted"
+2026-06-20 18:16:11,576 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=c09f67d17cce41d0b159d92845d3102c "HTTP/1.1 202 Accepted"
+2026-06-20 18:16:11,579 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=c09f67d17cce41d0b159d92845d3102c "HTTP/1.1 202 Accepted"
+2026-06-20 18:16:11,586 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-20 18:16:11,597 - asyncio - ERROR - an error occurred during closing of asynchronous generator <async_generator object sse_client at 0x7f6e9e109fc0>
+asyncgen: <async_generator object sse_client at 0x7f6e9e109fc0>
+  + Exception Group Traceback (most recent call last):
+  |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 811, in __aexit__
+  |     raise BaseExceptionGroup(
+  | exceptiongroup.BaseExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 158, in sse_client
+    |     yield read_stream, write_stream
+    | GeneratorExit
+    +------------------------------------
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 62, in sse_client
+    async with anyio.create_task_group() as tg:
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 817, in __aexit__
+    if self.cancel_scope.__exit__(type(exc), exc, exc.__traceback__):
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 464, in __exit__
+    raise RuntimeError(
+RuntimeError: Attempted to exit cancel scope in a different task than it was entered in
+2026-06-20 18:16:55,081 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 18:16:57,672 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 18:16:57,678 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID c0dd80f9-3382-4c4c-91fa-5df9e28bf3f7.')
+2026-06-20 18:16:57,693 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 18:16:57,693 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 18:16:57,697 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_error callback: TracerException('No indexed run ID e0017de6-a5f0-4459-adef-479a3b0ccef5.')
+2026-06-20 18:16:57,697 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_error callback: TracerException('No indexed run ID 98c5fbbe-1a98-4f28-9b93-5b734c96d9b0.')
+2026-06-20 18:16:57,704 - FreenowAgent - ERROR - inside tool msgss
+2026-06-20 18:16:57,704 - FreenowAgent - ERROR - inside tool err msgss
+2026-06-20 18:31:19,774 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-20 18:31:19,789 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-20 18:31:19,796 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=1166004ef45847fbb7b9ce343aef84bc "HTTP/1.1 202 Accepted"
+2026-06-20 18:31:19,802 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=1166004ef45847fbb7b9ce343aef84bc "HTTP/1.1 202 Accepted"
+2026-06-20 18:31:19,805 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=1166004ef45847fbb7b9ce343aef84bc "HTTP/1.1 202 Accepted"
+2026-06-20 18:31:19,880 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-20 18:31:19,892 - asyncio - ERROR - an error occurred during closing of asynchronous generator <async_generator object sse_client at 0x7fda12a9dfc0>
+asyncgen: <async_generator object sse_client at 0x7fda12a9dfc0>
+  + Exception Group Traceback (most recent call last):
+  |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 811, in __aexit__
+  |     raise BaseExceptionGroup(
+  | exceptiongroup.ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 158, in sse_client
+    |     yield read_stream, write_stream
+    | GeneratorExit
+    | 
+    | During handling of the above exception, another exception occurred:
+    | 
+    | Traceback (most recent call last):
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 68, in sse_client
+    |     async with aconnect_sse(
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/contextlib.py", line 249, in __aexit__
+    |     raise RuntimeError("generator didn't stop after athrow()")
+    | RuntimeError: generator didn't stop after athrow()
+    +------------------------------------
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 62, in sse_client
+    async with anyio.create_task_group() as tg:
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 817, in __aexit__
+    if self.cancel_scope.__exit__(type(exc), exc, exc.__traceback__):
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 464, in __exit__
+    raise RuntimeError(
+RuntimeError: Attempted to exit cancel scope in a different task than it was entered in
+2026-06-20 18:31:24,372 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 18:31:26,720 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 18:31:26,742 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 3a837f00-f912-4279-81f1-ff1577b13c96.')
+2026-06-20 18:31:26,758 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 18:31:26,758 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 18:31:26,762 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_error callback: TracerException('No indexed run ID 4d8b22d4-765e-4173-b3d2-04106276c4f7.')
+2026-06-20 18:31:26,762 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_error callback: TracerException('No indexed run ID d95bd853-8330-4dfb-a9ea-e442f9e41566.')
+2026-06-20 18:31:26,769 - FreenowAgent - ERROR - inside tool msgss
+2026-06-20 18:31:26,769 - FreenowAgent - ERROR - inside tool err msgss
+2026-06-20 18:36:21,764 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-20 18:36:21,780 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-20 18:36:21,788 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=639dba2f9dbf42e68c4126e7fd63dd75 "HTTP/1.1 202 Accepted"
+2026-06-20 18:36:21,796 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=639dba2f9dbf42e68c4126e7fd63dd75 "HTTP/1.1 202 Accepted"
+2026-06-20 18:36:21,800 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=639dba2f9dbf42e68c4126e7fd63dd75 "HTTP/1.1 202 Accepted"
+2026-06-20 18:36:21,807 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-20 18:36:21,816 - asyncio - ERROR - an error occurred during closing of asynchronous generator <async_generator object sse_client at 0x7f40305d6040>
+asyncgen: <async_generator object sse_client at 0x7f40305d6040>
+  + Exception Group Traceback (most recent call last):
+  |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 811, in __aexit__
+  |     raise BaseExceptionGroup(
+  | exceptiongroup.BaseExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 158, in sse_client
+    |     yield read_stream, write_stream
+    | GeneratorExit
+    +------------------------------------
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 62, in sse_client
+    async with anyio.create_task_group() as tg:
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 817, in __aexit__
+    if self.cancel_scope.__exit__(type(exc), exc, exc.__traceback__):
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 464, in __exit__
+    raise RuntimeError(
+RuntimeError: Attempted to exit cancel scope in a different task than it was entered in
+2026-06-20 18:36:33,522 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 18:36:34,917 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 18:36:34,927 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID b0e82a3c-a44f-445b-88aa-0015085e2b13.')
+2026-06-20 18:36:34,940 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 18:36:34,940 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 18:36:34,945 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_error callback: TracerException('No indexed run ID 0573de90-83c3-4566-9fe9-8341afda4d48.')
+2026-06-20 18:36:34,945 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_error callback: TracerException('No indexed run ID 89465f45-a407-4c12-acf1-6fe820feea9b.')
+2026-06-20 18:36:34,952 - FreenowAgent - WARNING - Tool error or non-JSON output from get_driver_profile: Error: ClosedResourceError()
+ Please fix your mistakes.
+2026-06-20 18:36:34,981 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 18:36:36,452 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 18:36:36,454 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID abb670ad-f2b8-4d70-9e50-5d6c457402ed.')
+2026-06-20 18:36:36,468 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 18:36:36,468 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 18:36:36,471 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_error callback: TracerException('No indexed run ID 211d8096-85bf-4409-8f51-1e9b46fe536f.')
+2026-06-20 18:36:36,471 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_error callback: TracerException('No indexed run ID 9ce678c1-cac9-4d91-98ba-c767093b2d9f.')
+2026-06-20 18:36:36,479 - FreenowAgent - WARNING - Tool error or non-JSON output from get_driver_profile: Error: ClosedResourceError()
+ Please fix your mistakes.
+2026-06-20 18:36:36,479 - FreenowAgent - WARNING - Tool error or non-JSON output from get_driver_profile: Error: ClosedResourceError()
+ Please fix your mistakes.
+2026-06-20 18:36:36,507 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 18:36:37,953 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 18:36:37,955 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 553c0542-2d79-46f4-a49b-fb57c04020d8.')
+2026-06-20 18:36:37,970 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 18:36:37,971 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-20 18:36:37,973 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_error callback: TracerException('No indexed run ID b44d108b-07d6-43a7-94da-6f0706f08654.')
+2026-06-20 18:36:37,973 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_error callback: TracerException('No indexed run ID 958db46c-7b34-4602-b121-73215cbfb1bd.')
+2026-06-20 18:36:37,981 - FreenowAgent - ERROR - CIRCUIT BREAKER TRIPPED in Strategist: Error: ClosedResourceError()
+ Please fix your mistakes.
+2026-06-20 18:36:37,989 - FreenowAgent - WARNING - Routing to Escalate Node: API Failure in Strategist: Error: ClosedResourceError()
+ Please fix your mistakes.

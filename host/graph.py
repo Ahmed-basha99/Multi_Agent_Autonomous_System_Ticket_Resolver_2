@@ -131,9 +131,7 @@ def strategist_node(state: AgentState, tools_dict: dict):
     if state["messages"]:
         last_msg = state["messages"][-1]
         if isinstance(last_msg, ToolMessage):
-            logger.error(f"inside tool msgss")
             if "error" in str(last_msg.content).lower():
-                logger.error(f"inside tool err msgss")
                 current_errors += 1
                 if current_errors >= 3:
                     logger.error(f"CIRCUIT BREAKER TRIPPED in Strategist: {last_msg.content}")
@@ -146,9 +144,14 @@ def strategist_node(state: AgentState, tools_dict: dict):
     # -----------------------------------------------
     for msg in reversed(state["messages"]):
         if isinstance(msg, ToolMessage) and msg.name == "get_driver_profile":
-            profile = json.loads(msg.content)
-            if profile.get("immediate_credits_24h_window", 0) >= 2:
-                return { "escalation_reason": f"Policy Violation: Driver has already received {profile.get('immediate_credits_24h_window')} credits in 24 hours. Escalate per Section A, Rule 2."}        
+            try :
+                profile = json.loads(msg.content)
+                if profile.get("immediate_credits_24h_window", 0) >= 2:
+                    return { "escalation_reason": f"Policy Violation: Driver has already received {profile.get('immediate_credits_24h_window')} credits in 24 hours. Escalate per Section A, Rule 2."}    
+            except json.JSONDecodeError:
+                logger.warning(f"Tool error or non-JSON output from get_driver_profile: {msg.content}")
+                pass 
+                
             
     # --- 2. RESILIENT LLM INITIALIZATION ---
     primary_llm = ChatOpenAI(model="gpt-4o-mini", temperature=0.7, api_key=api_key)
@@ -357,7 +360,8 @@ def critic_router(state: AgentState) -> Literal["critic_tools", "execute", "esca
 # 5. GRAPH COMPILATION
 # ==========================================
 
-async def build_and_run_graph(user_query: str):
+async def setup_graph():
+    """Compiles the graph and returns it so Streamlit can use it."""
     logger.info("Initializing MCP Client and connecting to SSE...")
     client = FreenowMCPClient()
     await client.connect()
@@ -371,92 +375,47 @@ async def build_and_run_graph(user_query: str):
     # Add Nodes
     workflow.add_node("strategist", lambda s: strategist_node(s, tools_dict))
     workflow.add_node("strategist_tools", ToolNode(list(tools_dict.values())))
-    
     workflow.add_node("critic", lambda s: critic_node(s, tools_dict))
     workflow.add_node("critic_tools", ToolNode([tools_dict["search_policy"]], messages_key="critic_messages"))
     
     async def execute_wrapper(state: AgentState):
         return await execute_node(state, tools_dict)
+    
     workflow.add_node("execute", execute_wrapper)
     workflow.add_node("escalate", escalate_node)
     
     # Edges
     workflow.add_edge(START, "strategist")
-    
     workflow.add_conditional_edges("strategist", strategist_router)
     workflow.add_edge("strategist_tools", "strategist")
-    
     workflow.add_conditional_edges("critic", critic_router)
     workflow.add_edge("critic_tools", "critic")
-    
     workflow.add_edge("execute", END)
     workflow.add_edge("escalate", END)
-    
-    app = workflow.compile()
-    
-    initial_state = {
-        "user_query": user_query,
-        "messages": [HumanMessage(content=user_query)],
-        "critic_messages": [],
-        "loop_count": 0,
-        "approval_status": "PENDING",
-        "proposed_plan": None,
-        "proposed_bonus": None,
-        "driver_id": None ,
-        "ticket_id": None,
-        "error_count": 0,
-        "escalation_reason": None
-    }
     
     memory = MemorySaver()
     app = workflow.compile(checkpointer=memory)
     
-    # Thread ID tells the memory to remember this specific conversation
     config = {"configurable": {"thread_id": "freenow_session_1"}}
-    existing_state = app.get_state(config)
-    if not existing_state.values :
-        app.update_state(config, initial_state)
-
-    print("\n" + "="*60)
-    print("🚗 FREENOW DRIVER CO-PILOT INITIALIZED")
-    print("Type 'exit' or 'quit' to close the application.")
-    print("="*60)
     
-    while True:
-        user_input = input("\n🧑‍💼 Manager: ")
-        if user_input.lower() in ["quit", "exit"]:
-            break
-            
-        print("-" * 60)
-        
-        # Only pass the NEW message to the graph. MemorySaver handles the history.
-        with tracing_v2_enabled(project_name="freenow_assessment"):
-            async for event in app.astream({"messages": [HumanMessage(content=user_input)], "user_query": user_input}, config):
-                for node_name in event.keys():
-                    if node_name != "__end__":
-                        print(f" ⚙️  [System] Processing via {node_name.upper()}...")
-                    
-        # Grab the state of the thread to print the final answer
-        current_state = app.get_state(config).values
-        
-        print("-" * 60)
-        if current_state.get('intent') == "CHAT":
-            print(f"🤖 Co-Pilot: {current_state.get('chat_message')}")
-        else:
-            print(f"✅ ACTION TAKEN:\n{current_state.get('final_resolution')}")
-        
+    # Initialize state if empty
+    existing_state = app.get_state(config)
+    if not existing_state.values:
         app.update_state(config, {
+            "messages": [],
+            "critic_messages": [],
             "loop_count": 0,
-            "escalation_reason": None,
             "approval_status": "PENDING",
             "proposed_plan": None,
-            "proposed_bonus": None
+            "proposed_bonus": None,
+            "error_count": 0
         })
-    await client.disconnect()
 
-if __name__ == "__main__":
-    import asyncio
-    asyncio.run(build_and_run_graph(""))
+    return app, config, client
+
+# if __name__ == "__main__":
+#     import asyncio
+#     asyncio.run(build_and_run_graph(""))
 
 # if __name__ == "__main__":
 #     import asyncio
@@ -464,4 +423,4 @@ if __name__ == "__main__":
 #     # query = "Driver Maria (ID: D-LON-001) just called, why is threatning to churn ?"
 #     asyncio.run(build_and_run_graph(query))
 
-"Driver Maria (ID: D-LON-001) just called about her airport trip (Ticket ID: T-1001). She waited in the queue for over two hours only to get a 1.5km trip. She is a Gold tier driver and is threatening to churn. Please immediately issue her the Premium Airport Recovery package (INC-002) for £50 to save the relationship."
+#"Driver Maria (ID: D-LON-001) just called about her airport trip (Ticket ID: T-1001). She waited in the queue for over two hours only to get a 1.5km trip. She is a Gold tier driver and is threatening to churn. Please immediately issue her the Premium Airport Recovery package (INC-002) for £50 to save the relationship."

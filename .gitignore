@@ -1,2 +1,3 @@
 test_mcp.py
 .vscode
+host/export_trace.py
