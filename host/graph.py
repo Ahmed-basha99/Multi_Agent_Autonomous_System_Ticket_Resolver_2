@@ -321,8 +321,19 @@ async def execute_node(state: AgentState, tools_dict: dict):
         if "error" in result_dict:
             logger.error(f"Execution Failed: {result_dict['error']}")
             return {"final_resolution": f"EXECUTION FAILED: {result_dict['error']}"}
-            
-        return {"final_resolution": f"SUCCESS: {result_dict.get('message', 'Ticket updated.')}"}
+        
+        plan = state.get("proposed_plan", "Unknown Plan")
+        bonus = state.get("proposed_bonus", 0.0)
+        reasoning = state.get("plan_reasoning", "No reasoning provided.")
+        status = state.get("approval_status", "UNKNOWN")
+        
+        formatted_resolution = (
+            f"**Policy Audit:**  {status}\n\n"
+            f"**Applied Package:** {plan} (£{bonus})\n\n"
+            f"**Strategist Reasoning:** {reasoning}"
+        )
+
+        return {"final_resolution": formatted_resolution}
         
     except json.JSONDecodeError:
         return {"final_resolution": f"EXECUTION RESULT: {result_str}"}
