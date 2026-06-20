@@ -124,7 +124,7 @@ def strategist_node(state: AgentState, tools_dict: dict):
         if isinstance(last_msg, ToolMessage):
             if "error" in str(last_msg.content).lower():
                 current_errors += 1
-                if current_errors >= 2:
+                if current_errors >= 3:
                     logger.error(f"CIRCUIT BREAKER TRIPPED in Strategist: {last_msg.content}")
                     return {
                         "escalation_reason": f"API Failure in Strategist: {last_msg.content}",
@@ -143,11 +143,6 @@ def strategist_node(state: AgentState, tools_dict: dict):
     primary_llm = ChatOpenAI(model="gpt-4o-mini", temperature=0.7, api_key=api_key)
     backup_llm = ChatOpenAI(model="gpt-3.5-turbo", temperature=0.7, api_key=api_key)
     
-    resilient_llm = primary_llm.with_retry(
-        stop_after_attempt=3, wait_exponential_jitter=True
-    ).with_fallbacks([backup_llm])
-    # ---------------------------------------
-    
     if state.get("loop_count", 0) == 0:
         # First pass: Junior Employee Pattern. (No search_policy tool!)
         tools = [
@@ -156,14 +151,17 @@ def strategist_node(state: AgentState, tools_dict: dict):
             tools_dict["get_eligible_incentives"]
         ]
         
-        has_run_tools = any(isinstance(m, ToolMessage) for m in state["messages"])
-        llm_with_tools = resilient_llm.bind_tools(tools, tool_choice="any" if not has_run_tools else "auto")
-        
+        primary_llm_with_tools = primary_llm.bind_tools(tools) 
+        backup_llm_with_tools = backup_llm.bind_tools(tools) 
+
+        llm_with_tools = primary_llm_with_tools.with_retry(
+                    stop_after_attempt=3, wait_exponential_jitter=True
+                ).with_fallbacks([backup_llm_with_tools])   
+             
         sys_msg = SystemMessage(content=STRATEGIST_PROMPT.format(user_query=state["user_query"]))
         response = llm_with_tools.invoke([sys_msg] + state["messages"])
         
         if hasattr(response, "tool_calls") and response.tool_calls:
-            # case : when section a rule 2 is violated, escalate immediately
             return {"messages": [response], "error_count": current_errors}
         else:
             try:
@@ -184,16 +182,23 @@ def strategist_node(state: AgentState, tools_dict: dict):
     else:
         # Rejection Loop
         sys_msg = SystemMessage(content=STRATEGIST_REVISION_PROMPT)
-        response = resilient_llm.with_structured_output(StrategistDecision).invoke([sys_msg] + state["messages"])
+        primary_struct = primary_llm.with_structured_output(StrategistDecision)
+        backup_struct = backup_llm.with_structured_output(StrategistDecision)
+
+        resilient_struct = primary_struct.with_retry(
+            stop_after_attempt=3, wait_exponential_jitter=True
+        ).with_fallbacks([backup_struct])
+
+        response = resilient_struct.invoke([sys_msg] + state["messages"])
         
-        formatted_msg = AIMessage(content=f"Plan ID: {response.proposed_plan}\nBonus: £{response.proposed_bonus}\nReasoning: {response.reasoning}")
-        logger.info(f"Strategist revised plan to: {response.proposed_plan} for £{response.proposed_bonus}")
+        formatted_msg = AIMessage(content=f"Plan ID: {response['proposed_plan']}\nBonus: £{response['proposed_bonus']}\nReasoning: {response['reasoning']}")
+        logger.info(f"Strategist revised plan to: {response['proposed_plan']} for £{response['proposed_bonus']}")
         
         return {
             "messages": [formatted_msg], 
-            "proposed_plan": response.proposed_plan, 
-            "proposed_bonus": response.proposed_bonus, 
-            "plan_reasoning": response.reasoning,
+            "proposed_plan": response['proposed_plan'], 
+            "proposed_bonus": response['proposed_bonus'], 
+            "plan_reasoning": response['reasoning'],
             "error_count": current_errors
         }
 
@@ -206,7 +211,7 @@ def critic_node(state: AgentState, tools_dict: dict):
         if isinstance(last_msg, ToolMessage):
             if "error" in str(last_msg.content).lower():
                 current_errors += 1
-                if current_errors >= 2:
+                if current_errors >= 4:
                     logger.error(f"CIRCUIT BREAKER TRIPPED in Critic: {last_msg.content}")
                     return {
                         "escalation_reason": f"RAG/Policy Database Failure: {last_msg.content}",
@@ -214,19 +219,7 @@ def critic_node(state: AgentState, tools_dict: dict):
                     }
             else:
                 current_errors = 0
-    # -----------------------------------------------
 
-    # --- 2. RESILIENT LLM INITIALIZATION ---
-    critic_primary = ChatOpenAI(model="gpt-4o", temperature=0, api_key=api_key)
-    critic_backup = ChatOpenAI(model="gpt-4o-mini", temperature=0, api_key=api_key)
-    
-    resilient_critic = critic_primary.with_retry(
-        stop_after_attempt=3, wait_exponential_jitter=True
-    ).with_fallbacks([critic_backup])
-    
-    llm_with_tools = resilient_critic.bind_tools([tools_dict["search_policy"]])
-    # ---------------------------------------
-    
     # Build context from Strategist's history
     ticket_data, profile_data = "Missing", "Missing"
     user_query = state.get("user_query", "Missing")
@@ -251,29 +244,49 @@ def critic_node(state: AgentState, tools_dict: dict):
     """
     
     sys_msg = [SystemMessage(content=CRITIC_PROMPT)]
-    
+
+    critic_primary_llm = ChatOpenAI(model="gpt-4o", temperature=0, api_key=api_key)
+    critic_backup_llm = ChatOpenAI(model="gpt-4o-mini", temperature=0, api_key=api_key)
+
     if not state.get("critic_messages"):
+        
+        
+        critic_primary_llm_with_tools = critic_primary_llm.bind_tools([tools_dict["search_policy"]])
+        critic_backup_llm_with_tools = critic_backup_llm.bind_tools([tools_dict["search_policy"]])
+
+        llm_with_tools = critic_primary_llm_with_tools.with_retry(
+                stop_after_attempt=3, wait_exponential_jitter=True
+            ).with_fallbacks([critic_backup_llm_with_tools])
+        
         response = llm_with_tools.invoke(sys_msg + [HumanMessage(content=audit_payload)])
         return {"critic_messages": [HumanMessage(content=audit_payload), response], "error_count": current_errors}
                
     else: 
-        decision = resilient_critic.with_structured_output(CriticDecision).invoke(sys_msg + state["critic_messages"])
-        new_loop_count = state["loop_count"] + 1 if decision.status == "REJECTED" else state["loop_count"]
+        primary_struct = critic_primary_llm.with_structured_output(CriticDecision)
+        backup_struct = critic_backup_llm.with_structured_output(CriticDecision)
+
+        resilient_llm = primary_struct.with_retry(
+            stop_after_attempt=3, wait_exponential_jitter=True
+        ).with_fallbacks([backup_struct])
+
+        decision = resilient_llm.invoke(sys_msg + state["critic_messages"])
+        print ("decisionssx : ", decision)
+        new_loop_count = state["loop_count"] + 1 if decision['status'] == "REJECTED" else state["loop_count"]
         
         # --- UNIFIED ESCALATION LOGIC ---
         escalation_reason = state.get("escalation_reason")
-        if new_loop_count >= 3 and decision.status == "REJECTED":
+        if new_loop_count >= 3 and decision['status'] == "REJECTED":
             escalation_reason = f"Policy Violation Limit Reached: Failed 3 attempts. Ticket {state['ticket_id']} requires human review."
             logger.warning(escalation_reason)
         # --------------------------------
             
-        new_message = HumanMessage(content=f"CRITIC DECISION: {decision.status}. FEEDBACK: {decision.feedback}")
-        logger.info(f"Critic Decision: {decision.status}")
+        new_message = HumanMessage(content=f"CRITIC DECISION: {decision['status']}. FEEDBACK: {decision['feedback']}")
+        logger.info(f"Critic Decision: {decision['status']}")
         
         return {
             "messages": [new_message],
             "critic_messages": [RemoveMessage(id=m.id) for m in state["critic_messages"]], 
-            "approval_status": decision.status,
+            "approval_status": decision['status'],
             "loop_count": new_loop_count,
             "escalation_reason": escalation_reason,
             "error_count": current_errors
@@ -358,7 +371,9 @@ async def build_and_run_graph(user_query: str):
     workflow.add_node("critic", lambda s: critic_node(s, tools_dict))
     workflow.add_node("critic_tools", ToolNode([tools_dict["search_policy"]], messages_key="critic_messages"))
     
-    workflow.add_node("execute", lambda s: execute_node(s, tools_dict))
+    async def execute_wrapper(state: AgentState):
+        return await execute_node(state, tools_dict)
+    workflow.add_node("execute", execute_wrapper)
     workflow.add_node("escalate", escalate_node)
     
     # Edges

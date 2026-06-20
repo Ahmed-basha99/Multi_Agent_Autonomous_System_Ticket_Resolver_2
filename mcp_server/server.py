@@ -54,7 +54,8 @@ def get_driver_profile(driver_id: str) -> str:
         
         # We mock 'current time' here so the FREENOW static dataset works during the review.
         # In a real environment: simulated_now = datetime.now()
-        current_datetime = datetime(2026, 3, 21, 16, 1)
+        # current_datetime = datetime(2026, 3, 21, 16, 1)
+        current_datetime = datetime.now()
         print(current_datetime)
         # 2. Fetch the 24-Hour Rolling Count
         query_24h = """
@@ -81,7 +82,7 @@ def get_driver_profile(driver_id: str) -> str:
         # 4. Concat the results into the JSON
         profile_dict["immediate_credits_24h_window"] = result_24h[0] if result_24h[0] else 0
         profile_dict["global_monthly_cap_used_gbp"] = result_month[0] if result_month[0] else 0.0
-        
+
         return json.dumps(profile_dict)
         
     except Exception as e:
@@ -189,16 +190,12 @@ def resolve_ticket(ticket_id: str, credit_amount: float) -> str:
             RETURNING ticket_id
         """
         
-        # BUG 1 FIXED: We actually assign the execution to 'result'
         result = conn.execute(update_query, [credit_amount, resolution_time_str, ticket_id]).fetchone()
         conn.commit() 
-        
-        changes = len(result)     
 
-        if changes == 0:
-            return json.dumps({"error": f"Ticket {ticket_id} not found or already closed."})
+        # if len(result) == 0:
+        #     return json.dumps({"error": f"Ticket {ticket_id} not found or already closed."})
              
-        # BUG 2 FIXED: We just use the string directly!
         return json.dumps({
             "status": "SUCCESS", 
             "message": f"Ticket {ticket_id} closed at {resolution_time_str}. £{credit_amount} applied."
