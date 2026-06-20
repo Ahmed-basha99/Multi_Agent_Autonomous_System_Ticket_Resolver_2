@@ -1925,3 +1925,106 @@ RuntimeError: Attempted to exit cancel scope in a different task than it was ent
 2026-06-20 15:05:28,935 - FreenowAgent - INFO - Critic Decision: APPROVED
 2026-06-20 15:05:28,939 - FreenowAgent - INFO - Executing ticket resolution for: T-1001
 2026-06-20 15:05:28,943 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=3d47c77964a340adae2d12c5a26e1e52 "HTTP/1.1 202 Accepted"
+2026-06-20 15:15:00,881 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-20 15:15:00,899 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-20 15:15:00,905 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=931f6b626d6a4797a123f000350d6142 "HTTP/1.1 202 Accepted"
+2026-06-20 15:15:00,909 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=931f6b626d6a4797a123f000350d6142 "HTTP/1.1 202 Accepted"
+2026-06-20 15:15:00,912 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=931f6b626d6a4797a123f000350d6142 "HTTP/1.1 202 Accepted"
+2026-06-20 15:15:00,917 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-20 15:16:08,374 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 15:16:08,393 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=931f6b626d6a4797a123f000350d6142 "HTTP/1.1 202 Accepted"
+2026-06-20 15:16:08,410 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=931f6b626d6a4797a123f000350d6142 "HTTP/1.1 202 Accepted"
+2026-06-20 15:16:10,022 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 15:16:10,053 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=931f6b626d6a4797a123f000350d6142 "HTTP/1.1 202 Accepted"
+2026-06-20 15:16:10,062 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=931f6b626d6a4797a123f000350d6142 "HTTP/1.1 202 Accepted"
+2026-06-20 15:16:11,701 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 15:16:11,711 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=931f6b626d6a4797a123f000350d6142 "HTTP/1.1 202 Accepted"
+2026-06-20 15:16:11,723 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=931f6b626d6a4797a123f000350d6142 "HTTP/1.1 202 Accepted"
+2026-06-20 15:16:11,733 - FreenowAgent - ERROR - CIRCUIT BREAKER TRIPPED in Strategist: {"error": "IO Error: Could not set lock on file \"/home/abahssain/freenow_assessment/data/db/freenow.db\": Conflicting lock is held in /snap/duckdb/9/duckdb (PID 365240). See also https://duckdb.org/docs/connect/concurrency"}
+2026-06-20 15:16:11,735 - FreenowAgent - WARNING - Routing to Escalate Node: API Failure in Strategist: {"error": "IO Error: Could not set lock on file \"/home/abahssain/freenow_assessment/data/db/freenow.db\": Conflicting lock is held in /snap/duckdb/9/duckdb (PID 365240). See also https://duckdb.org/docs/connect/concurrency"}
+2026-06-20 15:16:27,364 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 15:16:27,367 - FreenowAgent - WARNING - Routing to Escalate Node: API Failure in Strategist: {"error": "IO Error: Could not set lock on file \"/home/abahssain/freenow_assessment/data/db/freenow.db\": Conflicting lock is held in /snap/duckdb/9/duckdb (PID 365240). See also https://duckdb.org/docs/connect/concurrency"}
+2026-06-20 15:16:35,283 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-06-20 15:16:36,533 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-06-20 15:16:39,585 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-06-20 15:16:39,833 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-06-20 15:16:39,835 - asyncio - ERROR - an error occurred during closing of asynchronous generator <async_generator object sse_client at 0x7f05fbd42ec0>
+asyncgen: <async_generator object sse_client at 0x7f05fbd42ec0>
+  + Exception Group Traceback (most recent call last):
+  |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 811, in __aexit__
+  |     raise BaseExceptionGroup(
+  | exceptiongroup.ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 158, in sse_client
+    |     yield read_stream, write_stream
+    | GeneratorExit
+    | 
+    | During handling of the above exception, another exception occurred:
+    | 
+    | Traceback (most recent call last):
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 68, in sse_client
+    |     async with aconnect_sse(
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/contextlib.py", line 249, in __aexit__
+    |     raise RuntimeError("generator didn't stop after athrow()")
+    | RuntimeError: generator didn't stop after athrow()
+    +------------------------------------
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 62, in sse_client
+    async with anyio.create_task_group() as tg:
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 817, in __aexit__
+    if self.cancel_scope.__exit__(type(exc), exc, exc.__traceback__):
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 464, in __exit__
+    raise RuntimeError(
+RuntimeError: Attempted to exit cancel scope in a different task than it was entered in
+2026-06-20 15:16:52,105 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-20 15:16:52,118 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-20 15:16:52,123 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=e6ac40499dd04887bebde5cbe30551af "HTTP/1.1 202 Accepted"
+2026-06-20 15:16:52,128 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=e6ac40499dd04887bebde5cbe30551af "HTTP/1.1 202 Accepted"
+2026-06-20 15:16:52,132 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=e6ac40499dd04887bebde5cbe30551af "HTTP/1.1 202 Accepted"
+2026-06-20 15:16:52,137 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-20 15:16:56,159 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 15:16:56,173 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=e6ac40499dd04887bebde5cbe30551af "HTTP/1.1 202 Accepted"
+2026-06-20 15:16:56,192 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=e6ac40499dd04887bebde5cbe30551af "HTTP/1.1 202 Accepted"
+2026-06-20 15:16:57,103 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 15:16:57,110 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=e6ac40499dd04887bebde5cbe30551af "HTTP/1.1 202 Accepted"
+2026-06-20 15:16:58,652 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 15:16:58,653 - FreenowAgent - INFO - Strategist drafted initial plan: INC-002 for £50.0
+2026-06-20 15:16:59,608 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 15:16:59,616 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=e6ac40499dd04887bebde5cbe30551af "HTTP/1.1 202 Accepted"
+2026-06-20 15:17:02,096 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-20 15:17:02,099 - asyncio - ERROR - an error occurred during closing of asynchronous generator <async_generator object sse_client at 0x7f329ef9eec0>
+asyncgen: <async_generator object sse_client at 0x7f329ef9eec0>
+  + Exception Group Traceback (most recent call last):
+  |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 811, in __aexit__
+  |     raise BaseExceptionGroup(
+  | exceptiongroup.ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 158, in sse_client
+    |     yield read_stream, write_stream
+    | GeneratorExit
+    | 
+    | During handling of the above exception, another exception occurred:
+    | 
+    | Traceback (most recent call last):
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 68, in sse_client
+    |     async with aconnect_sse(
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/contextlib.py", line 249, in __aexit__
+    |     raise RuntimeError("generator didn't stop after athrow()")
+    | RuntimeError: generator didn't stop after athrow()
+    +------------------------------------
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 62, in sse_client
+    async with anyio.create_task_group() as tg:
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 817, in __aexit__
+    if self.cancel_scope.__exit__(type(exc), exc, exc.__traceback__):
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 464, in __exit__
+    raise RuntimeError(
+RuntimeError: Attempted to exit cancel scope in a different task than it was entered in

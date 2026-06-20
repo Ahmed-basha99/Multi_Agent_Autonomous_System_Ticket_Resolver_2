@@ -11,7 +11,7 @@ from langgraph.graph.message import add_messages
 from langgraph.prebuilt import ToolNode
 from langchain_core.messages import RemoveMessage
 from client.mcp_client import FreenowMCPClient
-
+from langgraph.checkpoint.memory import MemorySaver
 # ==========================================
 # 0. LOGGING & CONFIGURATION
 # ==========================================
@@ -277,7 +277,6 @@ def critic_node(state: AgentState, tools_dict: dict):
         ).with_fallbacks([backup_struct])
 
         decision = resilient_llm.invoke(sys_msg + state["critic_messages"])
-        print ("decisionssx : ", decision)
         new_loop_count = state["loop_count"] + 1 if decision['status'] == "REJECTED" else state["loop_count"]
         
         # --- UNIFIED ESCALATION LOGIC ---
@@ -403,72 +402,47 @@ async def build_and_run_graph(user_query: str):
         "escalation_reason": None
     }
     
-    print("\n🚀 STARTING LANGGRAPH EXECUTION TRACE...")
-    print("="*100)
+    memory = MemorySaver()
+    app = workflow.compile(checkpointer=memory)
     
-    state_snapshot = {
-        "messages": list(initial_state["messages"]),
-        "critic_messages": list(initial_state["critic_messages"]),
-        "loop_count": initial_state["loop_count"],
-        "proposed_plan": None,
-        "approval_status": initial_state["approval_status"],
-        "final_resolution": None
-    }
+    # Thread ID tells the memory to remember this specific conversation
+    config = {"configurable": {"thread_id": "freenow_session_1"}}
     
-    async for event in app.astream(initial_state):
-        for node_name, node_state in event.items():
-            print(f"\n🟢 [NODE COMPLETED]: {node_name.upper()}")
-            
-            for key, val in node_state.items():
-                if key in ["messages", "critic_messages"]:
-                    state_snapshot[key].extend(val)
-                else:
-                    state_snapshot[key] = val
-            
-            print("-" * 100)
-            print("📊 [FULL STATE SNAPSHOT]")
-            print(f"   - Loop Count:       {state_snapshot['loop_count']}")
-            print(f"   - Proposed Plan:    {state_snapshot['proposed_plan']}")
-            print(f"   - Approval Status:  {state_snapshot['approval_status']}")
-            if state_snapshot.get('escalation_reason'):
-                print(f"   - Escalation Flag:  {state_snapshot['escalation_reason']}")
-            if state_snapshot['final_resolution']:
-                print(f"   - Final Resolution: {state_snapshot['final_resolution']}")
-            
-            print("\n   [STRATEGIST MESSAGES HISTORY]:")
-            for i, msg in enumerate(state_snapshot["messages"]):
-                msg_type = type(msg).__name__
-                print(f"      {i+1}. {msg_type}")
-                if msg.content:
-                    for line in str(msg.content).split('\n'):
-                        print(f"         {line}")
-                if hasattr(msg, "tool_calls") and msg.tool_calls:
-                    for tc in msg.tool_calls:
-                        print(f"         🔧 Tool Call: {tc['name']} | Args: {tc['args']}")
-                        
-            print("\n   [CRITIC MESSAGES HISTORY]:")
-            if not state_snapshot["critic_messages"]:
-                print("      (Empty)")
-            else:
-                for i, msg in enumerate(state_snapshot["critic_messages"]):
-                    msg_type = type(msg).__name__
-                    print(f"      {i+1}. {msg_type}")
-                    if msg.content:
-                        for line in str(msg.content).split('\n'):
-                            print(f"         {line}")
-                    if hasattr(msg, "tool_calls") and msg.tool_calls:
-                        for tc in msg.tool_calls:
-                            print(f"         🔧 Tool Call: {tc['name']} | Args: {tc['args']}")
-            print("=" * 100)
-            
-    print("\n🏁 EXECUTION COMPLETE.")
-    # final_state = await app.ainvoke(initial_state)
+    print("\n" + "="*60)
+    print("🚗 FREENOW DRIVER CO-PILOT INITIALIZED")
+    print("Type 'exit' or 'quit' to close the application.")
+    print("="*60)
     
-    # print("\n✅ FINAL RESOLUTION:\n", final_state["final_resolution"])
+    while True:
+        user_input = input("\n🧑‍💼 Manager: ")
+        if user_input.lower() in ["quit", "exit"]:
+            break
+            
+        print("-" * 60)
+        
+        # Only pass the NEW message to the graph. MemorySaver handles the history.
+        async for event in app.astream({"messages": [HumanMessage(content=user_input)], "user_query": user_input}, config):
+            for node_name in event.keys():
+                if node_name != "__end__":
+                    print(f" ⚙️  [System] Processing via {node_name.upper()}...")
+                    
+        # Grab the state of the thread to print the final answer
+        current_state = app.get_state(config).values
+        
+        print("-" * 60)
+        if current_state.get('intent') == "CHAT":
+            print(f"🤖 Co-Pilot: {current_state.get('chat_message')}")
+        else:
+            print(f"✅ ACTION TAKEN:\n{current_state.get('final_resolution')}")
+            
     await client.disconnect()
 
 if __name__ == "__main__":
     import asyncio
-    query = "Driver Maria (ID: D-LON-001) just called about her airport trip (Ticket ID: T-1001). She waited in the queue for over two hours only to get a 1.5km trip. She is a Gold tier driver and is threatening to churn. Please immediately issue her the Premium Airport Recovery package (INC-002) for £50 to save the relationship."
-    # query = "Driver Maria (ID: D-LON-001) just called, why is threatning to churn ?"
-    asyncio.run(build_and_run_graph(query))
+    asyncio.run(build_and_run_graph(""))
+
+# if __name__ == "__main__":
+#     import asyncio
+#     query = "Driver Maria (ID: D-LON-001) just called about her airport trip (Ticket ID: T-1001). She waited in the queue for over two hours only to get a 1.5km trip. She is a Gold tier driver and is threatening to churn. Please immediately issue her the Premium Airport Recovery package (INC-002) for £50 to save the relationship."
+#     # query = "Driver Maria (ID: D-LON-001) just called, why is threatning to churn ?"
+#     asyncio.run(build_and_run_graph(query))
