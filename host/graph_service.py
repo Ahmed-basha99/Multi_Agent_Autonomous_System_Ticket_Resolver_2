@@ -30,6 +30,11 @@ class ChatRequest(BaseModel):
     user_id: str
     message: str
 
+
+@app.get("/chat")
+async def chat_probe():
+    return {"status": "Backend is alive. Send a POST request to this URL."}
+
 @app.post("/chat")
 async def chat_endpoint(request: ChatRequest):
     try:
@@ -66,4 +71,5 @@ async def chat_endpoint(request: ChatRequest):
             }
             
     except Exception as e:
+
         raise HTTPException(status_code=500, detail=str(e))

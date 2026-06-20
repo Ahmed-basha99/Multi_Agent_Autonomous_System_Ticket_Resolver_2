@@ -33,15 +33,15 @@ if prompt := st.chat_input("E.g., Driver Maria (D-LON-001) just called..."):
                 data = response.json()
                 
                 # Format the UI based on the API response
-                if data.get('resolution'):
-                    final_text = f"✅ **RESOLUTION:**\n{data['resolution']}"
-                elif data.get('escalation'):
-                    final_text = f"🚨 **ESCALATED:**\n{data['escalation']}"
-                else:
-                    final_text = f"📋 **PROPOSED PLAN:** {data.get('plan')} (£{data.get('bonus')})\n\n**Reasoning:** {data.get('reasoning')}"
+                # if data.get('resolution'):
+                #     final_text = f"✅ **RESOLUTION:**\n{data['resolution']}"
+                # elif data.get('escalation'):
+                #     final_text = f"🚨 **ESCALATED:**\n{data['escalation']}"
+                # else:
+                #     final_text = f"📋 **PROPOSED PLAN:** {data.get('plan')} (£{data.get('bonus')})\n\n**Reasoning:** {data.get('reasoning')}"
                 
-                st.markdown(final_text)
-                st.session_state.messages.append({"role": "assistant", "content": final_text})
+                st.markdown(data)
+                st.session_state.messages.append({"role": "assistant", "content": data})
                 
             except Exception as e:
                 st.error(f"Failed to reach the backend server: {e}")
