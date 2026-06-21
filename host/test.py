@@ -1,7 +1,7 @@
 import pytest
 import uuid
 from langchain_core.messages import HumanMessage
-from graph import setup_graph 
+from host.graph import setup_graph 
 
 
 EVALUATION_DATASET = [
