@@ -45,7 +45,7 @@ class IncentiveService:
     def get_available_incentives(self, city: str, loyalty_tier: str, tenure_months: int) -> Dict[str, List[Dict]]:
         if city.lower() != "london":
             return {"error": f"Incentive Engine currently only calibrated for London."}
-
+            
         tier_rank = {"Bronze": 1, "Silver": 2, "Gold": 3}
         driver_rank = tier_rank.get(loyalty_tier, 1)
 

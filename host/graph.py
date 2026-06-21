@@ -1,8 +1,9 @@
+import os
 import json
 import logging
 from typing import TypedDict, Annotated, Sequence, Literal
+from xmlrpc.client import boolean
 from pydantic import BaseModel, Field
-
 from langchain_openai import ChatOpenAI
 from langchain_core.messages import BaseMessage, SystemMessage, HumanMessage, AIMessage, ToolMessage
 from langgraph.graph import StateGraph, START, END
@@ -13,13 +14,13 @@ from client.mcp_client import FreenowMCPClient
 from langgraph.checkpoint.memory import MemorySaver
 from dotenv import load_dotenv
 from langchain_core.tracers.context import tracing_v2_enabled
+load_dotenv()
 
 
 
 # ==========================================
 # 0. LOGGING & CONFIGURATION
 # ==========================================
-load_dotenv()
 # Set up basic structured logging
 logging.basicConfig(
     level=logging.INFO, 
@@ -29,9 +30,7 @@ logging.basicConfig(
 )
 logger = logging.getLogger("FreenowAgent")
 
-api_key = "sk-proj-FrEKm0cuY7bkx5bFkmVNTYYvu5Y0YvuuTTD9YXJoiTXJAB3" \
-              "QJGpO2_vkMgYe0LQzjBNl4mXTjlT3BlbkFJQbfMGtkxRFDOptvMtiG_vPv16D" \
-              "-TjFrEHR7uuIg5e6qIksXNWSlMjsKcbxRTb3hsgxAPAbDGYA"
+api_key = os.getenv("OPENAI_API_KEY")
 
 # ==========================================
 # 1. STATE & SCHEMA DEFINITIONS
@@ -71,6 +70,9 @@ class CriticDecision(BaseModel):
     )
     feedback: str = Field(
         description="Detailed explanation of the rule violated, or confirmation of approval."
+    )
+    immediate_escalation : bool = Field (
+        description="If the driver already received TWO CREDITS OR MORE in the last 24 hours, set to True, Otherwise False. If there is only one credit in the last 24 hour, set it to False"
     )
 
 # ==========================================
@@ -120,7 +122,8 @@ Your ONLY job is to find reasons to reject the selected incentive plan that is s
 1. Look at the specific user complaint, the tickets submitted by the driver, and the driver profile data. 
 2. Use the 'query_policies' tool to search the internal policies of FREENOW incetive program, 
    specifically for "Maximum Caps", "Limits", or "Restrictions" related to that specific issue and driver tier.
-3. If the proposed plan by the stratigest model violates any of the retrieved internal policies, REJECT IT.""" 
+3. If the proposed plan by the stratigest model violates any of the retrieved internal policies, REJECT IT.
+ """ 
 
 # ==========================================
 # 3. NODE DEFINITIONS (THE DOERS)
@@ -142,18 +145,7 @@ def strategist_node(state: AgentState, tools_dict: dict):
                     }
             else:
                 current_errors = 0 
-    # -----------------------------------------------
-    for msg in reversed(state["messages"]):
-        if isinstance(msg, ToolMessage) and msg.name == "get_driver_profile":
-            try :
-                profile = json.loads(msg.content)
-                if profile.get("immediate_credits_24h_window", 0) >= 2:
-                    return { "escalation_reason": f"Policy Violation: Driver has already received {profile.get('immediate_credits_24h_window')} credits in 24 hours. Escalate per Section A, Rule 2."}    
-            except json.JSONDecodeError:
-                logger.warning(f"Tool error or non-JSON output from get_driver_profile: {msg.content}")
-                pass 
                 
-            
     # --- 2. RESILIENT LLM INITIALIZATION ---
     primary_llm = ChatOpenAI(model="gpt-4o-mini", temperature=0, api_key=api_key)
     backup_llm = ChatOpenAI(model="gpt-3.5-turbo", temperature=0, api_key=api_key)
@@ -289,9 +281,11 @@ def critic_node(state: AgentState, tools_dict: dict):
         decision = resilient_llm.invoke(sys_msg + state["critic_messages"])
         new_loop_count = state["loop_count"] + 1 if decision['status'] == "REJECTED" else state["loop_count"]
         
-        # --- UNIFIED ESCALATION LOGIC ---
+        # --- UNIFIED ESCALATION LOGIC ---             
         escalation_reason = state.get("escalation_reason")
-        if new_loop_count >= 3 and decision['status'] == "REJECTED":
+        if decision["immediate_escalation"]: 
+            escalation_reason = decision["feedback"]
+        elif new_loop_count >= 3 and decision['status'] == "REJECTED":
             escalation_reason = f"Policy Violation Limit Reached: Failed 3 attempts. Ticket {state['ticket_id']} requires human review."
             logger.warning(escalation_reason)
         # --------------------------------

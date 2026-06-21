@@ -10,7 +10,8 @@ from mcp.server.fastmcp import FastMCP
 from datetime import datetime
 from external_services.incentive_service_mock import IncentiveService
 from dotenv import load_dotenv
-    
+load_dotenv()
+
 mcp = FastMCP("Freenow Data Server")
 
 script_dir = os.path.dirname(os.path.abspath(__file__))
@@ -32,7 +33,7 @@ except Exception as e:
     sys.exit(1)
 
 def get_openai_client() -> OpenAI:
-    api_key = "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"
+    api_key = os.getenv("OPENAI_API_KEY")
     client = OpenAI(api_key=api_key)    
     return client
 
@@ -92,16 +93,16 @@ def get_driver_profile(driver_id: str) -> str:
         if 'conn' in locals(): conn.close()
 
 @mcp.tool()
-def get_open_tickets(driver_id: str) -> str:
+def get_tickets(driver_id: str) -> str:
     """
-    Fetch all open support tickets for a specific driver. 
+    Fetch all  support tickets for a specific driver. 
     Crucial for checking recent issues and complaints before drafting a plan.
     """
     try:
         conn = duckdb.connect(DB_PATH, read_only=True)
         # print ("received driver id: tickets mcp server-------------------------- ", driver_id)
         result = conn.execute(
-            "SELECT ticket_id, timestamp, category, message FROM tickets WHERE driver_id = ? AND status = 'OPEN'", 
+            "SELECT ticket_id, timestamp, category, message FROM tickets WHERE driver_id = ? ", 
             [driver_id]
         ).fetchall()
 

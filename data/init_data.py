@@ -4,6 +4,8 @@ import duckdb
 import faiss
 import numpy as np
 from openai import OpenAI
+from dotenv import load_dotenv
+load_dotenv()
 
 def init_duckdb():
     
@@ -53,9 +55,8 @@ def init_duckdb():
 
     #  STAGE 2: UNSTRUCTURED DATA (FAISS RAG) : internal policies
     print("\n--- building vector DB ---")
-    api_key = "sk-proj-FrEKm0cuY7bkx5bFkmVNTYYvu5Y0YvuuTTD9YXJoiTXJAB3" \
-    "QJGpO2_vkMgYe0LQzjBNl4mXTjlT3BlbkFJQbfMGtkxRFDOptvMtiG_vPv16D" \
-    "-TjFrEHR7uuIg5e6qIksXNWSlMjsKcbxRTb3hsgxAPAbDGYA"
+    api_key = os.getenv("OPENAI_API_KEY")
+
     client = OpenAI(api_key=api_key)
 
     POLICY_CHUNKS = [

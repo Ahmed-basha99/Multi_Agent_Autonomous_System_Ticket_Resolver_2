@@ -3777,3 +3777,1430 @@ name
 2026-06-21 14:17:47,322 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b2097e7d26b641d990ef802ff6e45541 "HTTP/1.1 202 Accepted"
 2026-06-21 14:17:47,324 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b2097e7d26b641d990ef802ff6e45541 "HTTP/1.1 202 Accepted"
 2026-06-21 14:17:47,329 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 14:35:58,154 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 14:35:58,173 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 14:35:58,179 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=a89f507b014d44c88c34ec60e6fcc894 "HTTP/1.1 202 Accepted"
+2026-06-21 14:35:58,182 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=a89f507b014d44c88c34ec60e6fcc894 "HTTP/1.1 202 Accepted"
+2026-06-21 14:35:58,184 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=a89f507b014d44c88c34ec60e6fcc894 "HTTP/1.1 202 Accepted"
+2026-06-21 14:35:58,189 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 14:41:47,448 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 14:41:47,466 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 14:41:47,472 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=7a06bd634b394463a5f6af84580f5a58 "HTTP/1.1 202 Accepted"
+2026-06-21 14:41:47,477 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=7a06bd634b394463a5f6af84580f5a58 "HTTP/1.1 202 Accepted"
+2026-06-21 14:41:47,481 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=7a06bd634b394463a5f6af84580f5a58 "HTTP/1.1 202 Accepted"
+2026-06-21 14:41:47,487 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 14:41:50,836 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 14:41:50,853 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 14:41:50,858 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=514d50b176024f90b691e30b9174de35 "HTTP/1.1 202 Accepted"
+2026-06-21 14:41:50,862 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=514d50b176024f90b691e30b9174de35 "HTTP/1.1 202 Accepted"
+2026-06-21 14:41:50,865 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=514d50b176024f90b691e30b9174de35 "HTTP/1.1 202 Accepted"
+2026-06-21 14:41:50,870 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 14:42:04,329 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 14:42:04,346 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 14:42:04,353 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=5e830d070f244af3a5aed85826449c42 "HTTP/1.1 202 Accepted"
+2026-06-21 14:42:04,358 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=5e830d070f244af3a5aed85826449c42 "HTTP/1.1 202 Accepted"
+2026-06-21 14:42:04,361 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=5e830d070f244af3a5aed85826449c42 "HTTP/1.1 202 Accepted"
+2026-06-21 14:42:04,366 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 14:42:05,964 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 14:42:05,981 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 14:42:05,987 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b052e140b546476bb9a3ecec6296346c "HTTP/1.1 202 Accepted"
+2026-06-21 14:42:05,993 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b052e140b546476bb9a3ecec6296346c "HTTP/1.1 202 Accepted"
+2026-06-21 14:42:05,995 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b052e140b546476bb9a3ecec6296346c "HTTP/1.1 202 Accepted"
+2026-06-21 14:42:06,001 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 14:42:12,046 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 14:42:12,066 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 14:42:12,073 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=568ec79528a34d7bafe26deeb7b4a1c3 "HTTP/1.1 202 Accepted"
+2026-06-21 14:42:12,077 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=568ec79528a34d7bafe26deeb7b4a1c3 "HTTP/1.1 202 Accepted"
+2026-06-21 14:42:12,080 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=568ec79528a34d7bafe26deeb7b4a1c3 "HTTP/1.1 202 Accepted"
+2026-06-21 14:42:12,086 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 14:42:17,210 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 14:42:17,225 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 14:42:17,233 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=a742b57fd64f4e57a07b679b70db74a0 "HTTP/1.1 202 Accepted"
+2026-06-21 14:42:17,236 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=a742b57fd64f4e57a07b679b70db74a0 "HTTP/1.1 202 Accepted"
+2026-06-21 14:42:17,238 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=a742b57fd64f4e57a07b679b70db74a0 "HTTP/1.1 202 Accepted"
+2026-06-21 14:42:17,249 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 14:42:18,854 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 14:42:18,872 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 14:42:18,877 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b056cc3b1ccf488d9e33a10082f5f648 "HTTP/1.1 202 Accepted"
+2026-06-21 14:42:18,881 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b056cc3b1ccf488d9e33a10082f5f648 "HTTP/1.1 202 Accepted"
+2026-06-21 14:42:18,884 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b056cc3b1ccf488d9e33a10082f5f648 "HTTP/1.1 202 Accepted"
+2026-06-21 14:42:18,890 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 14:42:26,412 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 14:42:26,428 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 14:42:26,433 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=fcac138622fa4531b862ab948748b297 "HTTP/1.1 202 Accepted"
+2026-06-21 14:42:26,436 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=fcac138622fa4531b862ab948748b297 "HTTP/1.1 202 Accepted"
+2026-06-21 14:42:26,439 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=fcac138622fa4531b862ab948748b297 "HTTP/1.1 202 Accepted"
+2026-06-21 14:42:26,443 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 14:42:31,205 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 14:42:31,222 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 14:42:31,228 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=5869d827eb514f7d9677ce22f8586fc6 "HTTP/1.1 202 Accepted"
+2026-06-21 14:42:31,233 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=5869d827eb514f7d9677ce22f8586fc6 "HTTP/1.1 202 Accepted"
+2026-06-21 14:42:31,235 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=5869d827eb514f7d9677ce22f8586fc6 "HTTP/1.1 202 Accepted"
+2026-06-21 14:42:31,240 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 14:42:33,889 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 14:42:33,912 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 14:42:33,917 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=8cd242e0b29c43989d9b6a707fd330a5 "HTTP/1.1 202 Accepted"
+2026-06-21 14:42:33,921 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=8cd242e0b29c43989d9b6a707fd330a5 "HTTP/1.1 202 Accepted"
+2026-06-21 14:42:33,923 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=8cd242e0b29c43989d9b6a707fd330a5 "HTTP/1.1 202 Accepted"
+2026-06-21 14:42:33,929 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 14:42:35,667 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 14:42:35,683 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 14:42:35,688 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=fc75d456046548ba86235b5d3b84c6c5 "HTTP/1.1 202 Accepted"
+2026-06-21 14:42:35,693 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=fc75d456046548ba86235b5d3b84c6c5 "HTTP/1.1 202 Accepted"
+2026-06-21 14:42:35,696 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=fc75d456046548ba86235b5d3b84c6c5 "HTTP/1.1 202 Accepted"
+2026-06-21 14:42:35,701 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 14:42:37,232 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 14:42:37,250 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 14:42:37,254 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=8b2334c456f048adaf83a7aef18968bd "HTTP/1.1 202 Accepted"
+2026-06-21 14:42:37,257 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=8b2334c456f048adaf83a7aef18968bd "HTTP/1.1 202 Accepted"
+2026-06-21 14:42:37,259 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=8b2334c456f048adaf83a7aef18968bd "HTTP/1.1 202 Accepted"
+2026-06-21 14:42:37,266 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 15:15:54,683 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 15:15:54,702 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 15:15:54,708 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=0dfda76bd55e4a49825125476adccf11 "HTTP/1.1 202 Accepted"
+2026-06-21 15:15:54,711 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=0dfda76bd55e4a49825125476adccf11 "HTTP/1.1 202 Accepted"
+2026-06-21 15:15:54,713 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=0dfda76bd55e4a49825125476adccf11 "HTTP/1.1 202 Accepted"
+2026-06-21 15:15:54,719 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 15:15:56,228 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 15:15:56,242 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 15:15:56,246 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=78e52c1a4d14414183d3a9463d93e06e "HTTP/1.1 202 Accepted"
+2026-06-21 15:15:56,249 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=78e52c1a4d14414183d3a9463d93e06e "HTTP/1.1 202 Accepted"
+2026-06-21 15:15:56,251 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=78e52c1a4d14414183d3a9463d93e06e "HTTP/1.1 202 Accepted"
+2026-06-21 15:15:56,258 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 15:15:57,648 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 15:15:57,666 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 15:15:57,673 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=e9454febb3dd41d6bfacbfd62313c025 "HTTP/1.1 202 Accepted"
+2026-06-21 15:15:57,679 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=e9454febb3dd41d6bfacbfd62313c025 "HTTP/1.1 202 Accepted"
+2026-06-21 15:15:57,682 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=e9454febb3dd41d6bfacbfd62313c025 "HTTP/1.1 202 Accepted"
+2026-06-21 15:15:57,688 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 15:16:00,829 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 15:16:00,846 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 15:16:00,850 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=8573a5c6f6b341fe987552d0f745b001 "HTTP/1.1 202 Accepted"
+2026-06-21 15:16:00,853 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=8573a5c6f6b341fe987552d0f745b001 "HTTP/1.1 202 Accepted"
+2026-06-21 15:16:00,855 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=8573a5c6f6b341fe987552d0f745b001 "HTTP/1.1 202 Accepted"
+2026-06-21 15:16:00,860 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 15:16:05,993 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 15:16:06,006 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 15:16:06,010 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=2bbe0d674030403cbfc963d150f33e54 "HTTP/1.1 202 Accepted"
+2026-06-21 15:16:06,014 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=2bbe0d674030403cbfc963d150f33e54 "HTTP/1.1 202 Accepted"
+2026-06-21 15:16:06,016 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=2bbe0d674030403cbfc963d150f33e54 "HTTP/1.1 202 Accepted"
+2026-06-21 15:16:06,022 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 15:16:10,799 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 15:16:10,818 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 15:16:10,823 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=9f07998556164248a49c49763cf5bc4b "HTTP/1.1 202 Accepted"
+2026-06-21 15:16:10,827 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=9f07998556164248a49c49763cf5bc4b "HTTP/1.1 202 Accepted"
+2026-06-21 15:16:10,831 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=9f07998556164248a49c49763cf5bc4b "HTTP/1.1 202 Accepted"
+2026-06-21 15:16:10,835 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 15:16:13,004 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 15:16:13,017 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 15:16:13,022 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=bb5eaea422e4467ab89f9f61d291f24d "HTTP/1.1 202 Accepted"
+2026-06-21 15:16:13,025 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=bb5eaea422e4467ab89f9f61d291f24d "HTTP/1.1 202 Accepted"
+2026-06-21 15:16:13,028 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=bb5eaea422e4467ab89f9f61d291f24d "HTTP/1.1 202 Accepted"
+2026-06-21 15:16:13,033 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 15:16:20,086 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 15:16:20,101 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 15:16:20,105 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=c8f2433d6f954b7f9ad3461d4f2183dd "HTTP/1.1 202 Accepted"
+2026-06-21 15:16:20,108 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=c8f2433d6f954b7f9ad3461d4f2183dd "HTTP/1.1 202 Accepted"
+2026-06-21 15:16:20,109 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=c8f2433d6f954b7f9ad3461d4f2183dd "HTTP/1.1 202 Accepted"
+2026-06-21 15:16:20,114 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 15:16:25,783 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 15:16:25,800 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 15:16:25,806 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=99465f4ca5bb4b2b8be6eb2b7b572ec8 "HTTP/1.1 202 Accepted"
+2026-06-21 15:16:25,810 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=99465f4ca5bb4b2b8be6eb2b7b572ec8 "HTTP/1.1 202 Accepted"
+2026-06-21 15:16:25,813 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=99465f4ca5bb4b2b8be6eb2b7b572ec8 "HTTP/1.1 202 Accepted"
+2026-06-21 15:16:25,817 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 15:18:53,725 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 15:18:53,741 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 15:18:53,746 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b907e373e77e4cd283334309d289eddc "HTTP/1.1 202 Accepted"
+2026-06-21 15:18:53,750 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b907e373e77e4cd283334309d289eddc "HTTP/1.1 202 Accepted"
+2026-06-21 15:18:53,754 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b907e373e77e4cd283334309d289eddc "HTTP/1.1 202 Accepted"
+2026-06-21 15:18:53,760 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 15:19:41,886 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 15:19:41,906 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 15:19:41,912 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b03e69667ac3429aa7a95db4b62801d6 "HTTP/1.1 202 Accepted"
+2026-06-21 15:19:41,916 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b03e69667ac3429aa7a95db4b62801d6 "HTTP/1.1 202 Accepted"
+2026-06-21 15:19:41,918 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b03e69667ac3429aa7a95db4b62801d6 "HTTP/1.1 202 Accepted"
+2026-06-21 15:19:41,926 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 15:20:29,667 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 15:20:29,682 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 15:20:29,688 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=5d3affc2e539477b81002d3fc263f73f "HTTP/1.1 202 Accepted"
+2026-06-21 15:20:29,692 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=5d3affc2e539477b81002d3fc263f73f "HTTP/1.1 202 Accepted"
+2026-06-21 15:20:29,695 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=5d3affc2e539477b81002d3fc263f73f "HTTP/1.1 202 Accepted"
+2026-06-21 15:20:29,702 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 15:20:35,343 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 15:20:35,361 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 15:20:35,367 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=3a112ac7373247caaa250d00d166d7e5 "HTTP/1.1 202 Accepted"
+2026-06-21 15:20:35,370 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=3a112ac7373247caaa250d00d166d7e5 "HTTP/1.1 202 Accepted"
+2026-06-21 15:20:35,372 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=3a112ac7373247caaa250d00d166d7e5 "HTTP/1.1 202 Accepted"
+2026-06-21 15:20:35,377 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 15:21:37,903 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 15:21:37,922 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 15:21:37,927 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=bbab4864240548d59821c576e654e139 "HTTP/1.1 202 Accepted"
+2026-06-21 15:21:37,931 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=bbab4864240548d59821c576e654e139 "HTTP/1.1 202 Accepted"
+2026-06-21 15:21:37,932 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=bbab4864240548d59821c576e654e139 "HTTP/1.1 202 Accepted"
+2026-06-21 15:21:37,936 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 15:22:03,635 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 15:22:03,654 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 15:22:03,664 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=af1ed7302ca8493392f5365eb20d3d03 "HTTP/1.1 202 Accepted"
+2026-06-21 15:22:03,669 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=af1ed7302ca8493392f5365eb20d3d03 "HTTP/1.1 202 Accepted"
+2026-06-21 15:22:03,672 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=af1ed7302ca8493392f5365eb20d3d03 "HTTP/1.1 202 Accepted"
+2026-06-21 15:22:03,679 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 15:22:05,544 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 15:22:05,566 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 15:22:05,574 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=700b77668e5746b2bf593bb28956e2d7 "HTTP/1.1 202 Accepted"
+2026-06-21 15:22:05,579 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=700b77668e5746b2bf593bb28956e2d7 "HTTP/1.1 202 Accepted"
+2026-06-21 15:22:05,582 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=700b77668e5746b2bf593bb28956e2d7 "HTTP/1.1 202 Accepted"
+2026-06-21 15:22:05,587 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 15:22:27,981 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 15:22:27,997 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 15:22:28,005 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=ddd3373f477647b08e99f2baef9b2208 "HTTP/1.1 202 Accepted"
+2026-06-21 15:22:28,010 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=ddd3373f477647b08e99f2baef9b2208 "HTTP/1.1 202 Accepted"
+2026-06-21 15:22:28,013 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=ddd3373f477647b08e99f2baef9b2208 "HTTP/1.1 202 Accepted"
+2026-06-21 15:22:28,018 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 15:22:30,140 - asyncio - ERROR - an error occurred during closing of asynchronous generator <async_generator object sse_client at 0x7f45cda372c0>
+asyncgen: <async_generator object sse_client at 0x7f45cda372c0>
+  + Exception Group Traceback (most recent call last):
+  |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 811, in __aexit__
+  |     raise BaseExceptionGroup(
+  | exceptiongroup.ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 158, in sse_client
+    |     yield read_stream, write_stream
+    | GeneratorExit
+    | 
+    | During handling of the above exception, another exception occurred:
+    | 
+    | Traceback (most recent call last):
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 68, in sse_client
+    |     async with aconnect_sse(
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/contextlib.py", line 249, in __aexit__
+    |     raise RuntimeError("generator didn't stop after athrow()")
+    | RuntimeError: generator didn't stop after athrow()
+    +------------------------------------
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 62, in sse_client
+    async with anyio.create_task_group() as tg:
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 817, in __aexit__
+    if self.cancel_scope.__exit__(type(exc), exc, exc.__traceback__):
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 464, in __exit__
+    raise RuntimeError(
+RuntimeError: Attempted to exit cancel scope in a different task than it was entered in
+2026-06-21 15:22:33,719 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 15:22:33,736 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 15:22:33,741 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=41ebdce376eb42149dd5d68b061711f8 "HTTP/1.1 202 Accepted"
+2026-06-21 15:22:33,744 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=41ebdce376eb42149dd5d68b061711f8 "HTTP/1.1 202 Accepted"
+2026-06-21 15:22:33,746 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=41ebdce376eb42149dd5d68b061711f8 "HTTP/1.1 202 Accepted"
+2026-06-21 15:22:33,752 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 15:23:01,211 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 15:23:01,229 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 15:23:01,235 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=ca3b74580c0f4224a3fa8807dfbc6ca0 "HTTP/1.1 202 Accepted"
+2026-06-21 15:23:01,238 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=ca3b74580c0f4224a3fa8807dfbc6ca0 "HTTP/1.1 202 Accepted"
+2026-06-21 15:23:01,241 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=ca3b74580c0f4224a3fa8807dfbc6ca0 "HTTP/1.1 202 Accepted"
+2026-06-21 15:23:01,245 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 15:23:15,540 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 15:23:15,554 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 15:23:15,560 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=72c5c4d4ced14d8ab3d020d3136d05fe "HTTP/1.1 202 Accepted"
+2026-06-21 15:23:15,565 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=72c5c4d4ced14d8ab3d020d3136d05fe "HTTP/1.1 202 Accepted"
+2026-06-21 15:23:15,568 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=72c5c4d4ced14d8ab3d020d3136d05fe "HTTP/1.1 202 Accepted"
+2026-06-21 15:23:15,574 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 15:26:17,319 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 15:26:17,335 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 15:26:17,341 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=d98cef5e3e9c4751a7b1147dcc40fa12 "HTTP/1.1 202 Accepted"
+2026-06-21 15:26:17,345 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=d98cef5e3e9c4751a7b1147dcc40fa12 "HTTP/1.1 202 Accepted"
+2026-06-21 15:26:17,347 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=d98cef5e3e9c4751a7b1147dcc40fa12 "HTTP/1.1 202 Accepted"
+2026-06-21 15:26:17,352 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 15:26:25,359 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 15:26:27,654 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 15:26:27,662 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 654fe6ac-11a8-4dfe-96c2-9ae529f6c48b.')
+2026-06-21 15:26:27,675 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 15:26:27,676 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 15:26:27,684 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=d98cef5e3e9c4751a7b1147dcc40fa12 "HTTP/1.1 202 Accepted"
+2026-06-21 15:26:27,795 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=d98cef5e3e9c4751a7b1147dcc40fa12 "HTTP/1.1 202 Accepted"
+2026-06-21 15:26:27,800 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 59b25055-871c-4bfe-9db4-d725fb59b58d.')
+2026-06-21 15:26:27,833 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID e430eba1-177d-4c66-a313-add214618d64.')
+2026-06-21 15:26:27,878 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 15:26:29,090 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 15:26:29,092 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 6e1db674-d871-415c-8668-5f453576f5dc.')
+2026-06-21 15:26:29,105 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 15:26:29,109 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=d98cef5e3e9c4751a7b1147dcc40fa12 "HTTP/1.1 202 Accepted"
+2026-06-21 15:26:29,116 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 1efa47c6-5a3a-49a5-bb5e-23eda76372b8.')
+2026-06-21 15:26:29,147 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 15:26:30,914 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 15:26:30,916 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 04037f94-4016-4fe9-a078-1a1f41de4555.')
+2026-06-21 15:26:30,919 - FreenowAgent - INFO - Strategist drafted initial plan: INC-002 for £50.0
+2026-06-21 15:26:30,956 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 15:26:31,865 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 15:26:31,867 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 0c4c8d62-e38d-4c7b-943e-23a9e63e4f7f.')
+2026-06-21 15:26:31,880 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 15:26:31,886 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=d98cef5e3e9c4751a7b1147dcc40fa12 "HTTP/1.1 202 Accepted"
+2026-06-21 15:26:33,632 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 1bebd989-ea65-4568-ad66-3bba401b65ae.')
+2026-06-21 15:26:33,680 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 15:26:35,510 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 15:26:35,512 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 59b16e4f-f22f-4eca-8f78-963b8a5c98f9.')
+2026-06-21 15:26:35,517 - FreenowAgent - INFO - Critic Decision: REJECTED
+2026-06-21 15:26:35,555 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 15:26:36,918 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 15:26:36,920 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 67ae9735-add3-4c1f-9404-b704aa665231.')
+2026-06-21 15:26:36,926 - FreenowAgent - INFO - Strategist revised plan to: INC-007 for £75.0
+2026-06-21 15:26:36,964 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 15:26:38,552 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 15:26:38,557 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID e0619010-10f6-45c8-b51b-55ed28039792.')
+2026-06-21 15:26:38,571 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 15:26:38,576 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=d98cef5e3e9c4751a7b1147dcc40fa12 "HTTP/1.1 202 Accepted"
+2026-06-21 15:26:38,766 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID a59e01c8-193f-46ce-a54b-a718f6dcad46.')
+2026-06-21 15:26:38,813 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 15:26:40,233 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 15:26:40,236 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 0b561424-22d0-45be-9d4f-ba6be6084a2d.')
+2026-06-21 15:26:40,241 - FreenowAgent - INFO - Critic Decision: REJECTED
+2026-06-21 15:26:40,282 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 15:26:41,528 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 15:26:41,529 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID f386c2ce-d9e4-4e96-abce-cca3125b7be3.')
+2026-06-21 15:26:41,534 - FreenowAgent - INFO - Strategist revised plan to: INC-001 for £25.0
+2026-06-21 15:26:41,565 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 15:26:42,644 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 15:26:42,645 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 5663469e-8a28-4539-9192-ccbf82490c6b.')
+2026-06-21 15:26:42,657 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 15:26:42,661 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=d98cef5e3e9c4751a7b1147dcc40fa12 "HTTP/1.1 202 Accepted"
+2026-06-21 15:26:44,212 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 406986d2-fb5a-46c7-9879-992d3c6ea6cd.')
+2026-06-21 15:26:44,249 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 15:26:46,208 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 15:26:46,211 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID d38a6ab6-46ff-4ad9-9ca3-a02c5c4f9991.')
+2026-06-21 15:26:46,218 - FreenowAgent - WARNING - Policy Violation Limit Reached: Failed 3 attempts. Ticket T-1001 requires human review.
+2026-06-21 15:26:46,219 - FreenowAgent - INFO - Critic Decision: REJECTED
+2026-06-21 15:26:46,229 - FreenowAgent - WARNING - Routing to Escalate Node: Policy Violation Limit Reached: Failed 3 attempts. Ticket T-1001 requires human review.
+2026-06-21 15:29:35,818 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 15:29:35,835 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 15:29:35,842 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=c53e0bb386cf4604908f69b04b94b6c0 "HTTP/1.1 202 Accepted"
+2026-06-21 15:29:35,846 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=c53e0bb386cf4604908f69b04b94b6c0 "HTTP/1.1 202 Accepted"
+2026-06-21 15:29:35,848 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=c53e0bb386cf4604908f69b04b94b6c0 "HTTP/1.1 202 Accepted"
+2026-06-21 15:29:35,854 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 15:29:37,487 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 15:29:37,505 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 15:29:37,512 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=e3005830d4d148ecb61a3e2cc320f478 "HTTP/1.1 202 Accepted"
+2026-06-21 15:29:37,515 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=e3005830d4d148ecb61a3e2cc320f478 "HTTP/1.1 202 Accepted"
+2026-06-21 15:29:37,517 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=e3005830d4d148ecb61a3e2cc320f478 "HTTP/1.1 202 Accepted"
+2026-06-21 15:29:37,521 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 15:30:32,740 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 15:30:34,038 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 15:30:34,043 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID b70c56f8-9780-4d1d-bfbd-7d26f40f4e81.')
+2026-06-21 15:30:34,056 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 15:30:34,057 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 15:30:34,061 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=e3005830d4d148ecb61a3e2cc320f478 "HTTP/1.1 202 Accepted"
+2026-06-21 15:30:34,080 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=e3005830d4d148ecb61a3e2cc320f478 "HTTP/1.1 202 Accepted"
+2026-06-21 15:30:34,084 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 4b9aab92-9fed-4f68-bdb0-5e7421013954.')
+2026-06-21 15:30:34,104 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 50aaa8b3-f032-44dc-bfea-87411388006d.')
+2026-06-21 15:30:34,114 - FreenowAgent - WARNING - Routing to Escalate Node: Policy Violation: Driver has already received 2 credits in 24 hours. Escalate per Section A, Rule 2.
+2026-06-21 15:35:34,564 - FreenowAgent - WARNING - Routing to Escalate Node: Policy Violation: Driver has already received 2 credits in 24 hours. Escalate per Section A, Rule 2.
+2026-06-21 15:49:15,402 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 15:49:15,419 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 15:49:15,425 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=db9912859e8b4ba88264a1e291c5c0ab "HTTP/1.1 202 Accepted"
+2026-06-21 15:49:15,429 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=db9912859e8b4ba88264a1e291c5c0ab "HTTP/1.1 202 Accepted"
+2026-06-21 15:49:15,432 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=db9912859e8b4ba88264a1e291c5c0ab "HTTP/1.1 202 Accepted"
+2026-06-21 15:49:15,437 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 15:49:17,129 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 15:49:17,147 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 15:49:17,151 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=a11219b60f01463f94ad0f26d7706acc "HTTP/1.1 202 Accepted"
+2026-06-21 15:49:17,154 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=a11219b60f01463f94ad0f26d7706acc "HTTP/1.1 202 Accepted"
+2026-06-21 15:49:17,156 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=a11219b60f01463f94ad0f26d7706acc "HTTP/1.1 202 Accepted"
+2026-06-21 15:49:17,161 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 15:49:19,991 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 15:49:20,007 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 15:49:20,013 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=6782d41a1c8c4ae39b46d606990ed3ad "HTTP/1.1 202 Accepted"
+2026-06-21 15:49:20,017 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=6782d41a1c8c4ae39b46d606990ed3ad "HTTP/1.1 202 Accepted"
+2026-06-21 15:49:20,020 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=6782d41a1c8c4ae39b46d606990ed3ad "HTTP/1.1 202 Accepted"
+2026-06-21 15:49:20,024 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 15:49:21,353 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 15:49:21,367 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 15:49:21,372 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=85bb9f6cab0944a49029e53f522c45e2 "HTTP/1.1 202 Accepted"
+2026-06-21 15:49:21,375 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=85bb9f6cab0944a49029e53f522c45e2 "HTTP/1.1 202 Accepted"
+2026-06-21 15:49:21,377 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=85bb9f6cab0944a49029e53f522c45e2 "HTTP/1.1 202 Accepted"
+2026-06-21 15:49:21,384 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 15:54:21,059 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 15:54:21,075 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 15:54:21,083 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=f2ff4eb19cc8422d873d0588b6f6d301 "HTTP/1.1 202 Accepted"
+2026-06-21 15:54:21,086 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=f2ff4eb19cc8422d873d0588b6f6d301 "HTTP/1.1 202 Accepted"
+2026-06-21 15:54:21,089 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=f2ff4eb19cc8422d873d0588b6f6d301 "HTTP/1.1 202 Accepted"
+2026-06-21 15:54:21,099 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 15:55:09,234 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 15:55:09,251 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 15:55:09,256 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=1281ebc21ae14d2bb4b4dc7a09d41396 "HTTP/1.1 202 Accepted"
+2026-06-21 15:55:09,261 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=1281ebc21ae14d2bb4b4dc7a09d41396 "HTTP/1.1 202 Accepted"
+2026-06-21 15:55:09,264 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=1281ebc21ae14d2bb4b4dc7a09d41396 "HTTP/1.1 202 Accepted"
+2026-06-21 15:55:09,268 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 15:55:43,089 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 15:55:43,111 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 15:55:43,118 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=305f39d75d87459cb59a170f1a6dc6f2 "HTTP/1.1 202 Accepted"
+2026-06-21 15:55:43,123 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=305f39d75d87459cb59a170f1a6dc6f2 "HTTP/1.1 202 Accepted"
+2026-06-21 15:55:43,125 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=305f39d75d87459cb59a170f1a6dc6f2 "HTTP/1.1 202 Accepted"
+2026-06-21 15:55:43,131 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 15:55:44,731 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 15:55:44,752 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 15:55:44,758 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=488119b70b7344e7b7616a2b0f0d1331 "HTTP/1.1 202 Accepted"
+2026-06-21 15:55:44,762 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=488119b70b7344e7b7616a2b0f0d1331 "HTTP/1.1 202 Accepted"
+2026-06-21 15:55:44,765 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=488119b70b7344e7b7616a2b0f0d1331 "HTTP/1.1 202 Accepted"
+2026-06-21 15:55:44,770 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 15:56:00,251 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 15:56:00,275 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 15:56:00,285 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=1325683a1b3b4a8b838a706f525d76b8 "HTTP/1.1 202 Accepted"
+2026-06-21 15:56:00,291 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=1325683a1b3b4a8b838a706f525d76b8 "HTTP/1.1 202 Accepted"
+2026-06-21 15:56:00,294 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=1325683a1b3b4a8b838a706f525d76b8 "HTTP/1.1 202 Accepted"
+2026-06-21 15:56:00,302 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 15:56:11,955 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 15:56:11,973 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 15:56:11,979 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=1910db5bde3249d18b9bf9dd0e2463ee "HTTP/1.1 202 Accepted"
+2026-06-21 15:56:11,985 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=1910db5bde3249d18b9bf9dd0e2463ee "HTTP/1.1 202 Accepted"
+2026-06-21 15:56:11,989 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=1910db5bde3249d18b9bf9dd0e2463ee "HTTP/1.1 202 Accepted"
+2026-06-21 15:56:11,994 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 15:56:19,034 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 15:56:19,053 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 15:56:19,059 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=c166baa8490a41288ec2facbcd17aac7 "HTTP/1.1 202 Accepted"
+2026-06-21 15:56:19,063 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=c166baa8490a41288ec2facbcd17aac7 "HTTP/1.1 202 Accepted"
+2026-06-21 15:56:19,065 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=c166baa8490a41288ec2facbcd17aac7 "HTTP/1.1 202 Accepted"
+2026-06-21 15:56:19,070 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 15:56:20,475 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 15:56:20,490 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 15:56:20,495 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=62ad70eb1fa442149e71db3ff2fb4a48 "HTTP/1.1 202 Accepted"
+2026-06-21 15:56:20,499 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=62ad70eb1fa442149e71db3ff2fb4a48 "HTTP/1.1 202 Accepted"
+2026-06-21 15:56:20,502 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=62ad70eb1fa442149e71db3ff2fb4a48 "HTTP/1.1 202 Accepted"
+2026-06-21 15:56:20,508 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 15:56:27,741 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 15:56:27,759 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 15:56:27,766 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=d76a15e14bdc442ba8e1122ce1deec45 "HTTP/1.1 202 Accepted"
+2026-06-21 15:56:27,771 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=d76a15e14bdc442ba8e1122ce1deec45 "HTTP/1.1 202 Accepted"
+2026-06-21 15:56:27,773 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=d76a15e14bdc442ba8e1122ce1deec45 "HTTP/1.1 202 Accepted"
+2026-06-21 15:56:27,780 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 15:56:40,167 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 15:56:40,182 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 15:56:40,189 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=c7bcef67d92d4bae86f3655e13d96b29 "HTTP/1.1 202 Accepted"
+2026-06-21 15:56:40,193 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=c7bcef67d92d4bae86f3655e13d96b29 "HTTP/1.1 202 Accepted"
+2026-06-21 15:56:40,195 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=c7bcef67d92d4bae86f3655e13d96b29 "HTTP/1.1 202 Accepted"
+2026-06-21 15:56:40,199 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 15:56:42,681 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 15:56:42,698 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 15:56:42,704 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=2842d747ee954f1aa09d444ec70025c8 "HTTP/1.1 202 Accepted"
+2026-06-21 15:56:42,710 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=2842d747ee954f1aa09d444ec70025c8 "HTTP/1.1 202 Accepted"
+2026-06-21 15:56:42,713 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=2842d747ee954f1aa09d444ec70025c8 "HTTP/1.1 202 Accepted"
+2026-06-21 15:56:42,719 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 15:57:41,489 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 15:57:41,507 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 15:57:41,512 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=fab8d5d5c06f41b784150045cb04621d "HTTP/1.1 202 Accepted"
+2026-06-21 15:57:41,516 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=fab8d5d5c06f41b784150045cb04621d "HTTP/1.1 202 Accepted"
+2026-06-21 15:57:41,519 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=fab8d5d5c06f41b784150045cb04621d "HTTP/1.1 202 Accepted"
+2026-06-21 15:57:41,524 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 15:57:54,114 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 15:57:54,130 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 15:57:54,134 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=2dba8d4734f7418aa6aed5a45090732d "HTTP/1.1 202 Accepted"
+2026-06-21 15:57:54,137 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=2dba8d4734f7418aa6aed5a45090732d "HTTP/1.1 202 Accepted"
+2026-06-21 15:57:54,139 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=2dba8d4734f7418aa6aed5a45090732d "HTTP/1.1 202 Accepted"
+2026-06-21 15:57:54,144 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 15:58:15,243 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 15:58:15,257 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 15:58:15,262 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=4f4079012e8e4d85ba8fca7c9087aff2 "HTTP/1.1 202 Accepted"
+2026-06-21 15:58:15,265 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=4f4079012e8e4d85ba8fca7c9087aff2 "HTTP/1.1 202 Accepted"
+2026-06-21 15:58:15,267 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=4f4079012e8e4d85ba8fca7c9087aff2 "HTTP/1.1 202 Accepted"
+2026-06-21 15:58:15,273 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 15:58:16,563 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 15:58:16,581 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 15:58:16,586 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=094e7430e3ef4077b5de46849578b3f0 "HTTP/1.1 202 Accepted"
+2026-06-21 15:58:16,589 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=094e7430e3ef4077b5de46849578b3f0 "HTTP/1.1 202 Accepted"
+2026-06-21 15:58:16,591 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=094e7430e3ef4077b5de46849578b3f0 "HTTP/1.1 202 Accepted"
+2026-06-21 15:58:16,596 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 15:58:23,273 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 15:58:23,288 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 15:58:23,293 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=4882fc1e316642dcbed94b4a00411049 "HTTP/1.1 202 Accepted"
+2026-06-21 15:58:23,297 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=4882fc1e316642dcbed94b4a00411049 "HTTP/1.1 202 Accepted"
+2026-06-21 15:58:23,299 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=4882fc1e316642dcbed94b4a00411049 "HTTP/1.1 202 Accepted"
+2026-06-21 15:58:23,305 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 15:58:31,236 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 15:58:31,251 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 15:58:31,256 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=4557546a340c495a90c0c8aa23cdf198 "HTTP/1.1 202 Accepted"
+2026-06-21 15:58:31,259 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=4557546a340c495a90c0c8aa23cdf198 "HTTP/1.1 202 Accepted"
+2026-06-21 15:58:31,261 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=4557546a340c495a90c0c8aa23cdf198 "HTTP/1.1 202 Accepted"
+2026-06-21 15:58:31,267 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 15:59:53,718 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 15:59:53,732 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 15:59:53,737 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=097c486d8cc0463fa0fa34bcbf800951 "HTTP/1.1 202 Accepted"
+2026-06-21 15:59:53,741 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=097c486d8cc0463fa0fa34bcbf800951 "HTTP/1.1 202 Accepted"
+2026-06-21 15:59:53,743 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=097c486d8cc0463fa0fa34bcbf800951 "HTTP/1.1 202 Accepted"
+2026-06-21 15:59:53,747 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 16:01:11,268 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 16:01:11,286 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 16:01:11,292 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=c106eeb0885b4205babe48a83e2eb49b "HTTP/1.1 202 Accepted"
+2026-06-21 16:01:11,297 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=c106eeb0885b4205babe48a83e2eb49b "HTTP/1.1 202 Accepted"
+2026-06-21 16:01:11,301 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=c106eeb0885b4205babe48a83e2eb49b "HTTP/1.1 202 Accepted"
+2026-06-21 16:01:11,306 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 16:01:13,474 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 16:01:13,488 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 16:01:13,492 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=2daad05db8c24c9695a4323f7a93104e "HTTP/1.1 202 Accepted"
+2026-06-21 16:01:13,495 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=2daad05db8c24c9695a4323f7a93104e "HTTP/1.1 202 Accepted"
+2026-06-21 16:01:13,499 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=2daad05db8c24c9695a4323f7a93104e "HTTP/1.1 202 Accepted"
+2026-06-21 16:01:13,503 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 16:01:32,261 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 16:01:32,276 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 16:01:32,282 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=21e98041274b466e8ad9f41f25227b82 "HTTP/1.1 202 Accepted"
+2026-06-21 16:01:32,287 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=21e98041274b466e8ad9f41f25227b82 "HTTP/1.1 202 Accepted"
+2026-06-21 16:01:32,291 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=21e98041274b466e8ad9f41f25227b82 "HTTP/1.1 202 Accepted"
+2026-06-21 16:01:32,297 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 16:01:33,551 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 16:01:33,568 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 16:01:33,573 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=ecf700f1e13943ceb5cb413f0c75c1e2 "HTTP/1.1 202 Accepted"
+2026-06-21 16:01:33,577 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=ecf700f1e13943ceb5cb413f0c75c1e2 "HTTP/1.1 202 Accepted"
+2026-06-21 16:01:33,580 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=ecf700f1e13943ceb5cb413f0c75c1e2 "HTTP/1.1 202 Accepted"
+2026-06-21 16:01:33,585 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 16:01:35,963 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 16:01:35,981 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 16:01:35,994 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=78b64255c31c43c8985faa0f9ecdee26 "HTTP/1.1 202 Accepted"
+2026-06-21 16:01:35,999 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=78b64255c31c43c8985faa0f9ecdee26 "HTTP/1.1 202 Accepted"
+2026-06-21 16:01:36,002 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=78b64255c31c43c8985faa0f9ecdee26 "HTTP/1.1 202 Accepted"
+2026-06-21 16:01:36,008 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 16:02:35,482 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 16:02:35,498 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 16:02:35,503 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=4b39e22e67e74d5eb11126339afa10a7 "HTTP/1.1 202 Accepted"
+2026-06-21 16:02:35,507 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=4b39e22e67e74d5eb11126339afa10a7 "HTTP/1.1 202 Accepted"
+2026-06-21 16:02:35,510 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=4b39e22e67e74d5eb11126339afa10a7 "HTTP/1.1 202 Accepted"
+2026-06-21 16:02:35,515 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 16:02:39,294 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 16:02:39,311 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 16:02:39,316 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=1e6bc123c79d4cb195dbbc989f88b0b1 "HTTP/1.1 202 Accepted"
+2026-06-21 16:02:39,320 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=1e6bc123c79d4cb195dbbc989f88b0b1 "HTTP/1.1 202 Accepted"
+2026-06-21 16:02:39,323 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=1e6bc123c79d4cb195dbbc989f88b0b1 "HTTP/1.1 202 Accepted"
+2026-06-21 16:02:39,327 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 16:02:42,770 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 16:02:42,789 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 16:02:42,794 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=4d01d684256c4eb2afecc88590006a27 "HTTP/1.1 202 Accepted"
+2026-06-21 16:02:42,798 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=4d01d684256c4eb2afecc88590006a27 "HTTP/1.1 202 Accepted"
+2026-06-21 16:02:42,801 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=4d01d684256c4eb2afecc88590006a27 "HTTP/1.1 202 Accepted"
+2026-06-21 16:02:42,805 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 16:02:46,321 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 16:02:46,334 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 16:02:46,339 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=d4e2c1ac2adc43338319611e417e7b70 "HTTP/1.1 202 Accepted"
+2026-06-21 16:02:46,345 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=d4e2c1ac2adc43338319611e417e7b70 "HTTP/1.1 202 Accepted"
+2026-06-21 16:02:46,347 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=d4e2c1ac2adc43338319611e417e7b70 "HTTP/1.1 202 Accepted"
+2026-06-21 16:02:46,352 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 16:03:39,475 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 16:03:39,489 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 16:03:39,494 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=d4b853ca5d834acab3771c8a6c392bf2 "HTTP/1.1 202 Accepted"
+2026-06-21 16:03:39,497 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=d4b853ca5d834acab3771c8a6c392bf2 "HTTP/1.1 202 Accepted"
+2026-06-21 16:03:39,499 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=d4b853ca5d834acab3771c8a6c392bf2 "HTTP/1.1 202 Accepted"
+2026-06-21 16:03:39,503 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 16:03:43,311 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 16:03:43,329 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 16:03:43,334 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=c84856071de042d5801bf5cea0bbc36f "HTTP/1.1 202 Accepted"
+2026-06-21 16:03:43,339 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=c84856071de042d5801bf5cea0bbc36f "HTTP/1.1 202 Accepted"
+2026-06-21 16:03:43,342 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=c84856071de042d5801bf5cea0bbc36f "HTTP/1.1 202 Accepted"
+2026-06-21 16:03:43,348 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 16:03:53,933 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 16:03:53,949 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 16:03:53,955 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=e9b525561f434407b656850e7b32c595 "HTTP/1.1 202 Accepted"
+2026-06-21 16:03:53,960 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=e9b525561f434407b656850e7b32c595 "HTTP/1.1 202 Accepted"
+2026-06-21 16:03:53,963 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=e9b525561f434407b656850e7b32c595 "HTTP/1.1 202 Accepted"
+2026-06-21 16:03:53,969 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 16:07:29,846 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 16:07:29,862 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 16:07:29,867 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=ba3663f4cf5f493e800e4a613f99e3f1 "HTTP/1.1 202 Accepted"
+2026-06-21 16:07:29,871 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=ba3663f4cf5f493e800e4a613f99e3f1 "HTTP/1.1 202 Accepted"
+2026-06-21 16:07:29,874 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=ba3663f4cf5f493e800e4a613f99e3f1 "HTTP/1.1 202 Accepted"
+2026-06-21 16:07:29,879 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 16:08:00,655 - asyncio - ERROR - an error occurred during closing of asynchronous generator <async_generator object sse_client at 0x7f1f31b25dc0>
+asyncgen: <async_generator object sse_client at 0x7f1f31b25dc0>
+  + Exception Group Traceback (most recent call last):
+  |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 811, in __aexit__
+  |     raise BaseExceptionGroup(
+  | exceptiongroup.ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 158, in sse_client
+    |     yield read_stream, write_stream
+    | GeneratorExit
+    | 
+    | During handling of the above exception, another exception occurred:
+    | 
+    | Traceback (most recent call last):
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 68, in sse_client
+    |     async with aconnect_sse(
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/contextlib.py", line 249, in __aexit__
+    |     raise RuntimeError("generator didn't stop after athrow()")
+    | RuntimeError: generator didn't stop after athrow()
+    +------------------------------------
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 62, in sse_client
+    async with anyio.create_task_group() as tg:
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 817, in __aexit__
+    if self.cancel_scope.__exit__(type(exc), exc, exc.__traceback__):
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 464, in __exit__
+    raise RuntimeError(
+RuntimeError: Attempted to exit cancel scope in a different task than it was entered in
+2026-06-21 16:08:04,055 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 16:08:04,071 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 16:08:04,076 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b9f5bb7e75194f28a544d8835f2e8f18 "HTTP/1.1 202 Accepted"
+2026-06-21 16:08:04,079 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b9f5bb7e75194f28a544d8835f2e8f18 "HTTP/1.1 202 Accepted"
+2026-06-21 16:08:04,082 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b9f5bb7e75194f28a544d8835f2e8f18 "HTTP/1.1 202 Accepted"
+2026-06-21 16:08:04,087 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 16:08:20,513 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:08:22,464 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:08:22,468 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 5753ca0d-52b5-46db-9044-769ef6d2cbdd.')
+2026-06-21 16:08:22,478 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:08:22,478 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:08:22,484 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b9f5bb7e75194f28a544d8835f2e8f18 "HTTP/1.1 202 Accepted"
+2026-06-21 16:08:22,519 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b9f5bb7e75194f28a544d8835f2e8f18 "HTTP/1.1 202 Accepted"
+2026-06-21 16:08:22,523 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 9ba0071b-c2ce-4c8c-b51b-f621182e07a5.')
+2026-06-21 16:08:22,553 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 7197f931-aa3a-45ee-815f-d7fc8399b3c0.')
+2026-06-21 16:08:22,590 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:08:23,741 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:08:23,743 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID a5ad4596-d82d-4872-9548-19560170fce1.')
+2026-06-21 16:08:23,757 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:08:23,765 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b9f5bb7e75194f28a544d8835f2e8f18 "HTTP/1.1 202 Accepted"
+2026-06-21 16:08:23,771 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID cb6b2cd5-c413-4847-ae6d-03900e86729f.')
+2026-06-21 16:08:23,813 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:08:26,002 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:08:26,004 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 0224b128-ce62-44f7-a0ff-341c10f2b9d2.')
+2026-06-21 16:08:26,007 - FreenowAgent - INFO - Strategist drafted initial plan: INC-002 for £50.0
+2026-06-21 16:08:26,044 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:08:27,324 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:08:27,330 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 376cc054-39ad-4a86-859c-7e9e3c8b40f9.')
+2026-06-21 16:08:27,341 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:08:27,344 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b9f5bb7e75194f28a544d8835f2e8f18 "HTTP/1.1 202 Accepted"
+2026-06-21 16:08:28,442 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID fb7b347d-2786-4529-bac6-83eef14296b1.')
+2026-06-21 16:08:28,491 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:08:30,280 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:08:30,285 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 88c6d99b-633f-4195-b13a-f523ba1bbc90.')
+2026-06-21 16:08:30,290 - FreenowAgent - INFO - Critic Decision: REJECTED
+2026-06-21 16:08:30,332 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:08:32,497 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:08:32,499 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 61863972-ab0e-4b9e-8812-52f13a0796bf.')
+2026-06-21 16:08:32,505 - FreenowAgent - INFO - Strategist revised plan to: INC-001 for £25.0
+2026-06-21 16:08:32,555 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:08:33,421 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:08:33,431 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 58489688-37de-4a85-80d1-8ee21eafa1de.')
+2026-06-21 16:08:33,444 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:08:33,449 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b9f5bb7e75194f28a544d8835f2e8f18 "HTTP/1.1 202 Accepted"
+2026-06-21 16:08:33,693 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 4e39b364-82b9-48c2-99c3-0a2344a942ee.')
+2026-06-21 16:08:33,732 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:08:34,970 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:08:34,973 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 94d07fd2-538b-4bea-a7f0-a116b61d9081.')
+2026-06-21 16:08:34,978 - FreenowAgent - INFO - Critic Decision: APPROVED
+2026-06-21 16:08:34,986 - FreenowAgent - INFO - Executing ticket resolution for: T-1001
+2026-06-21 16:08:34,986 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:08:34,990 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b9f5bb7e75194f28a544d8835f2e8f18 "HTTP/1.1 202 Accepted"
+2026-06-21 16:08:35,046 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 3ddc83af-cabd-4f58-b8cf-6b93f56e450a.')
+2026-06-21 16:08:54,807 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:08:57,230 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:08:57,235 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 3ba46c22-ec76-4f0c-8e61-c13f12901a3b.')
+2026-06-21 16:08:57,248 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:08:57,248 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:08:57,252 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b9f5bb7e75194f28a544d8835f2e8f18 "HTTP/1.1 202 Accepted"
+2026-06-21 16:08:57,268 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b9f5bb7e75194f28a544d8835f2e8f18 "HTTP/1.1 202 Accepted"
+2026-06-21 16:08:57,271 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 85b1bd57-326c-48da-b6e3-eaa6f0feb3f7.')
+2026-06-21 16:08:57,286 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 96ac53d0-b1d7-4216-9781-3b035f19c16e.')
+2026-06-21 16:08:57,320 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:08:58,491 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:08:58,493 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 98733954-562a-4a86-b060-c3f7f8629289.')
+2026-06-21 16:08:58,507 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:08:58,511 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b9f5bb7e75194f28a544d8835f2e8f18 "HTTP/1.1 202 Accepted"
+2026-06-21 16:08:58,517 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 73690a9c-b2af-4c36-baf6-d08512a38edc.')
+2026-06-21 16:08:58,560 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:09:00,804 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:09:00,810 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 7b647b83-641a-4ef9-b76d-8d17984ad59e.')
+2026-06-21 16:09:00,814 - FreenowAgent - INFO - Strategist drafted initial plan: INC-003 for £10.0
+2026-06-21 16:09:00,844 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:09:01,595 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:09:01,597 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 21e5ae6d-7a10-4066-8644-4a0b95c98c03.')
+2026-06-21 16:09:01,609 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:09:01,612 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b9f5bb7e75194f28a544d8835f2e8f18 "HTTP/1.1 202 Accepted"
+2026-06-21 16:09:01,833 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 0d6b6aaf-67c8-4f53-918b-4fb2240e1541.')
+2026-06-21 16:09:01,867 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:09:03,054 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:09:03,057 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 70856323-fb7e-4de0-9246-c21ce2852be5.')
+2026-06-21 16:09:03,064 - FreenowAgent - INFO - Critic Decision: REJECTED
+2026-06-21 16:09:03,075 - FreenowAgent - WARNING - Routing to Escalate Node: The proposed plan violates the policy '[Section A: Compensation Caps & Stacking] Rule 2 (Credit Stacking): A driver may not receive more than two (2) immediate credits within the same 24-hour window. If a third issue occurs, escalate to a human City Manager.' Dave has already received two credits in the last 24 hours, so this plan cannot be automatically approved.
+2026-06-21 16:09:38,637 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:09:39,900 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:09:39,903 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 78a796a6-bd8b-4ea1-a3a9-b69a3b4c62b4.')
+2026-06-21 16:09:39,918 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:09:39,919 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:09:39,924 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b9f5bb7e75194f28a544d8835f2e8f18 "HTTP/1.1 202 Accepted"
+2026-06-21 16:09:39,940 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b9f5bb7e75194f28a544d8835f2e8f18 "HTTP/1.1 202 Accepted"
+2026-06-21 16:09:39,943 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID e271bd87-a234-4d07-8b3b-5b63b1cef4ab.')
+2026-06-21 16:09:39,961 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 97525615-e587-4f4f-84c3-2c9753f02ca9.')
+2026-06-21 16:09:40,008 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:09:41,107 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:09:41,109 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID ae4e2be6-ac73-4410-8427-77da4222dab8.')
+2026-06-21 16:09:41,125 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:09:41,128 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b9f5bb7e75194f28a544d8835f2e8f18 "HTTP/1.1 202 Accepted"
+2026-06-21 16:09:41,134 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID d0dacad4-b857-4ca0-bb6c-585a4211b999.')
+2026-06-21 16:09:41,173 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:09:43,301 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:09:43,311 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 16fad941-2914-4fa0-9884-53de7f496307.')
+2026-06-21 16:09:43,315 - FreenowAgent - INFO - Strategist drafted initial plan: INC-002 for £50.0
+2026-06-21 16:09:43,348 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:09:44,313 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:09:44,322 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 4f8252ab-6f29-4d83-8c0d-6f287716521c.')
+2026-06-21 16:09:44,340 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:09:44,345 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b9f5bb7e75194f28a544d8835f2e8f18 "HTTP/1.1 202 Accepted"
+2026-06-21 16:09:44,577 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID d8ff2acb-eb9e-41d7-8340-d33e5282dc49.')
+2026-06-21 16:09:44,614 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:09:45,960 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:09:45,962 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 1f16ec92-94be-4ade-8cae-4a2732356522.')
+2026-06-21 16:09:45,967 - FreenowAgent - INFO - Critic Decision: REJECTED
+2026-06-21 16:09:46,003 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:09:47,685 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:09:47,686 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID d52f6886-85b8-4519-8ad8-d1f2956bef76.')
+2026-06-21 16:09:47,694 - FreenowAgent - INFO - Strategist revised plan to: INC-001 for £25.0
+2026-06-21 16:09:47,728 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:09:48,445 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:09:48,447 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 77595de4-5f58-480d-9950-13f2a2cd0cfe.')
+2026-06-21 16:09:48,462 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:09:48,465 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b9f5bb7e75194f28a544d8835f2e8f18 "HTTP/1.1 202 Accepted"
+2026-06-21 16:09:48,697 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 9fc11741-77b3-47f0-959a-4b5d5a72eba7.')
+2026-06-21 16:09:48,730 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:09:50,128 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:09:50,130 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 0a2b7680-59c0-4e20-a764-4ed4cdf519a7.')
+2026-06-21 16:09:50,134 - FreenowAgent - INFO - Critic Decision: REJECTED
+2026-06-21 16:09:50,145 - FreenowAgent - WARNING - Routing to Escalate Node: The proposed plan violates the policy on credit stacking. Sarah has already received one immediate credit within the last 24-hour window, and the policy states that a driver may not receive more than two immediate credits within the same 24-hour window. Since this would be her second credit, it requires escalation to a human City Manager for approval.
+2026-06-21 16:10:19,829 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:10:21,757 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:10:21,761 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 443c8468-eff4-4067-90ef-3b70e86db722.')
+2026-06-21 16:10:21,779 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:10:21,779 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:10:21,785 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b9f5bb7e75194f28a544d8835f2e8f18 "HTTP/1.1 202 Accepted"
+2026-06-21 16:10:21,805 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b9f5bb7e75194f28a544d8835f2e8f18 "HTTP/1.1 202 Accepted"
+2026-06-21 16:10:21,808 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 307ed3f4-2d11-420e-b6b9-749c028e43b4.')
+2026-06-21 16:10:21,827 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 7409d0fd-f21d-4dd6-80ad-2db9260ef3b1.')
+2026-06-21 16:10:21,860 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:10:23,010 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:10:23,012 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID c3747264-b6c5-4cff-92e9-424dafef19e2.')
+2026-06-21 16:10:23,026 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:10:23,029 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b9f5bb7e75194f28a544d8835f2e8f18 "HTTP/1.1 202 Accepted"
+2026-06-21 16:10:23,034 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID dd0373e0-977d-4fc7-a4d7-9334c9449809.')
+2026-06-21 16:10:23,080 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:10:25,298 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:10:25,300 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 2c39fc24-f0fb-46d5-a85a-bc8f0b21c82a.')
+2026-06-21 16:10:25,306 - FreenowAgent - INFO - Strategist drafted initial plan: INC-003 for £10.0
+2026-06-21 16:10:25,347 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:10:26,031 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:10:26,033 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 494f13e9-4d65-4486-b5e5-b03df7373f6b.')
+2026-06-21 16:10:26,049 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:10:26,053 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b9f5bb7e75194f28a544d8835f2e8f18 "HTTP/1.1 202 Accepted"
+2026-06-21 16:10:26,239 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID d996f60f-2b5d-42be-83bb-6bcf056fb67c.')
+2026-06-21 16:10:26,268 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:10:27,466 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:10:27,468 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 4e7fd3b4-1550-4485-aefa-c87d4f369445.')
+2026-06-21 16:10:27,475 - FreenowAgent - INFO - Critic Decision: APPROVED
+2026-06-21 16:10:27,488 - FreenowAgent - INFO - Executing ticket resolution for: T-TEST-1006
+2026-06-21 16:10:27,489 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:10:27,493 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b9f5bb7e75194f28a544d8835f2e8f18 "HTTP/1.1 202 Accepted"
+2026-06-21 16:10:27,545 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID a1667e0c-6226-4abd-ac65-506565757ef9.')
+2026-06-21 16:10:31,485 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:10:33,357 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:10:33,359 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 54890690-6fb3-474e-b0ae-c8b49fee6eaa.')
+2026-06-21 16:10:33,380 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:10:33,380 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:10:33,385 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b9f5bb7e75194f28a544d8835f2e8f18 "HTTP/1.1 202 Accepted"
+2026-06-21 16:10:33,399 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b9f5bb7e75194f28a544d8835f2e8f18 "HTTP/1.1 202 Accepted"
+2026-06-21 16:10:33,402 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID cd5b694e-516b-4ee8-907d-557ad31c107a.')
+2026-06-21 16:10:33,421 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID c873bad6-2e35-4a76-a952-9810d3e8e9da.')
+2026-06-21 16:10:33,457 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:10:34,493 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:10:34,495 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 82d33c35-4799-4f91-a907-9114ae4978a7.')
+2026-06-21 16:10:34,511 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:10:34,515 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b9f5bb7e75194f28a544d8835f2e8f18 "HTTP/1.1 202 Accepted"
+2026-06-21 16:10:34,520 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID f07738b6-4249-4ca9-b9d7-b801ac3077e1.')
+2026-06-21 16:10:34,554 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:10:36,930 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:10:36,932 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 2dff1550-b21b-475b-94a2-82ac83eec1d1.')
+2026-06-21 16:10:36,938 - FreenowAgent - INFO - Strategist drafted initial plan: D-001 for £100.0
+2026-06-21 16:10:36,977 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:10:37,747 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:10:37,748 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 7ae63fa2-932b-4ba9-b4a8-78081e7eff24.')
+2026-06-21 16:10:37,766 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:10:37,769 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b9f5bb7e75194f28a544d8835f2e8f18 "HTTP/1.1 202 Accepted"
+2026-06-21 16:10:38,088 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID b18bc30c-f176-481c-a77e-95338b7c349c.')
+2026-06-21 16:10:38,118 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:10:39,305 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:10:39,307 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 702aed54-eeb2-4bc2-860d-0b43196a8249.')
+2026-06-21 16:10:39,311 - FreenowAgent - INFO - Critic Decision: REJECTED
+2026-06-21 16:10:39,356 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:10:44,036 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:10:44,038 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 8ebe1625-d78f-4a9c-84af-6f7d9b5dbd7e.')
+2026-06-21 16:10:44,047 - FreenowAgent - INFO - Strategist revised plan to: INC-003 for £10.0
+2026-06-21 16:10:44,082 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:10:44,801 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:10:44,802 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 51208cc2-8922-40f9-a016-48776ab9b6d3.')
+2026-06-21 16:10:44,817 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:10:44,822 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b9f5bb7e75194f28a544d8835f2e8f18 "HTTP/1.1 202 Accepted"
+2026-06-21 16:10:45,017 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID f6e74b6f-d9cb-449b-8837-ca4c28e75d93.')
+2026-06-21 16:10:45,051 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:10:46,072 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:10:46,073 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID fd77abd9-bc9d-4da0-9517-b00f0742e373.')
+2026-06-21 16:10:46,078 - FreenowAgent - INFO - Critic Decision: APPROVED
+2026-06-21 16:10:46,091 - FreenowAgent - INFO - Executing ticket resolution for: T-TEST-1007
+2026-06-21 16:10:46,093 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:10:46,096 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b9f5bb7e75194f28a544d8835f2e8f18 "HTTP/1.1 202 Accepted"
+2026-06-21 16:10:46,137 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 3ce7d2b4-c531-4a9e-9348-7b969e66faf0.')
+2026-06-21 16:10:58,830 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:11:00,198 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:11:00,199 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 1b21c962-c4b2-42da-96eb-5670ec7a3cd0.')
+2026-06-21 16:11:00,222 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:11:00,222 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:11:00,228 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b9f5bb7e75194f28a544d8835f2e8f18 "HTTP/1.1 202 Accepted"
+2026-06-21 16:11:00,247 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b9f5bb7e75194f28a544d8835f2e8f18 "HTTP/1.1 202 Accepted"
+2026-06-21 16:11:00,250 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 7e99ee1c-d7ce-4f5f-9464-a38c6c65801d.')
+2026-06-21 16:11:00,267 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 962f3f81-f56d-410b-8ef9-bc06998e9bf6.')
+2026-06-21 16:11:00,305 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:11:01,419 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:11:01,424 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID d128e4ca-893d-4460-b452-7a3085d00a1b.')
+2026-06-21 16:11:01,442 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:11:01,446 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b9f5bb7e75194f28a544d8835f2e8f18 "HTTP/1.1 202 Accepted"
+2026-06-21 16:11:01,452 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 42916c5d-2d44-43ee-9828-2a7171277bb2.')
+2026-06-21 16:11:01,494 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:11:03,648 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:11:03,649 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 5833e2f1-4346-470a-9059-3f32b5f3dff8.')
+2026-06-21 16:11:03,654 - FreenowAgent - INFO - Strategist drafted initial plan: INC-001 for £25.0
+2026-06-21 16:11:03,703 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:11:04,689 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:11:04,692 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID b4f3455f-d76c-42e8-96ef-afb0d94aeb13.')
+2026-06-21 16:11:04,709 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:11:04,713 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=b9f5bb7e75194f28a544d8835f2e8f18 "HTTP/1.1 202 Accepted"
+2026-06-21 16:11:04,927 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID ff054917-8e7b-41dc-9693-26a0e28bd8ce.')
+2026-06-21 16:11:04,967 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:11:06,279 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:11:06,280 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 8d794768-136c-437e-b8a4-c857af2be91c.')
+2026-06-21 16:11:06,285 - FreenowAgent - INFO - Critic Decision: REJECTED
+2026-06-21 16:11:06,300 - FreenowAgent - WARNING - Routing to Escalate Node: The proposed plan INC-001 violates the policy on immediate credits. Sarah has already received one immediate credit in the last 24 hours, and the policy states that a driver may not receive more than two immediate credits within the same 24-hour window. Since this would be her second credit, it requires escalation to a human City Manager for further review. Additionally, the global monthly cap of £150.00 has already been reached, and no further automated retention package can be applied this month.
+2026-06-21 16:16:52,692 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 16:16:52,711 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 16:16:52,717 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=75f522fd249b46ffbf2c80897a423fc8 "HTTP/1.1 202 Accepted"
+2026-06-21 16:16:52,721 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=75f522fd249b46ffbf2c80897a423fc8 "HTTP/1.1 202 Accepted"
+2026-06-21 16:16:52,724 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=75f522fd249b46ffbf2c80897a423fc8 "HTTP/1.1 202 Accepted"
+2026-06-21 16:16:52,730 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 16:16:55,991 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 16:16:56,013 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 16:16:56,021 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=fe9d0b81f57744d0bab41882ed48f225 "HTTP/1.1 202 Accepted"
+2026-06-21 16:16:56,028 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=fe9d0b81f57744d0bab41882ed48f225 "HTTP/1.1 202 Accepted"
+2026-06-21 16:16:56,031 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=fe9d0b81f57744d0bab41882ed48f225 "HTTP/1.1 202 Accepted"
+2026-06-21 16:16:56,036 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 16:17:03,778 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 16:17:03,792 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 16:17:03,797 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=719f9c1a1c12487fb538be7f26349b70 "HTTP/1.1 202 Accepted"
+2026-06-21 16:17:03,800 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=719f9c1a1c12487fb538be7f26349b70 "HTTP/1.1 202 Accepted"
+2026-06-21 16:17:03,801 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=719f9c1a1c12487fb538be7f26349b70 "HTTP/1.1 202 Accepted"
+2026-06-21 16:17:03,805 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 16:17:25,546 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 16:17:25,561 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 16:17:25,566 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=7907a155d42d47a4982b616d8cc00447 "HTTP/1.1 202 Accepted"
+2026-06-21 16:17:25,570 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=7907a155d42d47a4982b616d8cc00447 "HTTP/1.1 202 Accepted"
+2026-06-21 16:17:25,573 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=7907a155d42d47a4982b616d8cc00447 "HTTP/1.1 202 Accepted"
+2026-06-21 16:17:25,577 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 16:17:34,178 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 16:17:34,193 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 16:17:34,199 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=761d9d3b721245ad9003bff6a30b8f7c "HTTP/1.1 202 Accepted"
+2026-06-21 16:17:34,204 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=761d9d3b721245ad9003bff6a30b8f7c "HTTP/1.1 202 Accepted"
+2026-06-21 16:17:34,206 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=761d9d3b721245ad9003bff6a30b8f7c "HTTP/1.1 202 Accepted"
+2026-06-21 16:17:34,211 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 16:17:46,734 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 16:17:46,752 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 16:17:46,758 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=2c5571751dc6411db3ee77f982e82ed3 "HTTP/1.1 202 Accepted"
+2026-06-21 16:17:46,763 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=2c5571751dc6411db3ee77f982e82ed3 "HTTP/1.1 202 Accepted"
+2026-06-21 16:17:46,766 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=2c5571751dc6411db3ee77f982e82ed3 "HTTP/1.1 202 Accepted"
+2026-06-21 16:17:46,770 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 16:17:48,528 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 16:17:48,546 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 16:17:48,550 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=c11a6605c921433783cf2bf45ec39c04 "HTTP/1.1 202 Accepted"
+2026-06-21 16:17:48,554 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=c11a6605c921433783cf2bf45ec39c04 "HTTP/1.1 202 Accepted"
+2026-06-21 16:17:48,555 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=c11a6605c921433783cf2bf45ec39c04 "HTTP/1.1 202 Accepted"
+2026-06-21 16:17:48,559 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 16:17:55,951 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 16:17:55,974 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 16:17:55,981 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=4d35e3fd1dc74c4d880df8af9e78c33b "HTTP/1.1 202 Accepted"
+2026-06-21 16:17:55,986 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=4d35e3fd1dc74c4d880df8af9e78c33b "HTTP/1.1 202 Accepted"
+2026-06-21 16:17:55,989 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=4d35e3fd1dc74c4d880df8af9e78c33b "HTTP/1.1 202 Accepted"
+2026-06-21 16:17:55,996 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 16:18:08,982 - asyncio - ERROR - an error occurred during closing of asynchronous generator <async_generator object sse_client at 0x7f28e8b4ddc0>
+asyncgen: <async_generator object sse_client at 0x7f28e8b4ddc0>
+  + Exception Group Traceback (most recent call last):
+  |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 811, in __aexit__
+  |     raise BaseExceptionGroup(
+  | exceptiongroup.ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 158, in sse_client
+    |     yield read_stream, write_stream
+    | GeneratorExit
+    | 
+    | During handling of the above exception, another exception occurred:
+    | 
+    | Traceback (most recent call last):
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 68, in sse_client
+    |     async with aconnect_sse(
+    |   File "/home/abahssain/.conda/envs/freenow/lib/python3.10/contextlib.py", line 249, in __aexit__
+    |     raise RuntimeError("generator didn't stop after athrow()")
+    | RuntimeError: generator didn't stop after athrow()
+    +------------------------------------
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/mcp/client/sse.py", line 62, in sse_client
+    async with anyio.create_task_group() as tg:
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 817, in __aexit__
+    if self.cancel_scope.__exit__(type(exc), exc, exc.__traceback__):
+  File "/home/abahssain/.conda/envs/freenow/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 464, in __exit__
+    raise RuntimeError(
+RuntimeError: Attempted to exit cancel scope in a different task than it was entered in
+2026-06-21 16:18:24,325 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 16:18:24,342 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 16:18:24,347 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=1b2b30cbe1dd4eb68af40e7291c113c8 "HTTP/1.1 202 Accepted"
+2026-06-21 16:18:24,351 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=1b2b30cbe1dd4eb68af40e7291c113c8 "HTTP/1.1 202 Accepted"
+2026-06-21 16:18:24,353 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=1b2b30cbe1dd4eb68af40e7291c113c8 "HTTP/1.1 202 Accepted"
+2026-06-21 16:18:24,360 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_open_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 16:19:03,883 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:19:05,186 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:19:05,191 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 38393745-a930-49e8-911b-374a37e3aa94.')
+2026-06-21 16:19:05,203 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:19:05,203 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:19:05,208 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=1b2b30cbe1dd4eb68af40e7291c113c8 "HTTP/1.1 202 Accepted"
+2026-06-21 16:19:05,225 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=1b2b30cbe1dd4eb68af40e7291c113c8 "HTTP/1.1 202 Accepted"
+2026-06-21 16:19:05,228 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 3147329e-41a2-4aa2-84d5-bd82f35cd8c5.')
+2026-06-21 16:19:05,245 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 1e915203-7899-43c4-9e52-cfe9699adaf8.')
+2026-06-21 16:19:05,279 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:19:06,494 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:19:06,495 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 9de534b0-0cf7-464c-9bc4-754f6144e419.')
+2026-06-21 16:19:06,507 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:19:06,511 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=1b2b30cbe1dd4eb68af40e7291c113c8 "HTTP/1.1 202 Accepted"
+2026-06-21 16:19:06,516 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 7af331de-fb7d-483c-b6c8-739111ecd700.')
+2026-06-21 16:19:06,547 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:19:10,261 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:19:10,265 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID e814992c-fc99-459a-822c-c4aa1e58bcc6.')
+2026-06-21 16:19:10,268 - FreenowAgent - INFO - Strategist drafted initial plan: INC-002 for £50.0
+2026-06-21 16:19:10,294 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:19:11,225 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:19:11,232 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 33758598-3e9a-436f-9564-63bab2397111.')
+2026-06-21 16:19:11,242 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:19:11,245 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=1b2b30cbe1dd4eb68af40e7291c113c8 "HTTP/1.1 202 Accepted"
+2026-06-21 16:19:11,678 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 94c567ed-2fa1-40c7-97f1-e1127e7fa50d.')
+2026-06-21 16:19:11,724 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:19:13,005 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:19:13,008 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID fb7415e6-3024-42ad-a785-8c52c1dbdcd5.')
+2026-06-21 16:19:13,012 - FreenowAgent - INFO - Critic Decision: REJECTED
+2026-06-21 16:19:13,047 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:19:14,315 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:19:14,318 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 6eab98a2-47ad-40e6-a4e7-6cf4ffba0f22.')
+2026-06-21 16:19:14,324 - FreenowAgent - INFO - Strategist revised plan to: INC-001 for £25.0
+2026-06-21 16:19:14,353 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:19:15,098 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:19:15,108 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID cf47db1e-d6cc-4d1b-9e2e-bc28215dfdc4.')
+2026-06-21 16:19:15,119 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:19:15,123 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=1b2b30cbe1dd4eb68af40e7291c113c8 "HTTP/1.1 202 Accepted"
+2026-06-21 16:19:15,345 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID f2731c5d-b24c-4cc6-9726-2c205b254a2b.')
+2026-06-21 16:19:15,386 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:19:17,077 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:19:17,078 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 5ac4f40f-d0ca-4830-a8a6-b719be898922.')
+2026-06-21 16:19:17,084 - FreenowAgent - INFO - Critic Decision: REJECTED
+2026-06-21 16:19:17,125 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:19:18,460 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:19:18,461 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 139f4f3d-b39c-4b49-b693-20a583c0e2da.')
+2026-06-21 16:19:18,466 - FreenowAgent - INFO - Strategist revised plan to: INC-007 for £75.0
+2026-06-21 16:19:18,495 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:19:19,176 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:19:19,178 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID f4d44a52-d7e0-4bf5-b08c-765cc5db1f85.')
+2026-06-21 16:19:19,190 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:19:19,194 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=1b2b30cbe1dd4eb68af40e7291c113c8 "HTTP/1.1 202 Accepted"
+2026-06-21 16:19:19,387 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 4c69d111-150e-4e44-b29d-a4b52c040785.')
+2026-06-21 16:19:19,418 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:19:21,450 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:19:21,457 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 6853003c-1464-4cd2-9510-6ca43192bc98.')
+2026-06-21 16:19:21,463 - FreenowAgent - WARNING - Policy Violation Limit Reached: Failed 3 attempts. Ticket T-TEST-1005 requires human review.
+2026-06-21 16:19:21,463 - FreenowAgent - INFO - Critic Decision: REJECTED
+2026-06-21 16:19:21,470 - FreenowAgent - WARNING - Routing to Escalate Node: Policy Violation Limit Reached: Failed 3 attempts. Ticket T-TEST-1005 requires human review.
+2026-06-21 16:19:32,603 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:19:33,837 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:19:33,838 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 123fec73-b64b-4509-b846-bd267f4d3a0f.')
+2026-06-21 16:19:33,853 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:19:33,854 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:19:33,859 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=1b2b30cbe1dd4eb68af40e7291c113c8 "HTTP/1.1 202 Accepted"
+2026-06-21 16:19:33,876 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=1b2b30cbe1dd4eb68af40e7291c113c8 "HTTP/1.1 202 Accepted"
+2026-06-21 16:19:33,879 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID abe79184-bb91-4e76-b4fd-a380e96b2b95.')
+2026-06-21 16:19:33,896 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 29a741ca-0bf8-4cfb-9e8f-11c2a4fc3659.')
+2026-06-21 16:19:33,933 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:19:35,004 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:19:35,006 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 488d1038-9b20-4c46-8143-1ff8de252b88.')
+2026-06-21 16:19:35,021 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:19:35,024 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=1b2b30cbe1dd4eb68af40e7291c113c8 "HTTP/1.1 202 Accepted"
+2026-06-21 16:19:35,029 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 71759cdc-19d7-4a25-a259-3cf536155cb9.')
+2026-06-21 16:19:35,059 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:19:37,134 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:19:37,135 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 9dc5ff50-58be-46b6-bb11-4e820ab06a80.')
+2026-06-21 16:19:37,139 - FreenowAgent - INFO - Strategist drafted initial plan: INC-003 for £10.0
+2026-06-21 16:19:37,183 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:19:38,026 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:19:38,029 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 7a516bbf-f424-4711-a2f7-860f0aec3418.')
+2026-06-21 16:19:38,041 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:19:38,044 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=1b2b30cbe1dd4eb68af40e7291c113c8 "HTTP/1.1 202 Accepted"
+2026-06-21 16:19:38,264 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 83e87c73-c435-486a-bf30-0a2abb6f02f8.')
+2026-06-21 16:19:38,295 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:19:39,523 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:19:39,525 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 2131450b-550c-4195-9aad-6a2308b18da1.')
+2026-06-21 16:19:39,528 - FreenowAgent - INFO - Critic Decision: REJECTED
+2026-06-21 16:19:39,537 - FreenowAgent - WARNING - Routing to Escalate Node: The proposed plan INC-003 violates the policy [Section A: Compensation Caps & Stacking] Rule 2 (Credit Stacking), which states that a driver may not receive more than two (2) immediate credits within the same 24-hour window. Dave has already received two credits in the last 24 hours, so this plan should be escalated to a human City Manager.
+2026-06-21 16:19:46,170 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:19:47,593 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:19:47,600 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 981988f1-10d2-4e2b-b1d9-4172f997f468.')
+2026-06-21 16:19:47,615 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:19:47,616 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:19:47,620 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=1b2b30cbe1dd4eb68af40e7291c113c8 "HTTP/1.1 202 Accepted"
+2026-06-21 16:19:47,638 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=1b2b30cbe1dd4eb68af40e7291c113c8 "HTTP/1.1 202 Accepted"
+2026-06-21 16:19:47,641 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID fc93d3b3-0033-4b03-9dca-c0e3dd12ac09.')
+2026-06-21 16:19:47,662 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID ba6cc658-183f-48b4-b184-86f49fc1b6d2.')
+2026-06-21 16:19:47,699 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:19:48,646 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:19:48,647 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 7107a068-3ddd-4cb1-bb72-b7cf22d8388c.')
+2026-06-21 16:19:48,663 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:19:48,667 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=1b2b30cbe1dd4eb68af40e7291c113c8 "HTTP/1.1 202 Accepted"
+2026-06-21 16:19:48,673 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 53c351a2-158b-4d11-b843-d811288a636a.')
+2026-06-21 16:19:48,720 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:19:50,815 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:19:50,817 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID b5c96762-09f2-4b34-b407-fc5b4647aa16.')
+2026-06-21 16:19:50,824 - FreenowAgent - INFO - Strategist drafted initial plan: Q-103 for £0.0
+2026-06-21 16:19:50,856 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:19:51,730 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:19:51,744 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID b0e4c2dd-7d87-4ecf-b67e-2f9f43299e70.')
+2026-06-21 16:19:51,760 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:19:51,763 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=1b2b30cbe1dd4eb68af40e7291c113c8 "HTTP/1.1 202 Accepted"
+2026-06-21 16:19:51,963 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 5f4d6c43-2f10-4851-bc03-0b89f0fb37e2.')
+2026-06-21 16:19:51,988 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:19:53,743 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:19:53,744 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 23b6146d-ef09-43c3-b165-936442cb9256.')
+2026-06-21 16:19:53,750 - FreenowAgent - INFO - Critic Decision: REJECTED
+2026-06-21 16:19:53,792 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:19:55,263 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:19:55,265 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID b4a6f4b3-70f6-4acf-9a60-5745c9ee10e5.')
+2026-06-21 16:19:55,275 - FreenowAgent - INFO - Strategist revised plan to: INC-001 for £25.0
+2026-06-21 16:19:55,320 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:19:56,891 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:19:56,893 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID bf23eb65-20e1-4ce9-9239-ea479d79e97b.')
+2026-06-21 16:19:56,908 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:19:56,913 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=1b2b30cbe1dd4eb68af40e7291c113c8 "HTTP/1.1 202 Accepted"
+2026-06-21 16:19:57,113 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 312d5a6b-8d9d-437f-b3e9-816d5fddd5c1.')
+2026-06-21 16:19:57,142 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:19:58,360 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:19:58,361 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID ffcc1da2-10fa-45e7-ac45-243385d6c422.')
+2026-06-21 16:19:58,366 - FreenowAgent - INFO - Critic Decision: REJECTED
+2026-06-21 16:19:58,400 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:19:59,942 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:19:59,951 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 3bcf28b3-5c77-4b41-9017-9b3c9b6e2b3f.')
+2026-06-21 16:19:59,960 - FreenowAgent - INFO - Strategist revised plan to: D-001 for £100.0
+2026-06-21 16:19:59,991 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:20:00,640 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:20:00,650 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 06c7b911-d1cd-49a9-a85e-c574064ce203.')
+2026-06-21 16:20:00,662 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:20:00,668 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=1b2b30cbe1dd4eb68af40e7291c113c8 "HTTP/1.1 202 Accepted"
+2026-06-21 16:20:00,892 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_tool_end callback: TracerException('No indexed run ID 5309d2d1-770f-4d6b-8e9b-f244908d8dfa.')
+2026-06-21 16:20:00,934 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_chat_model_start callback: 1 validation error for Run
+name
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-06-21 16:20:03,072 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 16:20:03,075 - langchain_core.callbacks.manager - WARNING - Error in LangChainTracer.on_llm_end callback: TracerException('No indexed run ID 245774fa-0d40-485d-aaf0-c7b9da825234.')
+2026-06-21 16:20:03,081 - FreenowAgent - WARNING - Policy Violation Limit Reached: Failed 3 attempts. Ticket T-TEST-1005 requires human review.
+2026-06-21 16:20:03,081 - FreenowAgent - INFO - Critic Decision: REJECTED
+2026-06-21 16:20:03,095 - FreenowAgent - WARNING - Routing to Escalate Node: Policy Violation Limit Reached: Failed 3 attempts. Ticket T-TEST-1005 requires human review.
