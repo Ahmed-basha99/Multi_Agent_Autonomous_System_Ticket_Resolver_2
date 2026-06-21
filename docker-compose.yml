@@ -32,7 +32,8 @@ services:
 
   pytest-runner:
     build: .
-    command: pytest host/test.py -v -s -W ignore --tb=short
+    # UPDATED: Pointed pytest to the new tests/ directory
+    command: pytest tests/ -v -s -W ignore --tb=short
     <<: *env-config
     profiles:
       - testing
@@ -44,3 +45,4 @@ services:
     command: streamlit run host/ui.py --server.port 49002 --server.address 0.0.0.0
     ports:
       - "49002:49002"
+    <<: *env-config

@@ -17,9 +17,7 @@ def init_duckdb():
     db_path = os.path.join(db_dir, 'freenow.db')
     faiss_path = os.path.join(db_dir, 'policies.faiss')
     chunks_path = os.path.join(db_dir, 'policy_chunks.json')
-    
-    # STAGE 1: STRUCTURED DATA (DUCKDB) : support tickets + driver profiles
-    
+        
     print("Connecting to DuckDB...")
     conn = duckdb.connect(db_path)
 
@@ -57,6 +55,9 @@ def init_duckdb():
 
     client = OpenAI(api_key=api_key)
 
+    # Since the internal policy file was small, it was easier to mannually chunk it than reading it through pdf 
+    # text extractor tool, and write a langchain chunking policy that splits based on headers, 
+    # not just on fixed char count.
     POLICY_CHUNKS = [
     "[Section A: Compensation Caps & Stacking] Rule 1 (Global Monthly Cap): No automated retention package may exceed £150.00 in total value per driver, per calendar month.",
     

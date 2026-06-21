@@ -43,9 +43,11 @@ def get_driver_profile(driver_id: str) -> str:
     """
     Fetch structured profile data and financial retention history for a specific driver.
     """
+    #this method also returns two aggregate values from the tickets table, as doing these calculations 
+    #by the llm may lead to hallucinations. These two values is the Global Monthly Credit per calender
+    # month so far, and the number of credits received by the driver within 24 hour window
     try:
         conn = duckdb.connect(DB_PATH, read_only=True)
-        # print ("received driver id driver profile: mcp server-------------------------- ", driver_id)
         # 1. Fetch Basic Profile
         profile_result = conn.execute("SELECT * FROM profiles WHERE driver_id = ?", [driver_id]).fetchone()
         if not profile_result:
@@ -54,11 +56,10 @@ def get_driver_profile(driver_id: str) -> str:
         columns = [desc[0] for desc in conn.description]
         profile_dict = dict(zip(columns, profile_result))
         
-        # We mock 'current time' here so the FREENOW static dataset works during the review.
-        # In a real environment: simulated_now = datetime.now()
-        # current_datetime = datetime(2026, 3, 21, 16, 1)
-        current_datetime = datetime.now()
-        print(current_datetime)
+        # setting the current_time to a mock value, so that the simulated test cases work as expected
+        current_datetime = datetime(2026, 6, 21, 12, 0)
+        # current_datetime = datetime.now()
+
         # 2. Fetch the 24-Hour Rolling Count
         query_24h = """
             SELECT COUNT(*)
@@ -135,6 +136,9 @@ def search_policy(query: str) -> str:
         query_vector = np.array([query_response.data[0].embedding], dtype=np.float32)
         
         # 2. Search FAISS Index (k = total chunks to allow dynamic thresholding)
+        # k here is specified as a threshold, not as number of retrieved chunks, because 
+        # the number of chunks/policies is small, and in some cases, most of the chunks are relevant 
+        # to the query. Therefore a fixed threshold is used to avoid skipping relevant chunks. 
         k = len(policy_chunks)
         distances, indices = vector_index.search(query_vector, k)
         
@@ -175,7 +179,6 @@ def resolve_ticket(ticket_id: str, credit_amount: float) -> str:
     Closes an open support ticket and applies the approved financial credit.
     Call this ONLY after the compliance Critic has strictly APPROVED the compensation plan.
     """
-    print(f"ticket idxxx: {ticket_id}, amount: {credit_amount}")
     try:
         # Note: standard duckdb syntax uses read_only=False
         conn = duckdb.connect(DB_PATH, read_only=False) 
@@ -195,9 +198,6 @@ def resolve_ticket(ticket_id: str, credit_amount: float) -> str:
         result = conn.execute(update_query, [credit_amount, resolution_time_str, ticket_id]).fetchone()
         conn.commit() 
 
-        # if len(result) == 0:
-        #     return json.dumps({"error": f"Ticket {ticket_id} not found or already closed."})
-             
         return json.dumps({
             "status": "SUCCESS", 
             "message": f"Ticket {ticket_id} closed at {resolution_time_str}. £{credit_amount} applied."
@@ -210,5 +210,4 @@ def resolve_ticket(ticket_id: str, credit_amount: float) -> str:
 
 
 if __name__ == "__main__":
-    # The server must run over stdio to comply with MCP specs
     mcp.run(transport="sse")

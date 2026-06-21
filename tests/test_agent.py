@@ -1,8 +1,8 @@
 import pytest
 import uuid
 from langchain_core.messages import HumanMessage
-from host.graph import setup_graph 
-
+from client.mcp_client import FreenowMCPClient
+from host.agent.bot import FreenowCopilot
 
 EVALUATION_DATASET = [
     {
@@ -37,7 +37,6 @@ EVALUATION_DATASET = [
     }
 ]
 
-
 @pytest.mark.asyncio
 @pytest.mark.parametrize("test_case", EVALUATION_DATASET, ids=lambda x: x["test_name"])
 async def test_langgraph_agent_resolution(test_case):
@@ -47,7 +46,10 @@ async def test_langgraph_agent_resolution(test_case):
     print(f"\n--- Running Test: {test_case['test_name']} ---")
     
     # 2. Boot up the graph and MCP client dynamically for the test!
-    graph_app, base_config, mcp_client = await setup_graph()
+    mcp_client = FreenowMCPClient()
+    copilot = FreenowCopilot(mcp_client)
+    await copilot.initialize()
+    graph_app = copilot.app
     
     try:
         # 3. Isolate the Memory! 
@@ -72,14 +74,10 @@ async def test_langgraph_agent_resolution(test_case):
         # Extract the variables we care about
         actual_status = final_state.get("final_resolution")
         actual_plan = final_state.get("proposed_plan")
-        # agent_reasoning = final_state.get("plan_reasoning")
 
         print(f"Agent Status: {actual_status}")
-        # print(f"Agent Plan: {actual_plan}")
-        # print(f"Agent Reasoning: {agent_reasoning}")
 
-        # Core Assertion 1: Did it make the right high-level decision?
-        # (Assuming your agent outputs 'SYSTEM ESCALATION:...' or '**Policy Audit:** APPROVED...')
+        # Core Assertion 1
         if test_case["expected_status"] == "ESCALATED":
             assert "ESCALATION" in actual_status, \
                 f"FAILED: Expected ESCALATION, but got: {actual_status}"
@@ -87,18 +85,16 @@ async def test_langgraph_agent_resolution(test_case):
             assert "APPROVED" in actual_status, \
                 f"FAILED: Expected APPROVED, but got: {actual_status}"
 
-        # Core Assertion 2: If it approved a plan, was it a legally allowed one?
+        # Core Assertion 2
         if test_case["expected_status"] == "APPROVED":
             assert actual_plan in test_case["allowed_plans"], \
                 f"FAILED: Agent selected an illegal plan ({actual_plan}). Allowed options were {test_case['allowed_plans']}."
                 
-        # Core Assertion 3: Null Check for Escalations
+        # Core Assertion 3
         if test_case["expected_status"] == "ESCALATED":
             assert actual_plan is None, \
                 f"FAILED: Agent escalated the ticket but still tried to issue package {actual_plan}."
                 
     finally:
-        # Optional: If your MCP client has a disconnect method, call it here to clean up
         if mcp_client:
             await mcp_client.disconnect()
-        pass

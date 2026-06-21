@@ -14,7 +14,6 @@ class FreenowMCPClient:
         self._exit_stack = None
 
     async def connect(self):
-        """Connects to the running FastMCP SSE server over HTTP."""
         self._exit_stack = AsyncExitStack()
         
         read, write = await self._exit_stack.enter_async_context(sse_client(self.server_url))
@@ -82,4 +81,4 @@ class FreenowMCPClient:
                 await self._exit_stack.aclose()
             except Exception:
                 pass
-            print("🔌 MCP Client disconnected.")
+            print("MCP Client disconnected.")
