@@ -8,11 +8,11 @@ import numpy as np
 from openai import OpenAI
 from mcp.server.fastmcp import FastMCP
 from datetime import datetime
-from external_services.incentive_service_mock import IncentiveService
+from mcp_server.external_services.incentive_service_mock import IncentiveService
 from dotenv import load_dotenv
 load_dotenv()
 
-mcp = FastMCP("Freenow Data Server")
+mcp = FastMCP("Freenow Data Server", host="0.0.0.0", port=49000)
 
 script_dir = os.path.dirname(os.path.abspath(__file__))
 project_root = os.path.abspath(os.path.join(script_dir, '..'))

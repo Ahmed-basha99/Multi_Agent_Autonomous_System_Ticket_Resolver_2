@@ -4,7 +4,8 @@ FROM python:3.10.4-slim
 # Prevent Python from writing .pyc files and force stdout logging
 ENV PYTHONDONTWRITEBYTECODE=1
 ENV PYTHONUNBUFFERED=1
-
+ENV PYTHONPATH="/app"
+ENV PATH="/home/python/.local/bin:${PATH}"
 WORKDIR /app
 
 # 2. Lock pip to your exact requested version before doing anything else

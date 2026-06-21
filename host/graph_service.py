@@ -4,7 +4,7 @@ from pydantic import BaseModel
 from contextlib import asynccontextmanager
 from langchain_core.messages import HumanMessage
 from langchain_core.tracers.context import tracing_v2_enabled
-from graph import setup_graph
+from host.graph import setup_graph
 import traceback
 graph_app = None
 config = None

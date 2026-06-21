@@ -8,7 +8,7 @@ from mcp.client.sse import sse_client
 from langchain_core.tools import StructuredTool
 
 class FreenowMCPClient:
-    def __init__(self, server_url: str = "http://localhost:8000/sse"):
+    def __init__(self, server_url: str = "http://mcp-server:49000/sse"):
         self.server_url = server_url
         self.session = None
         self._exit_stack = None

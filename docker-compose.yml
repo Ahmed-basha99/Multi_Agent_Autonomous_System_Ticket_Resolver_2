@@ -1,0 +1,46 @@
+x-env-config: &env-config
+  env_file:
+    - .env
+
+services:
+  data-init:
+    build: .
+    command: python data/init_data.py
+    <<: *env-config
+
+  mcp-server:
+    build: .
+    command: python -m mcp_server.server
+    ports:
+      - "49000:49000"
+    environment:
+      - PORT=49000
+      - HOST=0.0.0.0
+    <<: *env-config
+    depends_on:
+      data-init:
+        condition: service_completed_successfully
+
+  host-api:
+    build: .
+    command: uvicorn host.graph_service:app --host 0.0.0.0 --port 49001
+    ports:
+      - "49001:49001"
+    <<: *env-config
+    depends_on:
+      - mcp-server
+
+  pytest-runner:
+    build: .
+    command: pytest host/test.py -v -s -W ignore
+    <<: *env-config
+    profiles:
+      - testing
+    depends_on:
+      - mcp-server
+
+  frontend-ui:
+    build: .
+    command: streamlit run host/ui.py --server.port 49002 --server.address 0.0.0.0
+    ports:
+      - "49002:49002"

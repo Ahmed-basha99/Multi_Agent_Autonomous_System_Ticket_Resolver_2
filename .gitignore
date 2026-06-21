@@ -6,3 +6,4 @@ host/__pycache__
 mcp_server/external_services/__pycache__
 host/client/__pycache__
 host/a.json
+.pytest_cache

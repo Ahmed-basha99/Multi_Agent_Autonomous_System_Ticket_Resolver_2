@@ -6,10 +6,6 @@ VALUES
     ('D-TEST-006', 'James', 'London', 'Bronze', 4, 800, 0.08, 0, 2, 'ONLINE', 'Complaining about app freezing.'),
     ('D-TEST-007', 'Emma', 'London', 'Silver', 36, 18000, 0.03, 0, 1, 'ONLINE', 'Angry about glitch skipping her in queue.');
 
-
-
-
-
 -- PART A: Historical Tickets (Resolved "today" but earlier this morning)
 INSERT INTO tickets 
     (ticket_id, driver_id, timestamp, category, message, status, credit_awarded) 

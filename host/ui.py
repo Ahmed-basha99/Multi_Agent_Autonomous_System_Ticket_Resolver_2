@@ -26,7 +26,7 @@ if prompt := st.chat_input("E.g., Driver Maria (D-LON-001) just called..."):
             # Send the request to your FastAPI backend
             try:
                 response = requests.post(
-                    "http://localhost:8001/chat", 
+                    "http://host-api:49001/chat", 
                     json={"user_id": "manager_1", "message": prompt}
                 )
                 response.raise_for_status()

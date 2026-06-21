@@ -40,13 +40,11 @@ def init_duckdb():
             SELECT * FROM read_json_auto('{json_path}')
         """)
         
-        # # Quick verification query to prove it works
-        # print("\n--- Quick Verification ---")
-        # tables = conn.execute("SHOW TABLES").fetchall()
-        # print(f"Created Tables: {[t[0] for t in tables]}")
-        
-        # row_count = conn.execute("SELECT COUNT(*) FROM profiles").fetchone()[0]
-        # print(f"Total Driver Profiles Loaded: {row_count}")
+        # insert queries necessary to simulate the test cases
+        sql_path = os.path.join(current_dir, "raw/incert_queries.sql")
+        with open(sql_path, "r", encoding="utf-8") as f:
+            sql_script = f.read()
+        conn.execute(sql_script)
 
     except Exception as e:
         print(f"Error initializing Data Layer: {e}")
@@ -80,7 +78,6 @@ def init_duckdb():
     embeddings = [data.embedding for data in response.data]
     vector_dimension = len(embeddings[0])
     index = faiss.IndexFlatIP(vector_dimension)
-    print(embeddings)    
     vector_array = np.array(embeddings, dtype=np.float32)
     index.add(vector_array)
 
