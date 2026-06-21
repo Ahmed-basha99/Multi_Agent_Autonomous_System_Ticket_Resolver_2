@@ -86,7 +86,7 @@ First of all, you have to retrieve the Driver_ID (e.g D-LON-001) and the ticket_
 
 Then : 
 PHASE 1 (Data Gathering):
-- Call `get_open_tickets` to review their history, using ticket_id
+- Call `get_tickets` to review their history, using ticket_id
 - Call `get_driver_profile` to retrieve their city, loyalty tier, and tenure, using driver_id
 Wait for the results of these tools before proceeding to Phase 2.
 
@@ -153,7 +153,7 @@ def strategist_node(state: AgentState, tools_dict: dict):
     if state.get("loop_count", 0) == 0:
         # First pass: Junior Employee Pattern. (No search_policy tool!)
         tools = [
-            tools_dict["get_open_tickets"],  
+            tools_dict["get_tickets"],  
             tools_dict["get_driver_profile"], 
             tools_dict["get_eligible_incentives"]
         ]
@@ -234,7 +234,7 @@ def critic_node(state: AgentState, tools_dict: dict):
     user_query = state.get("user_query", "Missing")
     for msg in reversed(state["messages"]):
         if isinstance(msg, ToolMessage):
-            if msg.name == "get_open_tickets": ticket_data = msg.content
+            if msg.name == "get_tickets": ticket_data = msg.content
             if msg.name == "get_driver_profile": profile_data = msg.content
         if ticket_data != "Missing" and profile_data != "Missing":
             break

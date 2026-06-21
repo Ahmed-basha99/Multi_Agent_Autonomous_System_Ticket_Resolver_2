@@ -5204,3 +5204,229 @@ name
 2026-06-21 16:20:03,081 - FreenowAgent - WARNING - Policy Violation Limit Reached: Failed 3 attempts. Ticket T-TEST-1005 requires human review.
 2026-06-21 16:20:03,081 - FreenowAgent - INFO - Critic Decision: REJECTED
 2026-06-21 16:20:03,095 - FreenowAgent - WARNING - Routing to Escalate Node: Policy Violation Limit Reached: Failed 3 attempts. Ticket T-TEST-1005 requires human review.
+2026-06-21 16:55:17,911 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 16:55:29,727 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 16:57:16,837 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 16:57:16,854 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 16:57:16,859 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=435383c3ce7e4cefb8a373e343c63a8c "HTTP/1.1 202 Accepted"
+2026-06-21 16:57:16,862 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=435383c3ce7e4cefb8a373e343c63a8c "HTTP/1.1 202 Accepted"
+2026-06-21 16:57:16,865 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=435383c3ce7e4cefb8a373e343c63a8c "HTTP/1.1 202 Accepted"
+2026-06-21 16:57:16,869 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 16:57:35,933 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 16:57:40,474 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 16:57:40,489 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 16:57:40,494 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=1a7024c0a6b34786af454728fb94ec08 "HTTP/1.1 202 Accepted"
+2026-06-21 16:57:40,498 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=1a7024c0a6b34786af454728fb94ec08 "HTTP/1.1 202 Accepted"
+2026-06-21 16:57:40,501 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=1a7024c0a6b34786af454728fb94ec08 "HTTP/1.1 202 Accepted"
+2026-06-21 16:57:40,506 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 17:00:16,259 - mcp.client.sse - ERROR - Error in sse_reader
+Traceback (most recent call last):
+  File "/home/abahssain/.conda/envs/freenow2/lib/python3.10/site-packages/httpx/_transports/default.py", line 72, in map_httpcore_exceptions
+    yield
+  File "/home/abahssain/.conda/envs/freenow2/lib/python3.10/site-packages/httpx/_transports/default.py", line 257, in __aiter__
+    async for part in self._httpcore_stream:
+  File "/home/abahssain/.conda/envs/freenow2/lib/python3.10/site-packages/httpcore/_async/connection_pool.py", line 407, in __aiter__
+    raise exc from None
+  File "/home/abahssain/.conda/envs/freenow2/lib/python3.10/site-packages/httpcore/_async/connection_pool.py", line 403, in __aiter__
+    async for part in self._stream:
+  File "/home/abahssain/.conda/envs/freenow2/lib/python3.10/site-packages/httpcore/_async/http11.py", line 342, in __aiter__
+    raise exc
+  File "/home/abahssain/.conda/envs/freenow2/lib/python3.10/site-packages/httpcore/_async/http11.py", line 334, in __aiter__
+    async for chunk in self._connection._receive_response_body(**kwargs):
+  File "/home/abahssain/.conda/envs/freenow2/lib/python3.10/site-packages/httpcore/_async/http11.py", line 203, in _receive_response_body
+    event = await self._receive_event(timeout=timeout)
+  File "/home/abahssain/.conda/envs/freenow2/lib/python3.10/site-packages/httpcore/_async/http11.py", line 213, in _receive_event
+    with map_exceptions({h11.RemoteProtocolError: RemoteProtocolError}):
+  File "/home/abahssain/.conda/envs/freenow2/lib/python3.10/contextlib.py", line 153, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/home/abahssain/.conda/envs/freenow2/lib/python3.10/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.RemoteProtocolError: peer closed connection without sending complete message body (incomplete chunked read)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/abahssain/.conda/envs/freenow2/lib/python3.10/site-packages/mcp/client/sse.py", line 80, in sse_reader
+    async for sse in event_source.aiter_sse():  # pragma: no branch
+  File "/home/abahssain/.conda/envs/freenow2/lib/python3.10/site-packages/httpx_sse/_api.py", line 42, in aiter_sse
+    async for line in lines:
+  File "/home/abahssain/.conda/envs/freenow2/lib/python3.10/site-packages/httpx_sse/_api.py", line 80, in _aiter_sse_lines
+    async for text in response.aiter_text():
+  File "/home/abahssain/.conda/envs/freenow2/lib/python3.10/site-packages/httpx/_models.py", line 952, in aiter_text
+    async for byte_content in self.aiter_bytes():
+  File "/home/abahssain/.conda/envs/freenow2/lib/python3.10/site-packages/httpx/_models.py", line 931, in aiter_bytes
+    async for raw_bytes in self.aiter_raw():
+  File "/home/abahssain/.conda/envs/freenow2/lib/python3.10/site-packages/httpx/_models.py", line 989, in aiter_raw
+    async for raw_stream_bytes in self.stream:
+  File "/home/abahssain/.conda/envs/freenow2/lib/python3.10/site-packages/httpx/_client.py", line 150, in __aiter__
+    async for chunk in self._stream:
+  File "/home/abahssain/.conda/envs/freenow2/lib/python3.10/site-packages/httpx/_transports/default.py", line 256, in __aiter__
+    with map_httpcore_exceptions():
+  File "/home/abahssain/.conda/envs/freenow2/lib/python3.10/contextlib.py", line 153, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/home/abahssain/.conda/envs/freenow2/lib/python3.10/site-packages/httpx/_transports/default.py", line 89, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.RemoteProtocolError: peer closed connection without sending complete message body (incomplete chunked read)
+2026-06-21 17:00:20,770 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 17:00:20,786 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 17:00:20,792 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=7c3ede01de554f7f8dd772c1fa249ede "HTTP/1.1 202 Accepted"
+2026-06-21 17:00:20,798 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=7c3ede01de554f7f8dd772c1fa249ede "HTTP/1.1 202 Accepted"
+2026-06-21 17:00:20,800 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=7c3ede01de554f7f8dd772c1fa249ede "HTTP/1.1 202 Accepted"
+2026-06-21 17:00:20,803 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 17:15:08,613 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 17:15:08,631 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 17:15:08,638 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=87a6a5868fbc4777aa2f9a7bae47e9f8 "HTTP/1.1 202 Accepted"
+2026-06-21 17:15:08,642 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=87a6a5868fbc4777aa2f9a7bae47e9f8 "HTTP/1.1 202 Accepted"
+2026-06-21 17:15:08,644 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=87a6a5868fbc4777aa2f9a7bae47e9f8 "HTTP/1.1 202 Accepted"
+2026-06-21 17:15:08,648 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 17:15:27,948 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 17:15:27,973 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 17:15:27,980 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=c765de1710ce41999e12394693d1379b "HTTP/1.1 202 Accepted"
+2026-06-21 17:15:27,986 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=c765de1710ce41999e12394693d1379b "HTTP/1.1 202 Accepted"
+2026-06-21 17:15:27,989 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=c765de1710ce41999e12394693d1379b "HTTP/1.1 202 Accepted"
+2026-06-21 17:15:27,993 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 17:15:31,475 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 17:15:31,494 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 17:15:31,500 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=31db4ac0264d4092be3ce455e436c7aa "HTTP/1.1 202 Accepted"
+2026-06-21 17:15:31,506 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=31db4ac0264d4092be3ce455e436c7aa "HTTP/1.1 202 Accepted"
+2026-06-21 17:15:31,510 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=31db4ac0264d4092be3ce455e436c7aa "HTTP/1.1 202 Accepted"
+2026-06-21 17:15:31,516 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 17:15:39,367 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 17:15:39,381 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 17:15:39,386 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=8c63850942e44de3962583a17300308d "HTTP/1.1 202 Accepted"
+2026-06-21 17:15:39,390 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=8c63850942e44de3962583a17300308d "HTTP/1.1 202 Accepted"
+2026-06-21 17:15:39,392 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=8c63850942e44de3962583a17300308d "HTTP/1.1 202 Accepted"
+2026-06-21 17:15:39,396 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 17:15:54,524 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 17:15:54,542 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 17:15:54,549 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=bb533a715a724278826a5f72f1ddbebf "HTTP/1.1 202 Accepted"
+2026-06-21 17:15:54,555 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=bb533a715a724278826a5f72f1ddbebf "HTTP/1.1 202 Accepted"
+2026-06-21 17:15:54,558 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=bb533a715a724278826a5f72f1ddbebf "HTTP/1.1 202 Accepted"
+2026-06-21 17:15:54,565 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 17:16:00,007 - asyncio - ERROR - an error occurred during closing of asynchronous generator <async_generator object sse_client at 0x7fa58714a740>
+asyncgen: <async_generator object sse_client at 0x7fa58714a740>
+  + Exception Group Traceback (most recent call last):
+  |   File "/home/abahssain/.conda/envs/freenow2/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 811, in __aexit__
+  |     raise BaseExceptionGroup(
+  | exceptiongroup.ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File "/home/abahssain/.conda/envs/freenow2/lib/python3.10/site-packages/httpx_sse/_api.py", line 75, in aconnect_sse
+    |     yield EventSource(response)
+    |   File "/home/abahssain/.conda/envs/freenow2/lib/python3.10/site-packages/mcp/client/sse.py", line 158, in sse_client
+    |     yield read_stream, write_stream
+    | GeneratorExit
+    | 
+    | During handling of the above exception, another exception occurred:
+    | 
+    | Traceback (most recent call last):
+    |   File "/home/abahssain/.conda/envs/freenow2/lib/python3.10/site-packages/mcp/client/sse.py", line 68, in sse_client
+    |     async with aconnect_sse(
+    |   File "/home/abahssain/.conda/envs/freenow2/lib/python3.10/contextlib.py", line 217, in __aexit__
+    |     await self.gen.athrow(typ, value, traceback)
+    |   File "/home/abahssain/.conda/envs/freenow2/lib/python3.10/site-packages/httpx_sse/_api.py", line 74, in aconnect_sse
+    |     async with client.stream(method, url, headers=headers, **kwargs) as response:
+    |   File "/home/abahssain/.conda/envs/freenow2/lib/python3.10/contextlib.py", line 249, in __aexit__
+    |     raise RuntimeError("generator didn't stop after athrow()")
+    | RuntimeError: generator didn't stop after athrow()
+    +------------------------------------
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/abahssain/.conda/envs/freenow2/lib/python3.10/site-packages/mcp/client/sse.py", line 62, in sse_client
+    async with anyio.create_task_group() as tg:
+  File "/home/abahssain/.conda/envs/freenow2/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 817, in __aexit__
+    if self.cancel_scope.__exit__(type(exc), exc, exc.__traceback__):
+  File "/home/abahssain/.conda/envs/freenow2/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 464, in __exit__
+    raise RuntimeError(
+RuntimeError: Attempted to exit cancel scope in a different task than it was entered in
+2026-06-21 17:16:03,027 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 17:16:08,325 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 17:16:08,342 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 17:16:08,349 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=4897cccec02c4965bf8649331ebb6402 "HTTP/1.1 202 Accepted"
+2026-06-21 17:16:08,354 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=4897cccec02c4965bf8649331ebb6402 "HTTP/1.1 202 Accepted"
+2026-06-21 17:16:08,357 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=4897cccec02c4965bf8649331ebb6402 "HTTP/1.1 202 Accepted"
+2026-06-21 17:16:08,361 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 17:16:18,559 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 17:16:18,583 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=4897cccec02c4965bf8649331ebb6402 "HTTP/1.1 202 Accepted"
+2026-06-21 17:16:18,609 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=4897cccec02c4965bf8649331ebb6402 "HTTP/1.1 202 Accepted"
+2026-06-21 17:16:19,842 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 17:16:19,858 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=4897cccec02c4965bf8649331ebb6402 "HTTP/1.1 202 Accepted"
+2026-06-21 17:16:22,073 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 17:16:22,081 - FreenowAgent - INFO - Strategist drafted initial plan: INC-002 for £50.0
+2026-06-21 17:16:22,868 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 17:16:22,886 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=4897cccec02c4965bf8649331ebb6402 "HTTP/1.1 202 Accepted"
+2026-06-21 17:16:25,442 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 17:16:25,447 - FreenowAgent - INFO - Critic Decision: REJECTED
+2026-06-21 17:16:26,808 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 17:16:26,813 - FreenowAgent - INFO - Strategist revised plan to: INC-001 for £25.0
+2026-06-21 17:16:27,570 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 17:16:27,590 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=4897cccec02c4965bf8649331ebb6402 "HTTP/1.1 202 Accepted"
+2026-06-21 17:16:29,432 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 17:16:29,438 - FreenowAgent - INFO - Critic Decision: APPROVED
+2026-06-21 17:16:29,446 - FreenowAgent - INFO - Executing ticket resolution for: T-1001
+2026-06-21 17:16:29,452 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=4897cccec02c4965bf8649331ebb6402 "HTTP/1.1 202 Accepted"
+2026-06-21 17:16:37,144 - asyncio - ERROR - an error occurred during closing of asynchronous generator <async_generator object sse_client at 0x7f262eb52740>
+asyncgen: <async_generator object sse_client at 0x7f262eb52740>
+  + Exception Group Traceback (most recent call last):
+  |   File "/home/abahssain/.conda/envs/freenow2/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 811, in __aexit__
+  |     raise BaseExceptionGroup(
+  | exceptiongroup.ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File "/home/abahssain/.conda/envs/freenow2/lib/python3.10/site-packages/httpx_sse/_api.py", line 75, in aconnect_sse
+    |     yield EventSource(response)
+    |   File "/home/abahssain/.conda/envs/freenow2/lib/python3.10/site-packages/mcp/client/sse.py", line 158, in sse_client
+    |     yield read_stream, write_stream
+    | GeneratorExit
+    | 
+    | During handling of the above exception, another exception occurred:
+    | 
+    | Traceback (most recent call last):
+    |   File "/home/abahssain/.conda/envs/freenow2/lib/python3.10/site-packages/mcp/client/sse.py", line 68, in sse_client
+    |     async with aconnect_sse(
+    |   File "/home/abahssain/.conda/envs/freenow2/lib/python3.10/contextlib.py", line 217, in __aexit__
+    |     await self.gen.athrow(typ, value, traceback)
+    |   File "/home/abahssain/.conda/envs/freenow2/lib/python3.10/site-packages/httpx_sse/_api.py", line 74, in aconnect_sse
+    |     async with client.stream(method, url, headers=headers, **kwargs) as response:
+    |   File "/home/abahssain/.conda/envs/freenow2/lib/python3.10/contextlib.py", line 249, in __aexit__
+    |     raise RuntimeError("generator didn't stop after athrow()")
+    | RuntimeError: generator didn't stop after athrow()
+    +------------------------------------
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/abahssain/.conda/envs/freenow2/lib/python3.10/site-packages/mcp/client/sse.py", line 62, in sse_client
+    async with anyio.create_task_group() as tg:
+  File "/home/abahssain/.conda/envs/freenow2/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 817, in __aexit__
+    if self.cancel_scope.__exit__(type(exc), exc, exc.__traceback__):
+  File "/home/abahssain/.conda/envs/freenow2/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 464, in __exit__
+    raise RuntimeError(
+RuntimeError: Attempted to exit cancel scope in a different task than it was entered in
+2026-06-21 17:16:48,141 - FreenowAgent - INFO - Initializing MCP Client and connecting to SSE...
+2026-06-21 17:16:48,159 - httpx - INFO - HTTP Request: GET http://localhost:8000/sse "HTTP/1.1 200 OK"
+2026-06-21 17:16:48,164 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=9617f1ee3bfa40229cb21cf1f7f56e8d "HTTP/1.1 202 Accepted"
+2026-06-21 17:16:48,169 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=9617f1ee3bfa40229cb21cf1f7f56e8d "HTTP/1.1 202 Accepted"
+2026-06-21 17:16:48,172 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=9617f1ee3bfa40229cb21cf1f7f56e8d "HTTP/1.1 202 Accepted"
+2026-06-21 17:16:48,175 - FreenowAgent - INFO - Tools Retrieved: ['get_driver_profile', 'get_tickets', 'search_policy', 'get_eligible_incentives', 'resolve_ticket']
+2026-06-21 17:17:03,560 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 17:17:03,587 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=9617f1ee3bfa40229cb21cf1f7f56e8d "HTTP/1.1 202 Accepted"
+2026-06-21 17:17:03,606 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=9617f1ee3bfa40229cb21cf1f7f56e8d "HTTP/1.1 202 Accepted"
+2026-06-21 17:17:05,297 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 17:17:05,314 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=9617f1ee3bfa40229cb21cf1f7f56e8d "HTTP/1.1 202 Accepted"
+2026-06-21 17:17:07,272 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 17:17:07,275 - FreenowAgent - INFO - Strategist drafted initial plan: INC-002 for £50.0
+2026-06-21 17:17:08,269 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 17:17:08,285 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=9617f1ee3bfa40229cb21cf1f7f56e8d "HTTP/1.1 202 Accepted"
+2026-06-21 17:17:09,624 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 17:17:09,628 - FreenowAgent - INFO - Critic Decision: REJECTED
+2026-06-21 17:17:11,073 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 17:17:11,080 - FreenowAgent - INFO - Strategist revised plan to: INC-001 for £25.0
+2026-06-21 17:17:11,820 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 17:17:11,837 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=9617f1ee3bfa40229cb21cf1f7f56e8d "HTTP/1.1 202 Accepted"
+2026-06-21 17:17:13,675 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-21 17:17:13,683 - FreenowAgent - INFO - Critic Decision: APPROVED
+2026-06-21 17:17:13,694 - FreenowAgent - INFO - Executing ticket resolution for: T-1001
+2026-06-21 17:17:13,700 - httpx - INFO - HTTP Request: POST http://localhost:8000/messages/?session_id=9617f1ee3bfa40229cb21cf1f7f56e8d "HTTP/1.1 202 Accepted"
