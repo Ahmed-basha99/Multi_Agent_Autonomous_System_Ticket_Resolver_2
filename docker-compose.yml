@@ -32,7 +32,7 @@ services:
 
   pytest-runner:
     build: .
-    command: pytest host/test.py -v -s -W ignore
+    command: pytest host/test.py -v -s -W ignore --tb=short
     <<: *env-config
     profiles:
       - testing

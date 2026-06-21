@@ -99,4 +99,6 @@ async def test_langgraph_agent_resolution(test_case):
                 
     finally:
         # Optional: If your MCP client has a disconnect method, call it here to clean up
+        if mcp_client:
+            await mcp_client.disconnect()
         pass
