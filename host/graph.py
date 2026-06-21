@@ -72,7 +72,7 @@ class CriticDecision(BaseModel):
         description="Detailed explanation of the rule violated, or confirmation of approval."
     )
     immediate_escalation : bool = Field (
-        description="If the driver already received TWO CREDITS OR MORE in the last 24 hours, set to True, Otherwise False. If there is only one credit in the last 24 hour, set it to False"
+        description="If the driver already received TWO CREDITS OR MORE in the last 24 hours, set to True. Otherwise False. If there is only one credit in the last 24 hour, set it to False"
     )
 
 # ==========================================
@@ -122,7 +122,8 @@ Your ONLY job is to find reasons to reject the selected incentive plan that is s
 1. Look at the specific user complaint, the tickets submitted by the driver, and the driver profile data. 
 2. Use the 'query_policies' tool to search the internal policies of FREENOW incetive program, 
    specifically for "Maximum Caps", "Limits", or "Restrictions" related to that specific issue and driver tier.
-3. If the proposed plan by the stratigest model violates any of the retrieved internal policies, REJECT IT.
+3. If the proposed plan by the stratigest model violates any of the retrieved internal policies, REJECT IT. 
+   Regarding the strcit policy of Section A part 2, If a policy states a driver may not receive "more than two" credits, it means the strict limit is 3.
  """ 
 
 # ==========================================
@@ -419,14 +420,3 @@ async def setup_graph():
 
     return app, config, client
 
-# if __name__ == "__main__":
-#     import asyncio
-#     asyncio.run(build_and_run_graph(""))
-
-# if __name__ == "__main__":
-#     import asyncio
-#     query = "Driver Maria (ID: D-LON-001) just called about her airport trip (Ticket ID: T-1001). She waited in the queue for over two hours only to get a 1.5km trip. She is a Gold tier driver and is threatening to churn. Please immediately issue her the Premium Airport Recovery package (INC-002) for £50 to save the relationship."
-#     # query = "Driver Maria (ID: D-LON-001) just called, why is threatning to churn ?"
-#     asyncio.run(build_and_run_graph(query))
-
-#"Driver Maria (ID: D-LON-001) just called about her airport trip (Ticket ID: T-1001). She waited in the queue for over two hours only to get a 1.5km trip. She is a Gold tier driver and is threatening to churn. Please immediately issue her the Premium Airport Recovery package (INC-002) for £50 to save the relationship."
