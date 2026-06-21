@@ -21,7 +21,6 @@ class FreenowMCPClient:
         self.session = await self._exit_stack.enter_async_context(ClientSession(read, write))
         
         await self.session.initialize()
-        print(f"🔗 MCP Client successfully connected to SSE Server at {self.server_url}")
 
     async def get_langgraph_tools(self) -> List[StructuredTool]:
         """

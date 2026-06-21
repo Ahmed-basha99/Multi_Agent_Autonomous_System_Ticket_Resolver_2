@@ -58,7 +58,9 @@ async def chat_endpoint(request: ChatRequest):
                 "escalation_reason": None,
                 "approval_status": "PENDING",
                 "proposed_plan": None,
-                "proposed_bonus": None
+                "proposed_bonus": None,
+                "final_resolution": None,  
+                "plan_reasoning": None     
             })
             
             # Send the raw data back to Streamlit
@@ -67,7 +69,7 @@ async def chat_endpoint(request: ChatRequest):
                 "escalation": current_state.get('escalation_reason'),
                 "plan": current_state.get('proposed_plan'),
                 "bonus": current_state.get('proposed_bonus'),
-                "reasoning": current_state.get('plan_reasoning')
+                "reasoning": current_state.get('plan_reasoning'),
             }
             
     except Exception as e:

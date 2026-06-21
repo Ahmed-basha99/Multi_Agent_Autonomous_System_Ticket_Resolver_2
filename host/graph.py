@@ -95,6 +95,7 @@ PHASE 3 (Selection):
 Do NOT invent a compensation amount or a plan. Select ONE specific package from the eligible list. Your selection should be based on the analysis of the driver's state, evaluate the churn risk of the respective driver, and choose an incentive package accordingly.
 State the Package ID, its value, and your reasoning. 
 Format your answer as a JSON similar to the following example, and do not include any other text than the json format. Your output MUST BE exactly like the following format :
+Note : the proposed bonus must always match the provided value by the chosed proposed plan. You must depend on the incentive service output as your only choices.
 {{
   "proposed_plan": "XXX-XXX",
   "proposed_bonus": XX.X,
@@ -110,7 +111,7 @@ STRATEGIST_REVISION_PROMPT = """You are the FREENOW Retention Strategist.
 The Compliance Auditor REJECTED your previous package selection. 
 Read their feedback below. 
 You do not need to call tools again. Look at the eligible incentives you already fetched, and select a DIFFERENT, strictly compliant package.
-You must never choose an incentive plan you already chose before.
+You must never choose an incentive plan you already chose before, and the proposed bonus must always match the proposed plan. 
 Justify your new choice.
 """
 
@@ -154,8 +155,8 @@ def strategist_node(state: AgentState, tools_dict: dict):
                 
             
     # --- 2. RESILIENT LLM INITIALIZATION ---
-    primary_llm = ChatOpenAI(model="gpt-4o-mini", temperature=0.7, api_key=api_key)
-    backup_llm = ChatOpenAI(model="gpt-3.5-turbo", temperature=0.7, api_key=api_key)
+    primary_llm = ChatOpenAI(model="gpt-4o-mini", temperature=0, api_key=api_key)
+    backup_llm = ChatOpenAI(model="gpt-3.5-turbo", temperature=0, api_key=api_key)
     
     if state.get("loop_count", 0) == 0:
         # First pass: Junior Employee Pattern. (No search_policy tool!)
@@ -231,7 +232,7 @@ def critic_node(state: AgentState, tools_dict: dict):
                     logger.error(f"CIRCUIT BREAKER TRIPPED in Critic: {last_msg.content}")
                     return {
                         "escalation_reason": f"RAG/Policy Database Failure: {last_msg.content}",
-                        "error_count": current_errors
+                        "error_count": current_errors, 
                     }
             else:
                 current_errors = 0
@@ -342,7 +343,7 @@ async def execute_node(state: AgentState, tools_dict: dict):
 def escalate_node(state: AgentState):
     reason = state.get("escalation_reason", "Unknown Escalation")
     logger.warning(f"Routing to Escalate Node: {reason}")
-    return {"final_resolution": f"SYSTEM ESCALATION: {reason}"}
+    return {"final_resolution": f"SYSTEM ESCALATION: {reason}", "proposed_plan" : None }
 
 # ==========================================
 # 4. ROUTERS
