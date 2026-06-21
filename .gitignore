@@ -1,9 +1,5 @@
-test_mcp.py
-.vscode
-host/export_trace.py
-agent_trace.logx
+agent_trace.log
+client/__pycache__
 host/__pycache__
+mcp_server/external_services/a.json
 mcp_server/external_services/__pycache__
-host/client/__pycache__
-host/a.json
-.pytest_cache
