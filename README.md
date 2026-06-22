@@ -41,28 +41,28 @@ This project implements a decoupled, horizontally scalable architecture using th
 ├── docker-compose.yml      # Orchestrates all microservices
 └── requirements.txt        # Python dependencies
 
-# Prerequisites
+## ⚙️ Prerequisites
 
-Before running the system, ensure that:
+Before running the system, ensure the following requirements are met:
 
 1. Docker and Docker Compose are installed and running.
-2. The following ports are available and not being used by any other process:
+2. The following ports are available and not occupied by any other process:
    - `49000`
    - `49001`
    - `49002`
 
-# Running the Streamlit UI Application
+## 🚀 Running the Streamlit UI Application
 
-Build and start the application using:
+To build and launch the Streamlit UI application, execute:
 
-```bash
-sudo docker compose up --build
-```
+`sudo docker compose up --build`
 
-# Running Deterministic Test Cases
+This will start all required services and launch the application interface.
 
-To launch the deterministic test suite, run:
+## 🧪 Running Deterministic Test Cases
 
-```bash
-sudo docker compose --profile testing up --build pytest-runner
-```
+To execute the deterministic test suite, run:
+
+`sudo docker compose --profile testing up --build pytest-runner`
+
+This will start the testing environment and execute the predefined evaluation cases.
