@@ -55,7 +55,7 @@ class FreenowCopilot:
         workflow.add_node("execute", execute_wrapper)
         workflow.add_node("escalate", escalate_node)
         
-        # --- EDGES (The Routers) ---
+        # --- EDGES ---
         workflow.add_edge(START, "strategist")
         workflow.add_conditional_edges("strategist", strategist_router)
         workflow.add_edge("strategist_tools", "strategist")
@@ -74,7 +74,6 @@ class FreenowCopilot:
             
         config = {"configurable": {"thread_id": thread_id}}
         
-        # Call the dedicated init function so we don't duplicate logic
         self.initialize_state_if_empty(config)
             
         return await self.app.ainvoke({"user_query": user_query}, config)

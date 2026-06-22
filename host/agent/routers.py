@@ -1,14 +1,6 @@
 from typing import Literal
 from host.core.state import AgentState
 
-def escalate_node(state: AgentState):
-    reason = state.get("escalation_reason", "Unknown Escalation")
-    return {"final_resolution": f"SYSTEM ESCALATION: {reason}", "proposed_plan" : None }
-
-# ==========================================
-# 4. ROUTERS
-# ==========================================
-
 def strategist_router(state: AgentState) -> Literal["strategist_tools", "critic", "escalate"]:
     if state.get("escalation_reason"): return "escalate"
     

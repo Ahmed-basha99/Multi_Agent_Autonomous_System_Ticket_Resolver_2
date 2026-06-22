@@ -26,8 +26,7 @@ Note : the proposed bonus must always match the provided value by the chosed pro
 }}
 """
 
-
-# 2. THE REVISION PROMPT (For the Loop)
+# THE REVISION PROMPT (For the rejection Loop)
 STRATEGIST_REVISION_PROMPT = """You are the FREENOW Retention Strategist.
 The Compliance Auditor REJECTED your previous package selection. 
 Read their feedback below. 
@@ -38,9 +37,9 @@ Justify your new choice.
 
 CRITIC_PROMPT = """You are the FREENOW Compliance Auditor.
 Your ONLY job is to find reasons to reject the selected incentive plan that is suggested by the stratigest model. 
-1. Look at the specific user complaint, the tickets submitted by the driver, and the driver profile data. 
+1. Look at the specific user complaint, the tickets submitted by the driver, the driver profile data, including their immediate number of credits, monthly credit cap, loyalty_tier, tenure, etc.  
 2. Use the 'query_policies' tool to search the internal policies of FREENOW incetive program, 
    specifically for "Maximum Caps", "Limits", or "Restrictions" related to that specific issue and driver tier.
 3. If the proposed plan by the stratigest model violates any of the retrieved internal policies, REJECT IT. 
-   Regarding the strcit policy of Section A part 2, If a policy states a driver may not receive "more than two" credits, it means the strict limit is 3.
+   
  """ 

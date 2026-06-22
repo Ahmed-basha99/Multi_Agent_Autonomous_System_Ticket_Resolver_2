@@ -1,15 +1,15 @@
 import os
 import json
-import logging
 from langchain_openai import ChatOpenAI
 from langchain_core.messages import SystemMessage, HumanMessage, AIMessage, ToolMessage, RemoveMessage
 from host.core.state import AgentState, StrategistDecision, CriticDecision
 from host.core.prompts import STRATEGIST_PROMPT, STRATEGIST_REVISION_PROMPT, CRITIC_PROMPT
 
 api_key = os.getenv("OPENAI_API_KEY")
-
+primary_llm_stratigest  = ChatOpenAI(model="gpt-4o-mini", temperature=0, api_key=api_key)
+backup_llm_stratigest = ChatOpenAI(model="gpt-3.5-turbo", temperature=0, api_key=api_key)
 def strategist_node(state: AgentState, tools_dict: dict):
-    # --- 1. CIRCUIT BREAKER (Tool Failure Check) ---
+    # ---  CIRCUIT BREAKER (Tool Failure Check) ---, escalate if requests failed three times
     current_errors = state.get("error_count", 0)
     if state["messages"]:
         last_msg = state["messages"][-1]
@@ -23,21 +23,17 @@ def strategist_node(state: AgentState, tools_dict: dict):
                     }
             else:
                 current_errors = 0 
-                
-    # --- 2. RESILIENT LLM INITIALIZATION ---
-    primary_llm = ChatOpenAI(model="gpt-4o-mini", temperature=0, api_key=api_key)
-    backup_llm = ChatOpenAI(model="gpt-3.5-turbo", temperature=0, api_key=api_key)
     
+    # case 1: loop count = 0, no rejection received yet. 
     if state.get("loop_count", 0) == 0:
-        # First pass: Junior Employee Pattern. (No search_policy tool!)
         tools = [
             tools_dict["get_tickets"],  
             tools_dict["get_driver_profile"], 
             tools_dict["get_eligible_incentives"]
         ]
         
-        primary_llm_with_tools = primary_llm.bind_tools(tools) 
-        backup_llm_with_tools = backup_llm.bind_tools(tools) 
+        primary_llm_with_tools = primary_llm_stratigest.bind_tools(tools) 
+        backup_llm_with_tools = backup_llm_stratigest.bind_tools(tools) 
 
         llm_with_tools = primary_llm_with_tools.with_retry(
                     stop_after_attempt=3, wait_exponential_jitter=True
@@ -46,8 +42,11 @@ def strategist_node(state: AgentState, tools_dict: dict):
         sys_msg = SystemMessage(content=STRATEGIST_PROMPT.format(user_query=state["user_query"]))
         response = llm_with_tools.invoke([sys_msg] + state["messages"])
         
+        # case 1.1 : this case is when the llm receives user request at first and call mcp server tools
         if hasattr(response, "tool_calls") and response.tool_calls:
             return {"messages": [response], "error_count": current_errors}
+        # case 1.2 : this case is when the llm already received tool responses, and now decided proposed a plan
+        # structred output is not used here to avoid double calling the llm. 
         else:
             try:
                 clean_json_string = response.content.strip().strip("```json").strip("```")
@@ -63,12 +62,15 @@ def strategist_node(state: AgentState, tools_dict: dict):
                 }
             except json.JSONDecodeError:
                 return {"messages": [AIMessage(content="Error: Strategist failed to format output as JSON.")], "error_count": current_errors}
-            
+
+    # Case 2 : Rejection Loop : this is when the critic rejects a plan
+    # this node does not have to call tools again since they are already called and retrieved
+    # previous iterations     
     else:
-        # Rejection Loop
+        # Strcutred output is used here to insure the
         sys_msg = SystemMessage(content=STRATEGIST_REVISION_PROMPT)
-        primary_struct = primary_llm.with_structured_output(StrategistDecision)
-        backup_struct = backup_llm.with_structured_output(StrategistDecision)
+        primary_struct = primary_llm_stratigest.with_structured_output(StrategistDecision)
+        backup_struct = backup_llm_stratigest.with_structured_output(StrategistDecision)
 
         resilient_struct = primary_struct.with_retry(
             stop_after_attempt=3, wait_exponential_jitter=True
@@ -87,6 +89,8 @@ def strategist_node(state: AgentState, tools_dict: dict):
         }
 
 
+primary_llm_critic = ChatOpenAI(model="gpt-5", temperature=0, api_key=api_key)
+backup_llm_critic = ChatOpenAI(model="gpt-4o", temperature=0, api_key=api_key)
 def critic_node(state: AgentState, tools_dict: dict):
     # --- 1. CIRCUIT BREAKER (Tool Failure Check) ---
     current_errors = state.get("error_count", 0)
@@ -104,6 +108,9 @@ def critic_node(state: AgentState, tools_dict: dict):
                 current_errors = 0
 
     # Build context from Strategist's history
+    # Here, I decided not to call the tool with deterministic outputs (the two database queries)
+    # because the output is determined by the mcp_server, and does not depend on the quality of the 
+    # stratigest answer. The decision is to save/decrease number of calls to mcp server 
     ticket_data, profile_data = "Missing", "Missing"
     user_query = state.get("user_query", "Missing")
     for msg in reversed(state["messages"]):
@@ -128,14 +135,11 @@ def critic_node(state: AgentState, tools_dict: dict):
     
     sys_msg = [SystemMessage(content=CRITIC_PROMPT)]
 
-    critic_primary_llm = ChatOpenAI(model="gpt-4o", temperature=0, api_key=api_key)
-    critic_backup_llm = ChatOpenAI(model="gpt-4o-mini", temperature=0, api_key=api_key)
-
+    # this is the case when the stratigest suggest the first proposed plan, no rejection yet.
+    # in this case, the internal policy search tool is called. 
     if not state.get("critic_messages"):
-        
-        
-        critic_primary_llm_with_tools = critic_primary_llm.bind_tools([tools_dict["search_policy"]])
-        critic_backup_llm_with_tools = critic_backup_llm.bind_tools([tools_dict["search_policy"]])
+        critic_primary_llm_with_tools = primary_llm_critic.bind_tools([tools_dict["search_policy"]])
+        critic_backup_llm_with_tools = backup_llm_critic.bind_tools([tools_dict["search_policy"]])
 
         llm_with_tools = critic_primary_llm_with_tools.with_retry(
                 stop_after_attempt=3, wait_exponential_jitter=True
@@ -143,10 +147,12 @@ def critic_node(state: AgentState, tools_dict: dict):
         
         response = llm_with_tools.invoke(sys_msg + [HumanMessage(content=audit_payload)])
         return {"critic_messages": [HumanMessage(content=audit_payload), response], "error_count": current_errors}
-               
+
+    # this is the case when the critic already called the search policy tool, or after receiving
+    # the second or third proposed plans by the stratigest    
     else: 
-        primary_struct = critic_primary_llm.with_structured_output(CriticDecision)
-        backup_struct = critic_backup_llm.with_structured_output(CriticDecision)
+        primary_struct = primary_llm_critic.with_structured_output(CriticDecision)
+        backup_struct = backup_llm_critic.with_structured_output(CriticDecision)
 
         resilient_llm = primary_struct.with_retry(
             stop_after_attempt=3, wait_exponential_jitter=True
@@ -155,7 +161,6 @@ def critic_node(state: AgentState, tools_dict: dict):
         decision = resilient_llm.invoke(sys_msg + state["critic_messages"])
         new_loop_count = state["loop_count"] + 1 if decision['status'] == "REJECTED" else state["loop_count"]
         
-        # --- UNIFIED ESCALATION LOGIC ---             
         escalation_reason = state.get("escalation_reason")
         if decision["immediate_escalation"]: 
             escalation_reason = decision["feedback"]
@@ -174,15 +179,12 @@ def critic_node(state: AgentState, tools_dict: dict):
             "error_count": current_errors
         }
     
-async def execute_node(state: AgentState, tools_dict: dict):
-    
+async def execute_node(state: AgentState, tools_dict: dict):  
     result_str = await tools_dict["resolve_ticket"].ainvoke({
         "ticket_id": state["ticket_id"], 
         "credit_amount": state["proposed_bonus"]
     })
-    
     try:
-        # Graceful Tool Error Parsing
         result_dict = json.loads(result_str)
         if "error" in result_dict:
             return {"final_resolution": f"EXECUTION FAILED: {result_dict['error']}"}
@@ -197,7 +199,6 @@ async def execute_node(state: AgentState, tools_dict: dict):
             f"**Applied Package:** {plan} (£{bonus})\n\n"
             f"**Strategist Reasoning:** {reasoning}"
         )
-
         return {"final_resolution": formatted_resolution}
         
     except json.JSONDecodeError:
