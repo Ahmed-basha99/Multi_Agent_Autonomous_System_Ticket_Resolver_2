@@ -32,7 +32,6 @@ services:
 
   pytest-runner:
     build: .
-    # UPDATED: Pointed pytest to the new tests/ directory
     command: pytest tests/ -v -s -W ignore --tb=short
     <<: *env-config
     profiles:
