@@ -41,8 +41,9 @@ This project implements a decoupled, horizontally scalable architecture using th
 ├── docker-compose.yml      # Orchestrates all microservices
 └── requirements.txt        # Python dependencies
 
+---
 ## ⚙️ Prerequisites
-
+```text
 Before running the system, ensure the following requirements are met:
 
 1. Docker and Docker Compose are installed and running.
