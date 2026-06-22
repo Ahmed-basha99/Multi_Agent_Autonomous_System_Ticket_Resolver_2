@@ -58,6 +58,10 @@ To build and launch the Streamlit UI application, execute:
 
 `sudo docker compose up --build`
 
+Then copy the following url into your browser
+
+http://localhost:49002
+
 This will start all required services and launch the application interface.
 
 ## 🧪 Running Deterministic Test Cases

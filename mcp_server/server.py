@@ -101,7 +101,6 @@ def get_tickets(driver_id: str) -> str:
     """
     try:
         conn = duckdb.connect(DB_PATH, read_only=True)
-        # print ("received driver id: tickets mcp server-------------------------- ", driver_id)
         result = conn.execute(
             "SELECT ticket_id, timestamp, category, message FROM tickets WHERE driver_id = ? ", 
             [driver_id]
@@ -126,7 +125,6 @@ def search_policy(query: str) -> str:
     Search the FREENOW policy guidelines using semantic similarity.
     Input a natural language query describing the driver's situation to retrieve applicable rules.
     """
-    print ("search policy ------------------------")
     threshold: float = 0.3
     try:
         client = get_openai_client()
@@ -149,7 +147,6 @@ def search_policy(query: str) -> str:
             chunk_id = indices[0][i]
             if score >= threshold:
                 results.append(policy_chunks[chunk_id])
-            print (f"Chunk ID: {chunk_id}, Score: {score:.4f}, Content: {policy_chunks[chunk_id][:60]}...")
         if not results:
             return json.dumps({"status": "No specific policy matched this query above the confidence threshold."})
             
@@ -164,7 +161,6 @@ def get_eligible_incentives(city: str, loyalty_tier: str, tenure_months: int) ->
     Queries the FREENOW Incentive Microservice to retrieve valid compensation packages.
     Pass the driver's current city, loyalty tier, and tenure to get their specific options.
     """
-    print (tenure_months, loyalty_tier,city )
     try:
         # The Python service handles all the tier/tenure business logic
         result = incentive_service.get_available_incentives(city, loyalty_tier, tenure_months)

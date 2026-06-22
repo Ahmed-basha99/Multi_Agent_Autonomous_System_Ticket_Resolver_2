@@ -81,4 +81,4 @@ class FreenowMCPClient:
                 await self._exit_stack.aclose()
             except Exception:
                 pass
-            print("MCP Client disconnected.")
+            

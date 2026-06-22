@@ -69,5 +69,4 @@ async def chat_endpoint(request: ChatRequest):
     except Exception as e:
         print("\n--- ERROR TRACEBACK ---")
         traceback.print_exc()
-        print("-----------------------\n")
         raise HTTPException(status_code=500, detail=str(e))
