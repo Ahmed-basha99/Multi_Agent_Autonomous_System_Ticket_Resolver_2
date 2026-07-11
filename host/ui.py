@@ -1,14 +1,17 @@
 # app.py
 import streamlit as st
 import requests
+import uuid 
 
 st.set_page_config(page_title="FREENOW Co-Pilot", page_icon="🚕", layout="centered")
 st.title("🚕 FREENOW Driver Retention Co-Pilot")
 
-# --- INITIALIZE CHAT MEMORY ---
+# --- USER ID MANAGEMENT & INITIALIZE CHAT MEMORY ---
 if "messages" not in st.session_state:
     st.session_state.messages = []
 
+if "user_id" not in st.session_state:
+    st.session_state.user_id = str(uuid.uuid4()) 
 for msg in st.session_state.messages:
     with st.chat_message(msg["role"]):
         st.markdown(msg["content"])
@@ -23,11 +26,10 @@ if prompt := st.chat_input("E.g., Driver Maria (D-LON-001) just called..."):
     with st.chat_message("assistant"):
         with st.spinner("Analyzing driver state and policies..."):
             
-            # Send the request to your FastAPI backend
             try:
                 response = requests.post(
-                    "http://host-api:49001/chat", 
-                    json={"user_id": "manager_1", "message": prompt}
+                    "http://host-api:49001/chat",
+                    json={"user_id": st.session_state.user_id, "message": prompt}
                 )
                 response.raise_for_status()
                 data = response.json()
