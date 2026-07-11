@@ -4,3 +4,4 @@ host/__pycache__
 mcp_server/external_services/a.json
 mcp_server/external_services/__pycache__
 .vscode
+.env

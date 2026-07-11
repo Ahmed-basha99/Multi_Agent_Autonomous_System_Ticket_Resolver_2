@@ -1,8 +1,6 @@
-import asyncio
 from contextlib import AsyncExitStack
 from typing import List, Any
-
-from pydantic.v1 import BaseModel, Field, create_model
+from pydantic.v1 import Field, create_model
 from mcp import ClientSession
 from mcp.client.sse import sse_client
 from langchain_core.tools import StructuredTool
@@ -33,7 +31,6 @@ class FreenowMCPClient:
         langgraph_tools = []
         
         for tool in mcp_tools.tools:
-            # 1. Dynamically parse the JSON Schema into a Pydantic Model
             properties = tool.inputSchema.get("properties", {})
             required = tool.inputSchema.get("required", [])
             fields = {}
@@ -56,12 +53,10 @@ class FreenowMCPClient:
             # Generate the Pydantic class dynamically
             dynamic_schema = create_model(f"{tool.name}Schema", **fields)
 
-            # 2. Define the executor to accept **kwargs (LangChain unpacks args against the schema)
             async def mcp_tool_executor(tool_name=tool.name, **kwargs) -> str:
                 result = await self.session.call_tool(tool_name, arguments=kwargs)
                 return result.content[0].text
             
-            # 3. Create the LangChain tool (CRITICAL FIX: Use 'coroutine' instead of 'func')
             lg_tool = StructuredTool.from_function(
                 func=lambda **kw: "Sync execution not supported", # Dummy sync fallback
                 coroutine=mcp_tool_executor,                      # The actual async function

@@ -1,14 +1,14 @@
-# server.py
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
 from contextlib import asynccontextmanager
 from langchain_core.messages import HumanMessage
-from langchain_core.tracers.context import tracing_v2_enabled
 from client.mcp_client import FreenowMCPClient
 from host.agent.bot import FreenowCopilot
 import traceback
 
 copilot = None
+# this is hard coded for now. This would lead to all users sharing them same state
+# which is not the intended behaviour. Since this is only a mock/demo project, that suffcies.
 config = {"configurable": {"thread_id": "freenow_session_1"}}
 
 @asynccontextmanager
@@ -35,7 +35,6 @@ async def chat_probe():
 @app.post("/chat")
 async def chat_endpoint(request: ChatRequest):
     try:            
-        # Ensures the state exists before invoking (matching your old setup_graph)
         copilot.initialize_state_if_empty(config)
 
         await copilot.app.ainvoke(
@@ -45,7 +44,6 @@ async def chat_endpoint(request: ChatRequest):
         
         current_state = copilot.app.get_state(config).values
         
-        # YOUR EXACT LOGIC: Post-invocation state reset
         copilot.app.update_state(config, {
             "loop_count": 0,
             "proposed_plan": None,
@@ -57,7 +55,6 @@ async def chat_endpoint(request: ChatRequest):
             "escalation_reason": None
         })
         
-        # Send response data back to Streamlit
         return {
             "resolution": current_state.get('final_resolution'),
             "escalation": current_state.get('escalation_reason'),
