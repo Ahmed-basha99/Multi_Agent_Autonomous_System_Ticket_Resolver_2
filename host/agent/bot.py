@@ -68,15 +68,16 @@ class FreenowCopilot:
         
         return workflow.compile(checkpointer=self.memory)
 
-    async def invoke_agent(self, user_query: str, thread_id: str = "default_session"):
-        if not self.app:
-            raise RuntimeError("Copilot must be initialized before invocation.")
+    # this was created initially to test the copilot, should have been removed earlier.  
+    # async def invoke_agent(self, user_query: str, thread_id: str = "default_session"):
+    #     if not self.app:
+    #         raise RuntimeError("Copilot must be initialized before invocation.")
             
-        config = {"configurable": {"thread_id": thread_id}}
+    #     config = {"configurable": {"thread_id": thread_id}}
         
-        self.initialize_state_if_empty(config)
+    #     self.initialize_state_if_empty(config)
             
-        return await self.app.ainvoke({"user_query": user_query}, config)
+    #     return await self.app.ainvoke({"user_query": user_query}, config)
 
     async def shutdown(self):
         await self.mcp_client.disconnect()

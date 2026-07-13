@@ -7,7 +7,7 @@ from openai import OpenAI
 from dotenv import load_dotenv
 load_dotenv()
 
-def init_duckdb():
+def init_data_layer():
     
     current_dir = os.path.dirname(os.path.abspath(__file__))
     db_dir = os.path.join(current_dir,'db')
@@ -86,4 +86,4 @@ def init_duckdb():
     with open(chunks_path, 'w') as f:
         json.dump(POLICY_CHUNKS, f)
 if __name__ == "__main__":
-    init_duckdb()
+    init_data_layer()

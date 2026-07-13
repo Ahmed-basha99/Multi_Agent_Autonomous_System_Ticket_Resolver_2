@@ -77,7 +77,8 @@ def strategist_node(state: AgentState, tools_dict: dict):
         ).with_fallbacks([backup_struct])
 
         response = resilient_struct.invoke([sys_msg] + state["messages"])
-        
+
+        # not needed  
         formatted_msg = AIMessage(content=f"Plan ID: {response['proposed_plan']}\nBonus: £{response['proposed_bonus']}\nReasoning: {response['reasoning']}")
         
         return {
@@ -165,7 +166,7 @@ def critic_node(state: AgentState, tools_dict: dict):
         if decision["immediate_escalation"]: 
             escalation_reason = decision["feedback"]
         elif new_loop_count >= 3 and decision['status'] == "REJECTED":
-            escalation_reason = f"Policy Violation Limit Reached: Failed 3 attempts. Ticket {state['ticket_id']} requires human review."
+            escalation_reason = f"Policy Violation Limit Reached: Failed 3 attempts. Ticket {state["ticket_id"]} requires human review."
         # --------------------------------
             
         new_message = HumanMessage(content=f"CRITIC DECISION: {decision['status']}. FEEDBACK: {decision['feedback']}")
