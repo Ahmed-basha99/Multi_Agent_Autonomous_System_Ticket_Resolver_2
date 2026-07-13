@@ -24,7 +24,7 @@ if prompt := st.chat_input("E.g., Driver Maria (D-LON-001) just called..."):
         st.markdown(prompt)
 
     with st.chat_message("assistant"):
-        with st.spinner("Analyzing driver state and policies..."):
+        with st.spinner("Analyzing driver state and policPies..."):
             
             try:
                 response = requests.post(

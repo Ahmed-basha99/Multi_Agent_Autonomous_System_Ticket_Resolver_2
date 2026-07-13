@@ -40,6 +40,7 @@ def init_data_layer():
         
         # insert queries necessary to simulate the test cases
         sql_path = os.path.join(current_dir, "raw/incert_queries.sql")
+        sql_path = os.path.join(raw_dir, "insert_queries.sql")
         with open(sql_path, "r", encoding="utf-8") as f:
             sql_script = f.read()
         conn.execute(sql_script)

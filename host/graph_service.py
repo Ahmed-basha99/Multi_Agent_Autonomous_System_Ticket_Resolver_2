@@ -9,7 +9,7 @@ import traceback
 copilot = None
 # this is hard coded for now. This would lead to all users sharing them same state
 # which is not the intended behaviour. Since this is only a mock/demo project, that suffcies.
-config = {"configurable": {"thread_id": "freenow_session_1"}}
+# config = {"configurable": {"thread_id": "freenow_session_1"}}
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
@@ -35,6 +35,7 @@ async def chat_probe():
 @app.post("/chat")
 async def chat_endpoint(request: ChatRequest):
     try:            
+        config = {"configurable": {"thread_id": request.user_id}}
         copilot.initialize_state_if_empty(config)
 
         await copilot.app.ainvoke(
