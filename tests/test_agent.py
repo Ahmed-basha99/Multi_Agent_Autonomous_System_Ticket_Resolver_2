@@ -1,8 +1,8 @@
 import pytest
 import uuid
 from langchain_core.messages import HumanMessage
-from client.mcp_client import FreenowMCPClient
-from host.agent.bot import FreenowCopilot
+from client.mcp_client import MCPClient
+from host.agent.bot import Copilot
 
 EVALUATION_DATASET = [
     {
@@ -46,8 +46,8 @@ async def test_langgraph_agent_resolution(test_case):
     print(f"\n--- Running Test: {test_case['test_name']} ---")
     
     # 2. Boot up the graph and MCP client dynamically for the test!
-    mcp_client = FreenowMCPClient()
-    copilot = FreenowCopilot(mcp_client)
+    mcp_client = MCPClient()
+    copilot = Copilot(mcp_client)
     await copilot.initialize()
     graph_app = copilot.app
     

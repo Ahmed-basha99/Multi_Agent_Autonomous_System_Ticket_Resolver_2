@@ -8,9 +8,7 @@ import numpy as np
 from openai import OpenAI
 from mcp.server.fastmcp import FastMCP
 from datetime import datetime
-from mcp_server.external_services.incentive_service_mock import IncentiveService
-from dotenv import load_dotenv
-load_dotenv()
+from mcp_server.external_services.incentive_service_mock import IncentiveService 
 
 mcp = FastMCP("RideShareCo Data Server", host="0.0.0.0", port=49000)
 

@@ -7,9 +7,9 @@ from host.core.state import AgentState
 from host.agent.nodes import strategist_node, critic_node, execute_node, escalate_node
 from host.agent.routers import strategist_router, critic_router
 
-logger = logging.getLogger("FreenowAgent")
+logger = logging.getLogger("Agent")
 
-class FreenowCopilot:
+class Copilot:
     def __init__(self, mcp_client):
         self.mcp_client = mcp_client
         self.tools_dict = {}

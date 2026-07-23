@@ -55,8 +55,8 @@ Before running the system, ensure the following requirements are met:
 ## 🚀 Running the Streamlit UI Application
 
 To build and launch the Streamlit UI application, execute:
-
-`sudo docker compose up --build`
+`export OPENAI_API_KEY="COPY YOUT KEY HERE"`
+`docker compose up --build`
 
 Then copy the following url into your browser
 
@@ -68,6 +68,6 @@ This will start all required services and launch the application interface.
 
 To execute the deterministic test suite, run:
 
-`sudo docker compose --profile testing up --build pytest-runner`
+`docker compose --profile testing up --build pytest-runner`
 
 This will start the testing environment and execute the predefined evaluation cases.P

@@ -4,8 +4,6 @@ import duckdb
 import faiss
 import numpy as np
 from openai import OpenAI
-from dotenv import load_dotenv
-load_dotenv()
 
 def init_data_layer():
     
@@ -53,6 +51,7 @@ def init_data_layer():
     #  STAGE 2: UNSTRUCTURED DATA (FAISS RAG) : internal policies
     print("\n--- building vector DB ---")
     api_key = os.getenv("OPENAI_API_KEY")
+
 
     client = OpenAI(api_key=api_key)
 

@@ -3,8 +3,8 @@ import streamlit as st
 import requests
 import uuid 
 
-st.set_page_config(page_title="FREENOW Co-Pilot", page_icon="🚕", layout="centered")
-st.title("🚕 FREENOW Driver Retention Co-Pilot")
+st.set_page_config(page_title=" Co-Pilot", page_icon="🚕", layout="centered")
+st.title("🚕  Driver Retention Co-Pilot")
 
 # --- USER ID MANAGEMENT & INITIALIZE CHAT MEMORY ---
 if "messages" not in st.session_state:
@@ -24,7 +24,7 @@ if prompt := st.chat_input("E.g., Driver Maria (D-LON-001) just called..."):
         st.markdown(prompt)
 
     with st.chat_message("assistant"):
-        with st.spinner("Analyzing driver state and policPies..."):
+        with st.spinner("Analyzing driver state and policies..."):
             
             try:
                 response = requests.post(

@@ -2,8 +2,8 @@ from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
 from contextlib import asynccontextmanager
 from langchain_core.messages import HumanMessage
-from client.mcp_client import RideShareCoMCPClient
-from host.agent.bot import RideShareCoCopilot
+from client.mcp_client import MCPClient
+from host.agent.bot import Copilot
 import traceback
 
 copilot = None
@@ -15,14 +15,14 @@ copilot = None
 async def lifespan(app: FastAPI):
     global copilot
     print("Booting up LangGraph Server and connecting to MCP...")
-    mcp_client = RideShareCoMCPClient()
-    copilot = RideShareCoCopilot(mcp_client)
+    mcp_client = MCPClient()
+    copilot = Copilot(mcp_client)
     await copilot.initialize()
     yield
     print("Shutting down server, disconnecting MCP...")
     await copilot.mcp_client.disconnect()
 
-app = FastAPI(lifespan=lifespan, title="FREENOW Copilot API")
+app = FastAPI(lifespan=lifespan, title="Copilot API")
 
 class ChatRequest(BaseModel): 
     user_id: str
