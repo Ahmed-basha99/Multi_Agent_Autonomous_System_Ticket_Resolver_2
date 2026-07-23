@@ -1,14 +1,14 @@
-# FREENOW Driver Retention Copilot 🚕🤖
+# RideShareCo Driver Retention Copilot 🚕🤖
 
-This repository contains the solution for the **FREENOW AI Engineer Take-Home Assessment**. It is a Multi-Agent Intelligence System designed to act as a co-pilot for Driver Relationship Managers, helping them diagnose driver churn risks, propose retention strategies, and strictly validate those strategies against internal corporate policies.
+This repository contains the solution for the **RideShareCo AI Engineer Take-Home Assessment**. It is a Multi-Agent Intelligence System designed to act as a co-pilot for Driver Relationship Managers, helping them diagnose driver churn risks, propose retention strategies, and strictly validate those strategies against internal corporate policies.
 
 ## 🌟 High-Level Overview
 
 This project implements a decoupled, horizontally scalable architecture using the **Model Context Protocol (MCP)** and **LangGraph**. It consists of four primary layers running in isolated Docker containers:
 
 1. **Data Layer (`data/`):** A local database volume combining structured SQL queries (DuckDB) for driver profiles and tickets, with a semantic vector search database (FAISS) for unstructured internal policy PDFs.
-2. **Integration Layer (`mcp_server/`):** An MCP Server that safely exposes FREENOW's backend data and incentive mock-services to the LLM agents via typed tool definitions. 
-3. **Logic Layer (`host/`):** A FastAPI server orchestrating a LangGraph state machine. It utilizes an **Actor/Validator** pattern where a `Strategist` agent drafts compensation plans, and a `Critic` agent audits policy compliance to prevent overspending.
+2.  **Integration Layer (`mcp_server/`):** An MCP Server that safely exposes RideShareCo's backend data and incentive mock-services to the LLM agents via typed tool definitions. 
+3.  **Logic Layer (`host/`):** A FastAPI server orchestrating a LangGraph state machine. It utilizes an **Actor/Validator** pattern where a `Strategist` agent drafts compensation plans, and a `Critic` agent audits policy compliance to prevent overspending.
 4. **UI Layer:** A Streamlit dashboard allowing managers to interact with the Copilot seamlessly.
 
 ### Architecture Diagram
@@ -70,4 +70,4 @@ To execute the deterministic test suite, run:
 
 `sudo docker compose --profile testing up --build pytest-runner`
 
-This will start the testing environment and execute the predefined evaluation cases.
+This will start the testing environment and execute the predefined evaluation cases.P

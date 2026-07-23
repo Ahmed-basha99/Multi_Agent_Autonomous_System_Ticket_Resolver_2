@@ -12,13 +12,13 @@ from mcp_server.external_services.incentive_service_mock import IncentiveService
 from dotenv import load_dotenv
 load_dotenv()
 
-mcp = FastMCP("Freenow Data Server", host="0.0.0.0", port=49000)
+mcp = FastMCP("RideShareCo Data Server", host="0.0.0.0", port=49000)
 
 script_dir = os.path.dirname(os.path.abspath(__file__))
 project_root = os.path.abspath(os.path.join(script_dir, '..'))
 db_dir = os.path.join(project_root, 'data', 'db')
 
-DB_PATH = os.path.join(db_dir, 'freenow.db')
+DB_PATH = os.path.join(db_dir, 'rideshareco.db')
 FAISS_PATH = os.path.join(db_dir, 'policies.faiss')
 CHUNKS_PATH = os.path.join(db_dir, 'policy_chunks.json')
 
@@ -122,7 +122,7 @@ def get_tickets(driver_id: str) -> str:
 @mcp.tool()
 def search_policy(query: str) -> str:
     """
-    Search the FREENOW policy guidelines using semantic similarity.
+    Search the RideShareCo policy guidelines using semantic similarity.
     Input a natural language query describing the driver's situation to retrieve applicable rules.
     """
     threshold: float = 0.3
@@ -158,7 +158,7 @@ def search_policy(query: str) -> str:
 @mcp.tool()
 def get_eligible_incentives(city: str, loyalty_tier: str, tenure_months: int) -> str:
     """
-    Queries the FREENOW Incentive Microservice to retrieve valid compensation packages.
+Queries the RideShareCo Incentive Microservice to retrieve valid compensation packages.
     Pass the driver's current city, loyalty tier, and tenure to get their specific options.
     """
     try:
@@ -197,7 +197,7 @@ def resolve_ticket(ticket_id: str, credit_amount: float) -> str:
         return json.dumps({
             "status": "SUCCESS", 
             "message": f"Ticket {ticket_id} closed at {resolution_time_str}. £{credit_amount} applied."
-        })
+        }) 
         
     except Exception as e:
         return json.dumps({"error": f"Database write failed: {str(e)}"})

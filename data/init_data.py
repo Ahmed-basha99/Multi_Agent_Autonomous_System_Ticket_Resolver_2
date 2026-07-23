@@ -13,8 +13,8 @@ def init_data_layer():
     db_dir = os.path.join(current_dir,'db')
     raw_dir = os.path.join(current_dir, 'raw')
     
-    os.makedirs(db_dir, exist_ok=True)
-    db_path = os.path.join(db_dir, 'freenow.db')
+    os.makedirs(db_dir, exist_ok=True) 
+    db_path = os.path.join(db_dir, 'rideshareco.db')
     faiss_path = os.path.join(db_dir, 'policies.faiss')
     chunks_path = os.path.join(db_dir, 'policy_chunks.json')
         

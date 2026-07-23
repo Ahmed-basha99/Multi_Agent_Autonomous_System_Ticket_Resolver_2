@@ -3,7 +3,7 @@ from typing import List, Any
 from pydantic.v1 import Field, create_model
 from mcp import ClientSession
 from mcp.client.sse import sse_client
-from langchain_core.tools import StructuredTool
+from langchain_core.tools import StructuredTool 
 
 class FreenowMCPClient:
     def __init__(self, server_url: str = "http://mcp-server:49000/sse"):

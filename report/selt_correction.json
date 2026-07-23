@@ -270,7 +270,7 @@
   "error": null,
   "metadata": {
     "ls_run_depth": 0,
-    "thread_id": "freenow_session_1"
+    "thread_id": "rideshareco_session_1"
   },
   "langsmith": {
     "organization": {
@@ -282,8 +282,8 @@
       "id": "f17d2c7a-23f1-4386-9e7d-705cacc5ad92"
     },
     "tracing_project": {
-      "id": "c1232ede-c7d2-4b92-92fe-8f7902ea11ac",
-      "name": "freenow_assessment"
+      "id": "c1232ede-c7d2-4b92-92fe-8f7902ea11ac", 
+      "name": "rideshareco_assessment"
     }
   }
 }
